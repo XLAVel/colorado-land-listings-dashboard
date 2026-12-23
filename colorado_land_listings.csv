@@ -1,0 +1,1201 @@
+record_id,property_name,county,state,acres,list_price,price_per_acre,status,date_listed,date_sold,sold_price,days_on_market,water_rights,streams,hunting,fishing,residence,conservation_easement,sold_price_per_acre,pct_of_list
+1,Blue Spruce Acres 1,Rio Blanco,CO,78.0,1203000.0,15423.0,Expired,2024-12-07,,,,True,True,True,False,True,False,,
+2,Canyon Acres 2,Delta,CO,89.0,397000.0,4461.0,On Market,2025-09-16,,,,False,False,True,False,False,False,,
+3,Silver Fork Ranch 3,Washington,CO,2904.0,3386000.0,1166.0,Sold,2021-02-19,2021-04-30,3273000.0,70.0,True,True,True,False,False,False,1127.0,96.7
+4,Elk Run Meadows 4,Moffat,CO,1459.0,2312000.0,1585.0,Off Market,2022-06-30,,,,True,False,True,False,True,False,,
+5,Cottonwood Ranch 5,Routt,CO,143.0,2334000.0,16322.0,Off Market,2022-08-11,,,,True,False,False,False,True,False,,
+6,Elk Run Ridge 6,Garfield,CO,150.0,703000.0,4687.0,Sold,2023-09-21,2024-01-31,562000.0,132.0,True,True,True,False,False,False,3747.0,79.9
+7,Red Mesa Land 7,Rio Blanco,CO,66.0,962000.0,14576.0,Under Contract,2022-06-03,,,,True,True,True,False,True,False,,
+8,Aspen Ranch 8,Weld,CO,30.0,670000.0,22333.0,Off Market,2022-07-02,,,,True,False,True,True,True,False,,
+9,Elk Run Meadows 9,Grand,CO,195.0,959000.0,4918.0,Off Market,2021-02-12,,,,True,False,True,False,False,False,,
+10,Silver Fork Acres 10,Delta,CO,77.0,407000.0,5286.0,Sold,2021-01-07,2021-06-19,376000.0,163.0,True,False,True,False,False,True,4883.0,92.4
+11,Red Mesa Land 11,Custer,CO,201.0,424000.0,2109.0,On Market,2023-03-03,,,,False,True,False,False,False,False,,
+12,Canyon Ranch 12,Kit Carson,CO,41.0,23000.0,561.0,On Market,2025-10-22,,,,True,True,False,True,False,False,,
+13,Silver Fork Acres 13,Huerfano,CO,99.0,161000.0,1626.0,Sold,2022-06-05,2022-07-18,139000.0,43.0,True,False,True,False,False,False,1404.0,86.3
+14,Cottonwood Ranch 14,Elbert,CO,257.0,438000.0,1704.0,Sold,2022-02-27,2022-07-23,416000.0,146.0,False,False,True,False,False,False,1619.0,95.0
+15,Willow Land 15,Delta,CO,323.0,991000.0,3068.0,On Market,2022-04-11,,,,False,True,True,False,False,False,,
+16,Prairie Wind Meadows 16,Jefferson,CO,341.0,2387000.0,7000.0,On Market,2025-09-09,,,,False,False,True,True,False,False,,
+17,Blue Spruce Farm 17,Rio Grande,CO,55.0,97000.0,1764.0,Sold,2024-03-14,2025-03-25,92000.0,376.0,True,False,True,False,False,True,1673.0,94.8
+18,Sage Creek Farm 18,Eagle,CO,540.0,7496000.0,13881.0,Sold,2024-02-24,2024-08-30,6876000.0,188.0,True,True,False,True,False,False,12733.0,91.7
+19,Cottonwood Ranch 19,Elbert,CO,95.0,1255000.0,13211.0,Sold,2021-11-30,2022-05-13,1167000.0,164.0,True,True,True,True,True,False,12284.0,93.0
+20,Canyon Ranch 20,Huerfano,CO,428.0,522000.0,1220.0,On Market,2025-05-10,,,,True,True,True,False,False,False,,
+21,Elk Run Meadows 21,Rio Blanco,CO,218.0,399000.0,1830.0,On Market,2021-12-13,,,,True,False,True,False,False,False,,
+22,Aspen Acres 22,Fremont,CO,52.0,493000.0,9481.0,Off Market,2025-08-30,,,,False,False,True,False,True,False,,
+23,Elk Run Ranch 23,Pueblo,CO,158.0,2361000.0,14943.0,On Market,2025-08-04,,,,True,False,False,False,True,False,,
+24,Cottonwood Ridge 24,Yuma,CO,323.0,413000.0,1279.0,On Market,2023-09-27,,,,False,True,True,False,False,False,,
+25,Blue Spruce Land 25,Weld,CO,419.0,2051000.0,4895.0,On Market,2025-03-08,,,,True,False,True,True,True,False,,
+26,High Meadow Ranch 26,Larimer,CO,190.0,1818000.0,9568.0,On Market,2025-10-26,,,,True,False,True,True,True,False,,
+27,Aspen Meadows 27,Mesa,CO,1099.0,2937000.0,2672.0,Sold,2023-10-19,2024-09-06,2845000.0,323.0,False,False,False,False,True,False,2589.0,96.9
+28,High Meadow Farm 28,San Miguel,CO,634.0,8051000.0,12699.0,Sold,2024-09-12,2025-07-09,7641000.0,300.0,False,False,True,False,True,True,12052.0,94.9
+29,High Meadow Meadows 29,Gunnison,CO,168.0,630000.0,3750.0,Under Contract,2023-11-06,,,,True,True,True,False,False,False,,
+30,Sage Creek Land 30,Las Animas,CO,484.0,2845000.0,5878.0,Under Contract,2023-07-11,,,,False,False,True,False,True,False,,
+31,Sage Creek Meadows 31,Rio Blanco,CO,1676.0,3370000.0,2011.0,On Market,2022-08-13,,,,True,True,True,False,True,False,,
+32,Aspen Acres 32,Pueblo,CO,1724.0,1701000.0,987.0,On Market,2024-02-27,,,,True,True,False,False,False,False,,
+33,Elk Run Farm 33,Fremont,CO,61.0,461000.0,7557.0,On Market,2022-04-16,,,,False,True,True,False,True,False,,
+34,Silver Fork Acres 34,Custer,CO,83.0,1792000.0,21590.0,Sold,2021-12-08,2022-03-25,1856000.0,107.0,True,False,True,True,True,True,22361.0,103.6
+35,Aspen Farm 35,Mesa,CO,1046.0,2503000.0,2393.0,Sold,2022-04-30,2023-04-08,1995000.0,343.0,True,False,True,True,False,False,1907.0,79.7
+36,Cottonwood Ranch 36,Larimer,CO,72.0,502000.0,6972.0,Under Contract,2021-01-20,,,,False,True,True,True,False,False,,
+37,Willow Farm 37,Grand,CO,55.0,265000.0,4818.0,On Market,2025-07-02,,,,True,False,True,False,False,False,,
+38,High Meadow Ridge 38,Mesa,CO,132.0,479000.0,3629.0,Under Contract,2022-03-28,,,,True,False,False,False,False,True,,
+39,Blue Spruce Ridge 39,Jefferson,CO,342.0,3305000.0,9664.0,On Market,2024-11-08,,,,True,True,True,False,False,False,,
+40,Cottonwood Acres 40,Las Animas,CO,198.0,615000.0,3106.0,Sold,2023-02-05,2023-08-18,563000.0,194.0,False,False,True,True,True,False,2843.0,91.5
+41,Aspen Ridge 41,Delta,CO,111.0,265000.0,2387.0,Under Contract,2022-08-21,,,,False,True,True,False,False,True,,
+42,Blue Spruce Land 42,Elbert,CO,108.0,187000.0,1731.0,On Market,2022-02-06,,,,True,False,True,True,False,False,,
+43,Canyon Acres 43,Moffat,CO,104.0,1488000.0,14308.0,On Market,2024-12-15,,,,True,True,True,False,True,False,,
+44,Aspen Acres 44,Park,CO,87.0,190000.0,2184.0,Sold,2023-06-24,2024-05-03,155000.0,314.0,False,True,True,True,False,False,1782.0,81.6
+45,Red Mesa Ridge 45,Elbert,CO,2415.0,3572000.0,1479.0,Under Contract,2023-03-03,,,,True,False,True,False,True,False,,
+46,Silver Fork Meadows 46,Weld,CO,301.0,626000.0,2080.0,On Market,2024-03-03,,,,False,True,True,True,False,True,,
+47,Canyon Ridge 47,Montrose,CO,558.0,1164000.0,2086.0,Expired,2024-11-13,,,,False,False,False,False,False,False,,
+48,Elk Run Farm 48,Park,CO,132.0,498000.0,3773.0,Expired,2024-02-29,,,,True,False,True,False,False,False,,
+49,Pinon Acres 49,Las Animas,CO,181.0,1063000.0,5873.0,Off Market,2023-04-04,,,,True,True,True,False,True,False,,
+50,Red Mesa Acres 50,Gunnison,CO,104.0,408000.0,3923.0,On Market,2025-04-23,,,,True,False,True,True,False,False,,
+51,Red Mesa Meadows 51,Larimer,CO,20.0,178000.0,8900.0,Under Contract,2025-04-26,,,,True,False,True,False,False,False,,
+52,Blue Spruce Farm 52,Pitkin,CO,52.0,1734000.0,33346.0,On Market,2025-08-28,,,,True,False,True,False,True,False,,
+53,Pinon Ranch 53,Weld,CO,33.0,846000.0,25636.0,Off Market,2021-06-10,,,,False,False,True,False,True,True,,
+54,High Meadow Acres 54,Las Animas,CO,21.0,25000.0,1190.0,Sold,2025-04-17,2025-05-12,22000.0,25.0,True,True,True,False,False,True,1048.0,88.0
+55,Aspen Acres 55,Moffat,CO,63.0,218000.0,3460.0,On Market,2021-12-06,,,,False,True,False,False,True,False,,
+56,Willow Ridge 56,Weld,CO,884.0,873000.0,988.0,Sold,2023-12-28,2024-06-02,790000.0,157.0,False,False,False,False,False,False,894.0,90.5
+57,Sage Creek Acres 57,Mesa,CO,210.0,378000.0,1800.0,Off Market,2024-03-04,,,,True,False,True,False,False,False,,
+58,Sage Creek Meadows 58,Rio Grande,CO,853.0,1809000.0,2121.0,Off Market,2021-12-29,,,,True,False,False,False,True,True,,
+59,Aspen Acres 59,Gunnison,CO,339.0,2698000.0,7959.0,Sold,2021-01-15,2021-05-13,2514000.0,118.0,True,False,False,True,False,False,7416.0,93.2
+60,Willow Ranch 60,Grand,CO,500.0,3951000.0,7902.0,On Market,2025-07-19,,,,False,True,True,False,True,False,,
+61,Blue Spruce Farm 61,Las Animas,CO,85.0,114000.0,1341.0,Off Market,2025-04-18,,,,True,False,True,True,False,False,,
+62,Pinon Meadows 62,Mesa,CO,381.0,1413000.0,3709.0,Off Market,2021-11-04,,,,False,True,True,False,False,False,,
+63,Prairie Wind Farm 63,Rio Grande,CO,473.0,2455000.0,5190.0,Off Market,2023-11-25,,,,False,True,True,False,True,False,,
+64,Aspen Land 64,Rio Blanco,CO,120.0,140000.0,1167.0,Sold,2021-09-24,2022-01-08,138000.0,106.0,False,False,True,True,False,False,1150.0,98.6
+65,Prairie Wind Ridge 65,Huerfano,CO,396.0,472000.0,1192.0,Under Contract,2023-09-25,,,,False,True,True,False,False,False,,
+66,Aspen Ranch 66,Rio Grande,CO,399.0,911000.0,2283.0,Off Market,2022-07-13,,,,False,False,False,False,False,False,,
+67,Silver Fork Ridge 67,Rio Grande,CO,124.0,1607000.0,12960.0,On Market,2024-08-15,,,,False,True,True,True,True,True,,
+68,Elk Run Ranch 68,Park,CO,68.0,200000.0,2941.0,Sold,2023-10-07,2024-02-22,199000.0,138.0,False,False,True,True,False,False,2926.0,99.5
+69,Sage Creek Acres 69,San Miguel,CO,63.0,498000.0,7905.0,On Market,2023-05-27,,,,False,False,True,False,False,False,,
+70,Cottonwood Farm 70,Delta,CO,241.0,1406000.0,5834.0,Sold,2024-04-14,2025-02-09,1314000.0,301.0,False,False,True,False,True,True,5452.0,93.5
+71,Pinon Ridge 71,Larimer,CO,310.0,1247000.0,4023.0,Off Market,2023-04-18,,,,False,False,False,False,False,False,,
+72,Silver Fork Meadows 72,Montrose,CO,96.0,808000.0,8417.0,On Market,2021-01-24,,,,False,True,True,True,True,True,,
+73,Pinon Land 73,Elbert,CO,226.0,419000.0,1854.0,Sold,2023-11-15,2025-03-12,430000.0,483.0,False,True,True,True,False,False,1903.0,102.6
+74,Aspen Farm 74,Jefferson,CO,400.0,5016000.0,12540.0,On Market,2024-10-01,,,,False,True,True,True,True,False,,
+75,Red Mesa Ranch 75,Eagle,CO,421.0,5389000.0,12800.0,Off Market,2023-05-14,,,,False,True,True,False,False,False,,
+76,Willow Land 76,Park,CO,1122.0,2835000.0,2527.0,Off Market,2021-11-05,,,,True,False,True,False,True,False,,
+77,Elk Run Farm 77,Park,CO,841.0,1848000.0,2197.0,Sold,2021-01-14,2022-01-17,1759000.0,368.0,False,False,True,False,True,False,2092.0,95.2
+78,Blue Spruce Ranch 78,Las Animas,CO,77.0,110000.0,1429.0,Under Contract,2022-06-06,,,,False,True,True,True,False,False,,
+79,Willow Ridge 79,Rio Grande,CO,1289.0,1497000.0,1161.0,On Market,2024-09-13,,,,False,True,True,False,False,False,,
+80,Sage Creek Farm 80,Weld,CO,126.0,431000.0,3421.0,Off Market,2022-07-21,,,,True,False,True,False,False,False,,
+81,Silver Fork Farm 81,Las Animas,CO,659.0,798000.0,1211.0,Under Contract,2025-08-10,,,,False,False,True,True,False,False,,
+82,Red Mesa Land 82,Montrose,CO,236.0,2682000.0,11364.0,On Market,2022-08-09,,,,False,True,True,False,True,False,,
+83,Prairie Wind Land 83,Elbert,CO,143.0,292000.0,2042.0,Expired,2023-01-23,,,,False,False,True,True,False,False,,
+84,Sage Creek Meadows 84,Gunnison,CO,33.0,857000.0,25970.0,On Market,2024-08-31,,,,False,False,True,False,True,False,,
+85,High Meadow Meadows 85,San Miguel,CO,184.0,2832000.0,15391.0,Sold,2023-12-17,2024-08-24,2353000.0,251.0,False,False,True,False,True,False,12788.0,83.1
+86,Pinon Meadows 86,Routt,CO,43.0,369000.0,8581.0,On Market,2021-03-14,,,,False,True,True,False,False,False,,
+87,Pinon Land 87,Moffat,CO,607.0,468000.0,771.0,Under Contract,2021-05-15,,,,True,False,True,False,False,True,,
+88,Pinon Land 88,Mesa,CO,1082.0,3680000.0,3401.0,On Market,2021-12-12,,,,False,True,True,False,True,False,,
+89,Prairie Wind Farm 89,Gunnison,CO,95.0,1124000.0,11832.0,On Market,2025-03-15,,,,True,True,False,False,True,True,,
+90,Silver Fork Ridge 90,La Plata,CO,302.0,1181000.0,3911.0,Sold,2021-02-09,2021-12-25,1060000.0,319.0,False,False,True,False,False,False,3510.0,89.8
+91,Elk Run Farm 91,Gunnison,CO,103.0,724000.0,7029.0,Expired,2021-05-07,,,,False,False,True,True,True,False,,
+92,Pinon Acres 92,Moffat,CO,114.0,677000.0,5939.0,On Market,2024-10-01,,,,True,True,True,False,True,False,,
+93,Red Mesa Meadows 93,Delta,CO,496.0,2417000.0,4873.0,Sold,2024-01-02,2024-02-24,2369000.0,53.0,True,False,True,False,True,False,4776.0,98.0
+94,Silver Fork Meadows 94,Custer,CO,211.0,1038000.0,4919.0,On Market,2025-09-28,,,,True,True,True,True,True,False,,
+95,Cottonwood Meadows 95,Park,CO,1367.0,3219000.0,2355.0,Off Market,2022-01-22,,,,False,False,True,False,True,False,,
+96,Red Mesa Acres 96,Huerfano,CO,133.0,94000.0,707.0,On Market,2024-03-06,,,,False,False,True,True,False,False,,
+97,High Meadow Land 97,Custer,CO,628.0,2403000.0,3826.0,Sold,2021-08-25,2022-12-23,2467000.0,485.0,True,False,True,True,True,False,3928.0,102.7
+98,Canyon Land 98,Routt,CO,244.0,937000.0,3840.0,Expired,2023-11-05,,,,False,False,True,False,False,False,,
+99,Red Mesa Acres 99,Grand,CO,507.0,2431000.0,4795.0,Sold,2021-07-06,2021-09-17,2225000.0,73.0,True,False,True,True,False,False,4389.0,91.5
+100,Blue Spruce Meadows 100,Pueblo,CO,138.0,128000.0,928.0,On Market,2025-05-18,,,,False,False,True,False,False,False,,
+101,Aspen Land 101,Yuma,CO,209.0,199000.0,952.0,Off Market,2023-01-03,,,,True,False,False,True,False,False,,
+102,Pinon Farm 102,Moffat,CO,195.0,158000.0,810.0,Sold,2022-03-25,2023-04-07,136000.0,378.0,True,False,True,True,False,True,697.0,86.1
+103,Elk Run Farm 103,Douglas,CO,91.0,644000.0,7077.0,On Market,2025-09-29,,,,True,True,False,True,False,False,,
+104,Pinon Ridge 104,Pueblo,CO,441.0,811000.0,1839.0,On Market,2021-04-27,,,,False,False,True,True,False,False,,
+105,Willow Farm 105,Weld,CO,435.0,1474000.0,3389.0,Off Market,2024-11-08,,,,True,True,True,False,False,False,,
+106,Red Mesa Ranch 106,Moffat,CO,410.0,310000.0,756.0,Expired,2023-06-17,,,,False,False,True,False,False,True,,
+107,High Meadow Ranch 107,Delta,CO,1105.0,3218000.0,2912.0,Under Contract,2024-04-25,,,,True,True,True,False,False,False,,
+108,Cottonwood Acres 108,Douglas,CO,1008.0,7755000.0,7693.0,Sold,2022-04-04,2022-08-11,7277000.0,129.0,True,True,True,False,True,False,7219.0,93.8
+109,Canyon Meadows 109,Routt,CO,148.0,1116000.0,7541.0,On Market,2025-04-01,,,,True,False,True,False,False,False,,
+110,Silver Fork Land 110,Yuma,CO,325.0,500000.0,1538.0,On Market,2023-03-05,,,,True,True,True,True,False,False,,
+111,Blue Spruce Acres 111,Mesa,CO,114.0,423000.0,3711.0,On Market,2023-01-07,,,,False,True,True,True,True,True,,
+112,Aspen Land 112,Larimer,CO,225.0,1217000.0,5409.0,On Market,2023-03-15,,,,True,False,False,False,False,False,,
+113,Cottonwood Ridge 113,Park,CO,117.0,1250000.0,10684.0,On Market,2022-06-06,,,,False,True,True,False,True,False,,
+114,Silver Fork Ridge 114,Saguache,CO,1206.0,2119000.0,1757.0,Under Contract,2022-07-16,,,,True,True,True,False,True,True,,
+115,Blue Spruce Land 115,Gunnison,CO,322.0,2094000.0,6503.0,On Market,2021-09-04,,,,True,False,True,False,False,False,,
+116,Aspen Ridge 116,Washington,CO,175.0,686000.0,3920.0,On Market,2023-05-06,,,,True,True,True,False,True,False,,
+117,Canyon Acres 117,Rio Blanco,CO,770.0,3453000.0,4484.0,Sold,2023-04-16,2023-08-23,3467000.0,129.0,True,True,False,True,True,False,4503.0,100.4
+118,High Meadow Farm 118,Moffat,CO,23.0,974000.0,42348.0,On Market,2022-11-01,,,,False,True,True,True,True,False,,
+119,Blue Spruce Ranch 119,Delta,CO,27.0,105000.0,3889.0,On Market,2025-10-01,,,,False,True,True,True,False,False,,
+120,Aspen Ridge 120,Huerfano,CO,507.0,1538000.0,3034.0,On Market,2021-07-18,,,,True,True,True,False,True,False,,
+121,Prairie Wind Land 121,Saguache,CO,234.0,246000.0,1051.0,On Market,2025-05-22,,,,False,True,True,False,False,False,,
+122,Elk Run Meadows 122,Las Animas,CO,286.0,249000.0,871.0,On Market,2025-03-06,,,,False,False,True,False,False,True,,
+123,Cottonwood Farm 123,Routt,CO,55.0,337000.0,6127.0,Off Market,2021-02-09,,,,False,False,False,True,False,False,,
+124,Sage Creek Acres 124,Montrose,CO,215.0,932000.0,4335.0,Off Market,2024-05-19,,,,False,True,True,False,False,False,,
+125,Pinon Ridge 125,San Miguel,CO,1803.0,25137000.0,13942.0,Off Market,2022-01-04,,,,False,True,True,False,False,False,,
+126,Red Mesa Acres 126,La Plata,CO,523.0,4173000.0,7979.0,Sold,2021-03-14,2021-03-29,4234000.0,15.0,False,False,True,False,True,False,8096.0,101.5
+127,Canyon Land 127,Fremont,CO,263.0,684000.0,2601.0,Off Market,2025-02-24,,,,False,False,True,False,False,False,,
+128,Red Mesa Acres 128,Gunnison,CO,139.0,539000.0,3878.0,Sold,2021-07-23,2022-04-04,479000.0,255.0,False,True,False,True,False,True,3446.0,88.9
+129,Silver Fork Meadows 129,Routt,CO,145.0,1444000.0,9959.0,Under Contract,2022-06-11,,,,False,False,True,True,True,True,,
+130,Sage Creek Meadows 130,Saguache,CO,24.0,581000.0,24208.0,Sold,2021-06-19,2021-11-02,524000.0,136.0,True,True,True,False,True,False,21833.0,90.2
+131,High Meadow Ridge 131,Gunnison,CO,288.0,1718000.0,5965.0,Sold,2021-09-07,2021-12-24,1668000.0,108.0,False,False,True,False,False,False,5792.0,97.1
+132,Silver Fork Land 132,Kit Carson,CO,535.0,1410000.0,2636.0,Sold,2021-04-19,2021-12-09,1379000.0,234.0,False,False,True,False,True,False,2578.0,97.8
+133,Aspen Meadows 133,Saguache,CO,42.0,53000.0,1262.0,On Market,2025-01-22,,,,True,False,True,False,False,False,,
+134,Canyon Farm 134,Fremont,CO,110.0,484000.0,4400.0,Off Market,2021-04-14,,,,False,True,True,False,True,False,,
+135,Prairie Wind Land 135,Saguache,CO,65.0,61000.0,938.0,On Market,2024-08-29,,,,False,True,False,False,False,False,,
+136,Willow Ridge 136,San Miguel,CO,80.0,1689000.0,21112.0,Under Contract,2021-10-04,,,,True,True,True,True,True,False,,
+137,Red Mesa Ranch 137,Pueblo,CO,233.0,397000.0,1704.0,Off Market,2025-05-30,,,,False,True,True,True,False,False,,
+138,Prairie Wind Ridge 138,Mesa,CO,25.0,3891000.0,155640.0,Sold,2025-02-01,2025-02-12,3613000.0,11.0,False,True,True,False,True,False,144520.0,92.9
+139,Blue Spruce Farm 139,Weld,CO,419.0,3831000.0,9143.0,On Market,2024-01-13,,,,False,False,True,False,True,False,,
+140,Cottonwood Farm 140,Routt,CO,485.0,4426000.0,9126.0,Sold,2024-12-28,2025-03-09,3575000.0,71.0,True,True,True,True,True,False,7371.0,80.8
+141,Elk Run Ridge 141,La Plata,CO,169.0,2361000.0,13970.0,Sold,2022-06-10,2022-08-30,2141000.0,81.0,True,False,True,True,True,False,12669.0,90.7
+142,Sage Creek Farm 142,La Plata,CO,20.0,174000.0,8700.0,Expired,2024-10-10,,,,False,True,True,True,False,False,,
+143,Red Mesa Acres 143,Kit Carson,CO,77.0,125000.0,1623.0,Under Contract,2022-01-25,,,,True,True,False,True,False,False,,
+144,Blue Spruce Acres 144,Rio Grande,CO,803.0,1825000.0,2273.0,Under Contract,2023-12-18,,,,True,False,True,True,True,True,,
+145,Aspen Land 145,Mesa,CO,20.0,89000.0,4450.0,On Market,2025-06-07,,,,True,False,True,True,False,True,,
+146,Pinon Land 146,Douglas,CO,153.0,1711000.0,11183.0,Under Contract,2024-06-27,,,,True,True,True,False,True,True,,
+147,High Meadow Ranch 147,Fremont,CO,64.0,1017000.0,15891.0,Under Contract,2022-04-20,,,,False,False,True,False,True,False,,
+148,Aspen Ridge 148,La Plata,CO,512.0,4376000.0,8547.0,On Market,2024-07-23,,,,False,True,True,False,False,False,,
+149,Pinon Ranch 149,Delta,CO,108.0,350000.0,3241.0,On Market,2025-04-04,,,,False,True,True,False,False,True,,
+150,High Meadow Acres 150,San Miguel,CO,336.0,4231000.0,12592.0,On Market,2025-04-15,,,,False,False,True,True,False,False,,
+151,Pinon Acres 151,Elbert,CO,398.0,1389000.0,3490.0,Sold,2024-07-24,2024-09-22,1333000.0,60.0,True,True,True,False,True,True,3349.0,96.0
+152,Cottonwood Ranch 152,Yuma,CO,1513.0,1545000.0,1021.0,Off Market,2024-07-12,,,,True,False,False,False,True,False,,
+153,Elk Run Ridge 153,Gunnison,CO,178.0,1010000.0,5674.0,Sold,2024-10-13,2025-05-10,1060000.0,209.0,True,True,True,False,False,True,5955.0,105.0
+154,Prairie Wind Land 154,Rio Grande,CO,327.0,2105000.0,6437.0,Sold,2024-07-20,2025-02-28,2104000.0,223.0,True,False,True,True,True,False,6434.0,100.0
+155,Red Mesa Meadows 155,Grand,CO,46.0,902000.0,19609.0,Expired,2021-08-24,,,,True,False,True,True,True,False,,
+156,Sage Creek Farm 156,Las Animas,CO,768.0,565000.0,736.0,On Market,2024-11-16,,,,True,True,True,False,False,False,,
+157,Cottonwood Ridge 157,Park,CO,99.0,251000.0,2535.0,On Market,2021-11-13,,,,True,True,True,False,False,False,,
+158,Blue Spruce Ranch 158,Las Animas,CO,122.0,569000.0,4664.0,Expired,2023-09-07,,,,True,False,True,True,True,False,,
+159,Elk Run Acres 159,Moffat,CO,215.0,2568000.0,11944.0,Off Market,2022-08-21,,,,False,False,True,False,True,False,,
+160,Silver Fork Land 160,Rio Blanco,CO,43.0,34000.0,791.0,Under Contract,2022-01-10,,,,False,False,True,False,False,True,,
+161,Aspen Meadows 161,Routt,CO,280.0,3826000.0,13664.0,On Market,2022-05-12,,,,False,False,True,False,True,False,,
+162,Elk Run Acres 162,Yuma,CO,608.0,2345000.0,3857.0,Expired,2021-05-29,,,,False,True,False,True,True,False,,
+163,Elk Run Ridge 163,Jefferson,CO,299.0,2616000.0,8749.0,Off Market,2023-02-13,,,,False,True,True,False,True,False,,
+164,Elk Run Meadows 164,San Miguel,CO,41.0,479000.0,11683.0,Under Contract,2023-01-08,,,,True,False,True,False,False,False,,
+165,Sage Creek Land 165,Rio Grande,CO,193.0,472000.0,2446.0,On Market,2022-12-12,,,,False,True,True,True,False,False,,
+166,Sage Creek Land 166,Custer,CO,480.0,1813000.0,3777.0,Sold,2021-06-11,2022-06-29,1822000.0,383.0,True,False,True,False,True,True,3796.0,100.5
+167,Prairie Wind Land 167,Elbert,CO,31.0,1098000.0,35419.0,Off Market,2023-12-04,,,,True,True,True,False,True,False,,
+168,Pinon Acres 168,Weld,CO,71.0,259000.0,3648.0,Off Market,2021-10-25,,,,True,True,True,False,False,False,,
+169,Cottonwood Farm 169,Park,CO,552.0,1303000.0,2361.0,Sold,2025-02-15,2025-09-06,1167000.0,203.0,True,False,True,True,False,True,2114.0,89.6
+170,Pinon Land 170,Pueblo,CO,292.0,428000.0,1466.0,Sold,2021-02-11,2021-11-20,421000.0,282.0,True,False,True,False,False,True,1442.0,98.4
+171,High Meadow Ridge 171,Park,CO,339.0,1572000.0,4637.0,Under Contract,2021-04-08,,,,False,False,True,False,True,False,,
+172,Pinon Land 172,La Plata,CO,1550.0,9721000.0,6272.0,Sold,2022-06-13,2023-02-11,9767000.0,243.0,False,False,True,True,False,False,6301.0,100.5
+173,Pinon Acres 173,Douglas,CO,360.0,1697000.0,4714.0,Sold,2022-12-19,2023-12-10,1685000.0,356.0,False,False,True,True,False,False,4681.0,99.3
+174,Prairie Wind Farm 174,Kit Carson,CO,439.0,217000.0,494.0,On Market,2025-09-04,,,,False,False,True,True,False,False,,
+175,Aspen Ranch 175,Gunnison,CO,3789.0,18752000.0,4949.0,On Market,2023-07-14,,,,False,False,True,True,True,False,,
+176,Pinon Meadows 176,San Miguel,CO,176.0,2504000.0,14227.0,Off Market,2022-10-29,,,,True,False,True,False,False,False,,
+177,Aspen Meadows 177,Delta,CO,95.0,2455000.0,25842.0,On Market,2025-01-14,,,,False,False,True,False,True,False,,
+178,High Meadow Acres 178,Garfield,CO,345.0,1773000.0,5139.0,On Market,2022-02-28,,,,False,False,True,True,True,True,,
+179,Blue Spruce Land 179,Washington,CO,349.0,1128000.0,3232.0,Off Market,2025-04-28,,,,True,False,True,False,True,False,,
+180,Blue Spruce Ranch 180,Rio Blanco,CO,127.0,282000.0,2220.0,Under Contract,2022-12-12,,,,True,True,True,True,False,False,,
+181,Pinon Farm 181,Washington,CO,74.0,592000.0,8000.0,On Market,2022-07-05,,,,False,False,True,False,True,False,,
+182,Red Mesa Land 182,Yuma,CO,2487.0,2011000.0,809.0,On Market,2022-06-15,,,,False,True,True,False,False,False,,
+183,Blue Spruce Meadows 183,La Plata,CO,310.0,1450000.0,4677.0,Off Market,2021-01-18,,,,False,True,False,False,False,False,,
+184,Prairie Wind Farm 184,Park,CO,102.0,367000.0,3598.0,Sold,2024-04-01,2024-06-12,358000.0,72.0,False,False,True,False,False,False,3510.0,97.5
+185,Willow Meadows 185,Rio Blanco,CO,576.0,842000.0,1462.0,Sold,2023-10-14,2024-07-11,770000.0,271.0,True,True,False,False,True,False,1337.0,91.4
+186,Canyon Acres 186,Las Animas,CO,196.0,234000.0,1194.0,Sold,2024-01-22,2024-04-09,226000.0,78.0,False,False,True,True,False,False,1153.0,96.6
+187,Willow Land 187,Custer,CO,169.0,2344000.0,13870.0,On Market,2024-02-22,,,,True,False,True,True,True,False,,
+188,Elk Run Meadows 188,Routt,CO,397.0,2833000.0,7136.0,Under Contract,2021-02-18,,,,True,True,True,False,True,True,,
+189,Silver Fork Farm 189,Rio Blanco,CO,57.0,1606000.0,28175.0,On Market,2025-03-25,,,,False,False,True,True,True,False,,
+190,Canyon Ridge 190,Douglas,CO,319.0,1468000.0,4602.0,Sold,2023-06-19,2023-11-08,1160000.0,142.0,True,True,True,False,True,False,3636.0,79.0
+191,Cottonwood Farm 191,Kit Carson,CO,1640.0,1211000.0,738.0,On Market,2024-05-01,,,,False,False,False,True,False,False,,
+192,Red Mesa Meadows 192,Jefferson,CO,359.0,5352000.0,14908.0,On Market,2021-03-05,,,,True,False,True,False,True,False,,
+193,Red Mesa Farm 193,Grand,CO,148.0,988000.0,6676.0,On Market,2024-09-01,,,,False,True,True,False,True,False,,
+194,Red Mesa Ranch 194,Elbert,CO,129.0,392000.0,3039.0,Off Market,2024-04-07,,,,False,True,True,False,False,False,,
+195,Pinon Farm 195,Gunnison,CO,143.0,2367000.0,16552.0,On Market,2022-10-11,,,,False,True,True,False,True,False,,
+196,Elk Run Farm 196,Gunnison,CO,169.0,1584000.0,9373.0,On Market,2025-07-06,,,,False,True,True,True,True,False,,
+197,Sage Creek Acres 197,Saguache,CO,148.0,980000.0,6622.0,On Market,2024-02-20,,,,False,True,True,True,True,False,,
+198,Silver Fork Farm 198,Washington,CO,576.0,1206000.0,2094.0,Under Contract,2025-05-17,,,,False,False,True,False,True,False,,
+199,Cottonwood Acres 199,Larimer,CO,36.0,285000.0,7917.0,Sold,2024-12-17,2025-05-12,293000.0,146.0,False,True,False,False,False,False,8139.0,102.8
+200,Willow Land 200,Park,CO,544.0,1807000.0,3322.0,Expired,2021-12-29,,,,False,False,False,False,True,False,,
+201,Willow Farm 201,Weld,CO,148.0,1185000.0,8007.0,Under Contract,2025-10-20,,,,True,True,True,False,True,False,,
+202,Pinon Land 202,Pueblo,CO,327.0,351000.0,1073.0,Sold,2024-07-31,2024-12-25,296000.0,147.0,True,False,True,False,False,True,905.0,84.3
+203,Willow Farm 203,La Plata,CO,67.0,859000.0,12821.0,Under Contract,2021-11-30,,,,True,True,False,True,True,False,,
+204,Pinon Acres 204,Gunnison,CO,888.0,5174000.0,5827.0,On Market,2024-10-27,,,,True,False,True,True,False,False,,
+205,Red Mesa Ranch 205,Pitkin,CO,814.0,6831000.0,8392.0,Expired,2023-01-26,,,,True,False,True,False,False,False,,
+206,Silver Fork Acres 206,Jefferson,CO,603.0,6435000.0,10672.0,Expired,2025-03-02,,,,True,True,True,False,True,False,,
+207,Pinon Ranch 207,Grand,CO,45.0,858000.0,19067.0,On Market,2021-11-02,,,,False,False,False,False,True,True,,
+208,Elk Run Farm 208,Las Animas,CO,525.0,1190000.0,2267.0,Sold,2022-04-02,2022-11-13,1027000.0,225.0,True,True,False,False,True,True,1956.0,86.3
+209,Blue Spruce Ranch 209,Grand,CO,337.0,2615000.0,7760.0,On Market,2022-09-04,,,,False,False,True,False,True,False,,
+210,Silver Fork Ridge 210,La Plata,CO,41.0,598000.0,14585.0,Sold,2023-03-05,2023-07-08,549000.0,125.0,True,False,True,False,True,False,13390.0,91.8
+211,Blue Spruce Meadows 211,Moffat,CO,214.0,186000.0,869.0,Off Market,2024-01-17,,,,False,False,True,True,False,False,,
+212,Red Mesa Acres 212,Saguache,CO,323.0,1034000.0,3201.0,Expired,2022-01-25,,,,True,True,True,False,True,False,,
+213,Sage Creek Land 213,Larimer,CO,394.0,2222000.0,5640.0,Sold,2024-05-26,2024-09-21,2010000.0,118.0,True,True,False,False,True,False,5102.0,90.5
+214,Prairie Wind Ranch 214,Weld,CO,265.0,1423000.0,5370.0,Under Contract,2021-02-12,,,,True,True,True,False,True,False,,
+215,Cottonwood Ridge 215,Moffat,CO,299.0,386000.0,1291.0,Under Contract,2022-08-06,,,,False,True,True,True,False,True,,
+216,High Meadow Meadows 216,Rio Blanco,CO,1034.0,2274000.0,2199.0,On Market,2024-03-05,,,,True,True,True,False,False,False,,
+217,Elk Run Ridge 217,Grand,CO,797.0,2859000.0,3587.0,Sold,2022-04-12,2023-04-05,2697000.0,358.0,False,False,True,False,True,True,3384.0,94.3
+218,Blue Spruce Land 218,Grand,CO,20.0,149000.0,7450.0,Under Contract,2023-01-30,,,,True,False,False,True,False,False,,
+219,Elk Run Ridge 219,Kit Carson,CO,158.0,3429000.0,21703.0,Off Market,2023-12-03,,,,False,False,True,True,True,True,,
+220,High Meadow Farm 220,Montrose,CO,185.0,818000.0,4422.0,Expired,2022-03-13,,,,True,True,False,True,False,False,,
+221,Pinon Acres 221,Park,CO,35.0,96000.0,2743.0,On Market,2025-08-25,,,,False,True,True,False,False,False,,
+222,Cottonwood Farm 222,La Plata,CO,243.0,1930000.0,7942.0,On Market,2025-01-30,,,,True,False,True,False,False,False,,
+223,Prairie Wind Ridge 223,Las Animas,CO,816.0,2553000.0,3129.0,On Market,2025-09-06,,,,True,True,True,True,True,True,,
+224,Cottonwood Farm 224,Pueblo,CO,70.0,750000.0,10714.0,On Market,2023-05-23,,,,True,True,True,False,True,False,,
+225,Willow Ridge 225,Park,CO,313.0,786000.0,2511.0,Sold,2022-08-28,2023-03-08,650000.0,192.0,True,False,True,False,False,False,2077.0,82.7
+226,Willow Acres 226,Kit Carson,CO,84.0,3133000.0,37298.0,Off Market,2025-10-17,,,,True,False,True,False,True,False,,
+227,Elk Run Acres 227,San Miguel,CO,109.0,1624000.0,14899.0,Sold,2024-07-06,2025-05-20,1484000.0,318.0,False,False,True,False,True,False,13615.0,91.4
+228,Blue Spruce Land 228,Rio Grande,CO,1038.0,3476000.0,3349.0,Under Contract,2024-10-28,,,,True,True,True,False,False,False,,
+229,Blue Spruce Land 229,Huerfano,CO,124.0,197000.0,1589.0,Sold,2021-11-18,2022-05-27,181000.0,190.0,True,False,True,False,False,False,1460.0,91.9
+230,Blue Spruce Acres 230,Routt,CO,357.0,2757000.0,7723.0,On Market,2025-03-10,,,,False,True,True,True,False,False,,
+231,Prairie Wind Meadows 231,Gunnison,CO,31.0,130000.0,4194.0,Off Market,2023-07-19,,,,True,True,True,False,False,False,,
+232,Aspen Meadows 232,Montrose,CO,1555.0,4027000.0,2590.0,Under Contract,2024-09-23,,,,True,False,True,False,False,False,,
+233,Sage Creek Farm 233,Pueblo,CO,414.0,2702000.0,6527.0,Sold,2024-12-23,2025-07-14,2376000.0,203.0,False,True,True,False,True,False,5739.0,87.9
+234,Canyon Land 234,Saguache,CO,182.0,182000.0,1000.0,Expired,2021-07-06,,,,False,False,True,False,False,True,,
+235,Silver Fork Land 235,Kit Carson,CO,403.0,194000.0,481.0,Sold,2021-06-24,2021-11-17,173000.0,146.0,False,True,True,False,False,False,429.0,89.2
+236,Blue Spruce Meadows 236,Weld,CO,50.0,214000.0,4280.0,On Market,2021-04-25,,,,True,True,True,False,False,False,,
+237,Canyon Farm 237,Mesa,CO,761.0,1884000.0,2476.0,Sold,2024-02-06,2024-09-14,1766000.0,221.0,False,False,False,True,True,False,2321.0,93.7
+238,Elk Run Land 238,Weld,CO,157.0,1254000.0,7987.0,Under Contract,2025-05-30,,,,True,True,True,False,True,False,,
+239,Pinon Acres 239,Pitkin,CO,178.0,2333000.0,13107.0,Sold,2021-02-22,2021-05-25,2096000.0,92.0,False,False,True,True,False,False,11775.0,89.8
+240,Cottonwood Meadows 240,Grand,CO,131.0,1292000.0,9863.0,Off Market,2021-09-01,,,,False,True,False,True,True,False,,
+241,High Meadow Acres 241,Elbert,CO,120.0,885000.0,7375.0,Sold,2023-05-06,2023-11-03,828000.0,181.0,False,False,True,True,True,True,6900.0,93.6
+242,Red Mesa Farm 242,Weld,CO,456.0,982000.0,2154.0,Sold,2022-11-20,2023-03-21,778000.0,121.0,True,True,False,True,False,False,1706.0,79.2
+243,Cottonwood Land 243,Jefferson,CO,288.0,1969000.0,6837.0,Off Market,2021-07-01,,,,True,True,True,False,False,False,,
+244,Aspen Meadows 244,Archuleta,CO,436.0,1531000.0,3511.0,Sold,2023-12-10,2024-01-08,1518000.0,29.0,False,False,False,False,True,False,3482.0,99.2
+245,Red Mesa Land 245,Saguache,CO,218.0,805000.0,3693.0,On Market,2025-05-13,,,,False,True,False,False,True,True,,
+246,Blue Spruce Ridge 246,Washington,CO,377.0,847000.0,2247.0,On Market,2022-01-08,,,,False,True,False,True,True,False,,
+247,Aspen Ranch 247,Saguache,CO,142.0,89000.0,627.0,Sold,2021-01-05,2021-02-15,78000.0,41.0,False,False,True,False,False,False,549.0,87.6
+248,Sage Creek Meadows 248,Montrose,CO,2287.0,8018000.0,3506.0,Sold,2022-02-01,2022-04-24,8073000.0,82.0,False,False,True,False,True,False,3530.0,100.7
+249,Canyon Ranch 249,Custer,CO,42.0,556000.0,13238.0,On Market,2021-11-21,,,,True,False,False,True,True,False,,
+250,Aspen Meadows 250,Delta,CO,827.0,2631000.0,3181.0,Sold,2023-04-01,2023-06-30,2698000.0,90.0,True,False,True,False,True,False,3262.0,102.5
+251,Prairie Wind Ridge 251,Las Animas,CO,925.0,857000.0,926.0,On Market,2021-07-08,,,,True,False,True,False,True,False,,
+252,Elk Run Ranch 252,Washington,CO,90.0,1001000.0,11122.0,On Market,2022-09-28,,,,True,False,False,True,True,False,,
+253,Elk Run Land 253,Mesa,CO,2286.0,6789000.0,2970.0,Sold,2021-07-30,2022-01-06,6660000.0,160.0,True,False,True,False,True,False,2913.0,98.1
+254,Pinon Land 254,Jefferson,CO,626.0,5902000.0,9428.0,On Market,2024-04-05,,,,False,True,True,False,False,False,,
+255,Elk Run Ridge 255,Jefferson,CO,610.0,5311000.0,8707.0,Under Contract,2023-04-06,,,,False,True,True,True,True,False,,
+256,Red Mesa Ranch 256,Rio Blanco,CO,227.0,4469000.0,19687.0,Under Contract,2021-05-13,,,,False,False,True,False,True,False,,
+257,Aspen Land 257,Elbert,CO,175.0,1081000.0,6177.0,On Market,2021-03-18,,,,True,False,True,False,True,False,,
+258,Elk Run Ridge 258,Routt,CO,177.0,1452000.0,8203.0,On Market,2023-05-11,,,,False,False,True,False,True,False,,
+259,Pinon Meadows 259,Eagle,CO,332.0,5322000.0,16030.0,Sold,2023-11-08,2024-10-13,5452000.0,340.0,False,True,True,False,True,False,16422.0,102.4
+260,Prairie Wind Ridge 260,Saguache,CO,958.0,2160000.0,2255.0,On Market,2021-11-03,,,,False,True,False,False,True,False,,
+261,Willow Land 261,Gunnison,CO,266.0,1821000.0,6846.0,Sold,2022-07-24,2022-08-07,1592000.0,14.0,False,False,True,False,True,False,5985.0,87.4
+262,Cottonwood Acres 262,Elbert,CO,84.0,1361000.0,16202.0,Under Contract,2023-12-04,,,,False,False,True,False,True,False,,
+263,Elk Run Ranch 263,Park,CO,523.0,1480000.0,2830.0,Sold,2023-04-10,2023-10-29,1370000.0,202.0,False,True,True,False,False,True,2620.0,92.6
+264,Pinon Ranch 264,Gunnison,CO,579.0,4359000.0,7528.0,Sold,2021-07-24,2021-11-24,4037000.0,123.0,False,False,False,False,True,False,6972.0,92.6
+265,Prairie Wind Meadows 265,Kit Carson,CO,437.0,251000.0,574.0,Expired,2022-11-20,,,,False,False,False,True,False,False,,
+266,Silver Fork Land 266,Gunnison,CO,481.0,2435000.0,5062.0,On Market,2021-12-14,,,,True,False,True,False,False,False,,
+267,Aspen Meadows 267,Park,CO,166.0,910000.0,5482.0,Off Market,2025-06-20,,,,True,True,True,False,True,False,,
+268,Blue Spruce Farm 268,Gunnison,CO,83.0,2083000.0,25096.0,Off Market,2024-11-15,,,,True,False,True,False,True,False,,
+269,Willow Farm 269,Grand,CO,88.0,3533000.0,40148.0,Sold,2022-07-04,2023-04-27,3171000.0,297.0,False,False,True,False,True,False,36034.0,89.8
+270,Willow Ridge 270,San Miguel,CO,40.0,777000.0,19425.0,On Market,2022-02-18,,,,False,False,True,False,True,False,,
+271,Cottonwood Farm 271,Eagle,CO,282.0,3629000.0,12869.0,On Market,2021-08-25,,,,False,True,True,False,False,True,,
+272,Cottonwood Ridge 272,Gunnison,CO,202.0,1702000.0,8426.0,Expired,2024-07-21,,,,True,False,True,True,True,False,,
+273,Red Mesa Meadows 273,Eagle,CO,139.0,1489000.0,10712.0,On Market,2025-06-05,,,,True,False,True,True,False,False,,
+274,Pinon Ranch 274,Saguache,CO,20.0,226000.0,11300.0,Off Market,2022-04-26,,,,False,True,True,False,True,False,,
+275,Canyon Ridge 275,Las Animas,CO,59.0,85000.0,1441.0,Sold,2024-02-01,2024-03-02,89000.0,30.0,True,False,False,False,False,False,1508.0,104.7
+276,Sage Creek Acres 276,Montrose,CO,714.0,1713000.0,2399.0,Sold,2022-02-18,2023-02-16,1549000.0,363.0,False,False,True,True,False,True,2169.0,90.4
+277,Willow Ridge 277,Park,CO,109.0,313000.0,2872.0,Sold,2025-06-02,2025-07-13,288000.0,41.0,True,False,True,True,False,True,2642.0,92.0
+278,Red Mesa Ranch 278,La Plata,CO,321.0,1794000.0,5589.0,On Market,2022-06-11,,,,False,True,True,True,False,False,,
+279,Aspen Meadows 279,Washington,CO,51.0,30000.0,588.0,Sold,2021-06-19,2021-12-24,27000.0,188.0,False,False,False,False,False,False,529.0,90.0
+280,Silver Fork Acres 280,Elbert,CO,997.0,2102000.0,2108.0,Expired,2025-03-31,,,,False,True,True,False,True,True,,
+281,Prairie Wind Meadows 281,San Miguel,CO,189.0,3888000.0,20571.0,On Market,2025-07-23,,,,True,False,True,False,True,False,,
+282,Blue Spruce Farm 282,Larimer,CO,298.0,3671000.0,12319.0,Expired,2022-12-01,,,,False,False,True,True,True,False,,
+283,Aspen Farm 283,Jefferson,CO,2529.0,27267000.0,10782.0,Expired,2025-05-16,,,,False,True,True,True,True,True,,
+284,Aspen Ridge 284,Jefferson,CO,1081.0,6454000.0,5970.0,On Market,2022-03-06,,,,False,True,False,True,False,False,,
+285,Elk Run Ridge 285,Rio Grande,CO,159.0,839000.0,5277.0,Sold,2022-04-22,2022-11-18,791000.0,210.0,False,True,True,False,True,False,4975.0,94.3
+286,Cottonwood Acres 286,Montrose,CO,118.0,3154000.0,26729.0,On Market,2023-08-03,,,,True,False,True,True,True,False,,
+287,Willow Acres 287,Eagle,CO,156.0,1134000.0,7269.0,Sold,2023-11-23,2024-06-19,1130000.0,209.0,False,False,True,True,False,False,7244.0,99.6
+288,Blue Spruce Land 288,Custer,CO,376.0,969000.0,2577.0,Expired,2022-11-10,,,,True,False,True,False,True,False,,
+289,Blue Spruce Meadows 289,Archuleta,CO,197.0,1096000.0,5563.0,Off Market,2024-11-08,,,,True,True,True,False,False,False,,
+290,Red Mesa Ranch 290,Routt,CO,145.0,1368000.0,9434.0,Expired,2024-10-22,,,,False,True,True,False,True,False,,
+291,Blue Spruce Ranch 291,Elbert,CO,1027.0,2262000.0,2203.0,On Market,2021-08-01,,,,False,True,True,True,False,False,,
+292,Cottonwood Ranch 292,Eagle,CO,195.0,1905000.0,9769.0,On Market,2025-10-10,,,,True,False,True,True,False,False,,
+293,Blue Spruce Acres 293,Kit Carson,CO,2461.0,2433000.0,989.0,On Market,2021-10-08,,,,True,False,False,False,True,False,,
+294,Pinon Ranch 294,Routt,CO,242.0,1163000.0,4806.0,Off Market,2023-07-16,,,,True,False,False,False,False,False,,
+295,Elk Run Land 295,Elbert,CO,1434.0,3716000.0,2591.0,On Market,2023-01-15,,,,True,True,False,False,True,False,,
+296,Blue Spruce Land 296,Yuma,CO,320.0,347000.0,1084.0,On Market,2023-03-07,,,,False,False,True,False,False,False,,
+297,Elk Run Farm 297,Garfield,CO,605.0,1572000.0,2598.0,On Market,2021-08-15,,,,True,True,True,False,False,False,,
+298,Canyon Meadows 298,Weld,CO,103.0,3739000.0,36301.0,On Market,2022-08-27,,,,False,False,True,True,True,True,,
+299,Sage Creek Ranch 299,Weld,CO,90.0,217000.0,2411.0,On Market,2021-02-23,,,,True,False,False,False,False,False,,
+300,Willow Land 300,Huerfano,CO,356.0,326000.0,916.0,On Market,2025-09-10,,,,True,False,True,True,False,False,,
+301,Red Mesa Land 301,Weld,CO,621.0,1219000.0,1963.0,Off Market,2021-09-11,,,,False,False,True,True,False,False,,
+302,Pinon Ridge 302,Grand,CO,229.0,1355000.0,5917.0,Off Market,2023-05-01,,,,True,True,True,True,False,False,,
+303,Elk Run Ridge 303,Archuleta,CO,57.0,184000.0,3228.0,On Market,2022-01-16,,,,True,False,True,False,False,True,,
+304,Blue Spruce Acres 304,La Plata,CO,53.0,714000.0,13472.0,Off Market,2021-11-10,,,,False,True,False,False,True,False,,
+305,Aspen Land 305,Washington,CO,49.0,43000.0,878.0,Sold,2022-11-18,2023-04-13,40000.0,146.0,False,False,True,True,False,False,816.0,93.0
+306,Willow Ranch 306,Mesa,CO,34.0,92000.0,2706.0,Off Market,2025-09-02,,,,False,True,True,True,False,False,,
+307,Pinon Land 307,Custer,CO,247.0,1302000.0,5271.0,Sold,2023-04-22,2024-02-08,1148000.0,292.0,True,True,True,False,True,False,4648.0,88.2
+308,Silver Fork Acres 308,Huerfano,CO,717.0,1985000.0,2768.0,On Market,2025-08-19,,,,False,True,True,False,True,False,,
+309,Cottonwood Farm 309,Douglas,CO,217.0,2536000.0,11687.0,Sold,2024-12-26,2025-04-26,2549000.0,121.0,False,True,True,True,True,False,11747.0,100.5
+310,Silver Fork Farm 310,Gunnison,CO,20.0,528000.0,26400.0,On Market,2023-02-06,,,,False,False,False,True,True,True,,
+311,Pinon Acres 311,Mesa,CO,180.0,2130000.0,11833.0,Sold,2025-05-06,2025-07-10,2014000.0,65.0,True,False,True,False,True,False,11189.0,94.6
+312,Prairie Wind Acres 312,Montrose,CO,185.0,1625000.0,8784.0,Off Market,2022-09-05,,,,True,True,True,False,True,False,,
+313,Cottonwood Ranch 313,Jefferson,CO,1987.0,22443000.0,11295.0,Off Market,2023-06-02,,,,True,False,True,False,False,False,,
+314,Red Mesa Ridge 314,Custer,CO,48.0,354000.0,7375.0,Sold,2024-04-12,2024-09-21,320000.0,162.0,True,False,True,True,True,False,6667.0,90.4
+315,Red Mesa Land 315,Custer,CO,146.0,814000.0,5575.0,Sold,2023-11-04,2024-03-26,855000.0,143.0,False,True,True,True,True,False,5856.0,105.0
+316,Silver Fork Land 316,Fremont,CO,1319.0,3678000.0,2788.0,Off Market,2024-12-29,,,,True,True,True,False,False,False,,
+317,Prairie Wind Land 317,Custer,CO,353.0,3757000.0,10643.0,On Market,2021-10-14,,,,True,False,False,True,True,True,,
+318,High Meadow Acres 318,Las Animas,CO,397.0,1516000.0,3819.0,On Market,2023-05-28,,,,True,False,True,False,True,True,,
+319,Elk Run Farm 319,Park,CO,248.0,742000.0,2992.0,Sold,2024-03-15,2025-05-13,736000.0,424.0,False,True,True,True,False,False,2968.0,99.2
+320,Blue Spruce Ridge 320,Pueblo,CO,311.0,380000.0,1222.0,On Market,2022-08-06,,,,True,False,True,False,False,False,,
+321,Canyon Ranch 321,Yuma,CO,498.0,401000.0,805.0,Sold,2025-03-06,2025-07-17,377000.0,133.0,True,True,True,False,False,False,757.0,94.0
+322,Cottonwood Meadows 322,Mesa,CO,94.0,2103000.0,22372.0,On Market,2022-06-15,,,,True,True,True,False,True,False,,
+323,Willow Meadows 323,Fremont,CO,553.0,1022000.0,1848.0,Sold,2022-06-15,2022-11-24,850000.0,162.0,False,False,False,False,True,False,1537.0,83.2
+324,High Meadow Ridge 324,Archuleta,CO,52.0,176000.0,3385.0,Under Contract,2022-07-29,,,,True,False,True,False,False,True,,
+325,Elk Run Acres 325,Elbert,CO,311.0,897000.0,2884.0,Off Market,2024-04-05,,,,False,False,False,True,False,False,,
+326,High Meadow Ridge 326,Las Animas,CO,265.0,197000.0,743.0,Under Contract,2021-07-27,,,,True,True,True,False,False,False,,
+327,Cottonwood Ridge 327,Weld,CO,115.0,256000.0,2226.0,Sold,2021-09-09,2021-12-10,233000.0,92.0,True,True,True,True,False,False,2026.0,91.0
+328,Willow Farm 328,Archuleta,CO,215.0,967000.0,4498.0,Expired,2024-10-02,,,,True,True,True,False,True,True,,
+329,Aspen Acres 329,Huerfano,CO,114.0,2770000.0,24298.0,Under Contract,2021-12-31,,,,True,True,True,False,True,False,,
+330,Aspen Land 330,Park,CO,71.0,173000.0,2437.0,Sold,2021-07-04,2021-08-21,154000.0,48.0,True,True,False,True,False,False,2169.0,89.0
+331,Aspen Land 331,Moffat,CO,152.0,191000.0,1257.0,On Market,2022-04-10,,,,False,False,True,True,False,True,,
+332,Silver Fork Meadows 332,Larimer,CO,69.0,990000.0,14348.0,Under Contract,2022-12-03,,,,False,False,True,False,True,True,,
+333,Red Mesa Land 333,Moffat,CO,309.0,367000.0,1188.0,Sold,2021-02-28,2021-07-11,340000.0,133.0,True,False,True,True,False,False,1100.0,92.6
+334,Cottonwood Meadows 334,Washington,CO,66.0,909000.0,13773.0,Under Contract,2025-01-09,,,,True,True,False,False,True,True,,
+335,Aspen Land 335,Grand,CO,465.0,2422000.0,5209.0,Off Market,2021-07-26,,,,False,True,True,True,False,False,,
+336,Aspen Farm 336,Huerfano,CO,64.0,1327000.0,20734.0,Expired,2022-12-13,,,,True,False,True,False,True,False,,
+337,Aspen Acres 337,Routt,CO,121.0,1170000.0,9669.0,Expired,2021-12-22,,,,True,True,True,False,False,False,,
+338,Silver Fork Acres 338,Moffat,CO,114.0,351000.0,3079.0,Under Contract,2022-06-03,,,,True,False,False,False,True,False,,
+339,Willow Land 339,Routt,CO,885.0,7838000.0,8856.0,Expired,2021-03-21,,,,True,True,True,True,False,False,,
+340,Red Mesa Acres 340,Kit Carson,CO,311.0,392000.0,1260.0,Expired,2025-07-27,,,,True,False,True,False,False,False,,
+341,Prairie Wind Land 341,Gunnison,CO,176.0,1381000.0,7847.0,On Market,2025-07-08,,,,False,False,False,False,True,False,,
+342,Red Mesa Land 342,Pueblo,CO,371.0,430000.0,1159.0,Under Contract,2021-08-11,,,,False,False,True,False,False,False,,
+343,High Meadow Acres 343,Weld,CO,24.0,68000.0,2833.0,On Market,2021-12-14,,,,False,False,True,False,False,False,,
+344,Aspen Meadows 344,Saguache,CO,210.0,111000.0,529.0,On Market,2025-04-07,,,,True,False,True,False,False,False,,
+345,Silver Fork Ridge 345,Weld,CO,1792.0,5194000.0,2898.0,On Market,2023-01-01,,,,True,True,True,False,True,False,,
+346,Red Mesa Land 346,Weld,CO,253.0,653000.0,2581.0,Sold,2021-04-20,2021-08-18,646000.0,120.0,True,False,True,False,False,False,2553.0,98.9
+347,High Meadow Land 347,Pueblo,CO,236.0,350000.0,1483.0,On Market,2021-08-28,,,,True,False,True,False,False,False,,
+348,Cottonwood Ranch 348,Douglas,CO,391.0,3246000.0,8302.0,On Market,2022-12-29,,,,True,False,True,False,False,False,,
+349,Aspen Acres 349,Saguache,CO,563.0,919000.0,1632.0,On Market,2023-09-09,,,,True,False,True,True,True,False,,
+350,Pinon Farm 350,Routt,CO,27.0,162000.0,6000.0,Under Contract,2024-01-17,,,,True,True,True,False,False,False,,
+351,Silver Fork Land 351,Huerfano,CO,38.0,826000.0,21737.0,Off Market,2021-09-27,,,,True,False,True,False,True,False,,
+352,High Meadow Ranch 352,Gunnison,CO,274.0,2108000.0,7693.0,Expired,2022-10-14,,,,True,False,False,False,True,False,,
+353,High Meadow Meadows 353,Rio Grande,CO,104.0,385000.0,3702.0,Sold,2022-04-05,2022-07-24,368000.0,110.0,False,True,True,False,True,False,3538.0,95.6
+354,Blue Spruce Land 354,Rio Grande,CO,872.0,2479000.0,2843.0,On Market,2023-07-30,,,,True,True,True,False,True,False,,
+355,Blue Spruce Ridge 355,Mesa,CO,158.0,1958000.0,12392.0,Off Market,2022-07-20,,,,False,True,True,False,True,False,,
+356,Prairie Wind Meadows 356,Archuleta,CO,29.0,716000.0,24690.0,On Market,2021-12-26,,,,True,False,True,False,True,True,,
+357,Red Mesa Ranch 357,Rio Blanco,CO,58.0,92000.0,1586.0,Expired,2024-12-05,,,,False,True,True,False,False,False,,
+358,Cottonwood Ranch 358,Weld,CO,20.0,96000.0,4800.0,Under Contract,2023-09-29,,,,True,True,True,False,False,False,,
+359,Elk Run Farm 359,La Plata,CO,172.0,1039000.0,6041.0,Sold,2023-04-15,2023-11-09,1079000.0,208.0,False,True,False,False,True,False,6273.0,103.8
+360,Red Mesa Ridge 360,Saguache,CO,181.0,237000.0,1309.0,On Market,2021-08-25,,,,True,False,True,True,False,False,,
+361,Sage Creek Ridge 361,Kit Carson,CO,141.0,129000.0,915.0,On Market,2021-05-05,,,,True,True,True,True,False,False,,
+362,Cottonwood Land 362,Grand,CO,683.0,2669000.0,3908.0,Sold,2024-11-02,2025-05-14,2452000.0,193.0,False,True,True,False,False,False,3590.0,91.9
+363,Aspen Meadows 363,Grand,CO,774.0,2799000.0,3616.0,On Market,2025-09-01,,,,True,False,True,False,False,False,,
+364,Cottonwood Farm 364,Routt,CO,184.0,1302000.0,7076.0,Off Market,2023-10-25,,,,True,True,True,False,False,False,,
+365,Willow Acres 365,Las Animas,CO,23.0,40000.0,1739.0,Under Contract,2021-03-10,,,,False,False,True,False,False,True,,
+366,Elk Run Acres 366,Montrose,CO,421.0,985000.0,2340.0,Sold,2023-04-29,2023-08-31,931000.0,124.0,True,False,False,False,False,False,2211.0,94.5
+367,Silver Fork Ridge 367,Rio Blanco,CO,394.0,382000.0,970.0,On Market,2022-05-09,,,,False,True,True,False,False,False,,
+368,Prairie Wind Ranch 368,Las Animas,CO,304.0,2530000.0,8322.0,Sold,2021-04-07,2021-09-05,2398000.0,151.0,False,False,True,False,True,True,7888.0,94.8
+369,Red Mesa Land 369,Fremont,CO,617.0,2693000.0,4365.0,On Market,2021-09-08,,,,True,True,True,True,False,False,,
+370,Blue Spruce Acres 370,Yuma,CO,65.0,79000.0,1215.0,Under Contract,2023-05-30,,,,True,True,True,False,False,False,,
+371,Cottonwood Farm 371,Rio Blanco,CO,1813.0,2449000.0,1351.0,Sold,2023-01-22,2023-04-14,2154000.0,82.0,True,True,False,False,False,False,1188.0,88.0
+372,Sage Creek Ridge 372,Douglas,CO,80.0,494000.0,6175.0,Off Market,2023-09-19,,,,False,True,True,False,False,False,,
+373,Prairie Wind Acres 373,Custer,CO,483.0,1554000.0,3217.0,Sold,2024-05-05,2024-11-18,1447000.0,197.0,True,True,True,True,True,False,2996.0,93.1
+374,Willow Ridge 374,Park,CO,37.0,3012000.0,81405.0,On Market,2022-04-13,,,,True,False,True,False,True,False,,
+375,High Meadow Meadows 375,Gunnison,CO,83.0,1071000.0,12904.0,Off Market,2022-05-19,,,,True,True,True,True,False,False,,
+376,Red Mesa Meadows 376,Gunnison,CO,1081.0,7520000.0,6957.0,Under Contract,2024-04-07,,,,False,True,True,True,False,False,,
+377,Sage Creek Acres 377,Kit Carson,CO,167.0,103000.0,617.0,Under Contract,2021-12-13,,,,False,False,True,False,False,False,,
+378,High Meadow Land 378,Delta,CO,531.0,1667000.0,3139.0,Sold,2021-05-16,2021-10-22,1750000.0,159.0,False,False,True,True,False,True,3296.0,105.0
+379,High Meadow Acres 379,Custer,CO,282.0,546000.0,1936.0,Off Market,2025-02-11,,,,False,True,True,False,False,False,,
+380,Prairie Wind Land 380,Moffat,CO,197.0,112000.0,569.0,On Market,2022-01-03,,,,False,True,True,False,False,False,,
+381,Prairie Wind Ridge 381,Rio Grande,CO,921.0,3744000.0,4065.0,Sold,2021-08-01,2022-10-05,3419000.0,430.0,False,True,True,True,True,False,3712.0,91.3
+382,Canyon Acres 382,Kit Carson,CO,172.0,206000.0,1198.0,Off Market,2024-07-22,,,,False,True,True,False,False,False,,
+383,Sage Creek Meadows 383,Weld,CO,34.0,288000.0,8471.0,On Market,2023-07-26,,,,False,False,True,False,True,False,,
+384,Sage Creek Farm 384,Mesa,CO,95.0,265000.0,2789.0,Off Market,2021-09-17,,,,True,False,True,False,False,False,,
+385,Pinon Ranch 385,Custer,CO,392.0,2055000.0,5242.0,Sold,2025-02-05,2025-05-23,2048000.0,107.0,False,True,True,False,True,False,5224.0,99.7
+386,Red Mesa Ridge 386,Garfield,CO,333.0,1087000.0,3264.0,On Market,2022-03-09,,,,False,True,False,False,False,True,,
+387,Cottonwood Meadows 387,Moffat,CO,42.0,715000.0,17024.0,On Market,2024-04-04,,,,True,False,True,True,True,False,,
+388,Silver Fork Farm 388,Pueblo,CO,103.0,535000.0,5194.0,Off Market,2024-02-20,,,,True,False,True,True,True,False,,
+389,Pinon Acres 389,Grand,CO,119.0,432000.0,3630.0,Off Market,2024-12-31,,,,True,True,True,False,False,False,,
+390,Canyon Acres 390,Elbert,CO,150.0,369000.0,2460.0,On Market,2024-07-06,,,,False,True,True,False,False,False,,
+391,Blue Spruce Acres 391,Huerfano,CO,52.0,2881000.0,55404.0,On Market,2024-05-22,,,,True,False,False,False,True,False,,
+392,High Meadow Meadows 392,Grand,CO,114.0,355000.0,3114.0,On Market,2021-04-01,,,,False,False,True,False,False,False,,
+393,Willow Acres 393,Saguache,CO,102.0,1076000.0,10549.0,On Market,2025-07-10,,,,True,True,True,True,True,True,,
+394,High Meadow Acres 394,Las Animas,CO,495.0,900000.0,1818.0,Under Contract,2021-08-11,,,,False,True,False,False,True,False,,
+395,Elk Run Ranch 395,Pitkin,CO,515.0,10993000.0,21346.0,On Market,2022-03-23,,,,True,True,False,True,True,False,,
+396,Blue Spruce Acres 396,Mesa,CO,189.0,634000.0,3354.0,On Market,2023-02-25,,,,False,True,False,False,False,False,,
+397,Pinon Meadows 397,Elbert,CO,146.0,258000.0,1767.0,On Market,2022-05-23,,,,False,False,True,False,False,False,,
+398,Prairie Wind Acres 398,Park,CO,255.0,396000.0,1553.0,Sold,2023-11-10,2024-05-26,348000.0,198.0,True,False,True,True,False,False,1365.0,87.9
+399,High Meadow Ridge 399,Mesa,CO,93.0,267000.0,2871.0,Under Contract,2021-04-04,,,,True,False,True,True,False,False,,
+400,Blue Spruce Meadows 400,Delta,CO,66.0,333000.0,5045.0,Under Contract,2023-03-10,,,,True,True,True,False,False,False,,
+401,Willow Farm 401,Park,CO,82.0,200000.0,2439.0,Sold,2022-09-08,2022-12-24,182000.0,107.0,True,True,True,True,False,False,2220.0,91.0
+402,Sage Creek Ranch 402,Yuma,CO,113.0,95000.0,841.0,Expired,2024-02-13,,,,False,False,True,False,False,False,,
+403,Canyon Farm 403,Weld,CO,65.0,725000.0,11154.0,Sold,2023-07-04,2024-05-05,761000.0,306.0,False,False,True,False,True,True,11708.0,105.0
+404,Willow Ridge 404,Grand,CO,261.0,3148000.0,12061.0,Off Market,2024-08-23,,,,False,True,True,True,True,True,,
+405,Willow Acres 405,Garfield,CO,473.0,2560000.0,5412.0,Under Contract,2021-10-17,,,,False,True,True,False,True,False,,
+406,Canyon Ranch 406,Washington,CO,42.0,55000.0,1310.0,On Market,2025-07-30,,,,True,False,True,True,False,False,,
+407,Canyon Farm 407,Park,CO,226.0,610000.0,2699.0,Off Market,2022-11-22,,,,False,False,True,True,False,False,,
+408,Blue Spruce Ridge 408,Elbert,CO,175.0,1637000.0,9354.0,Sold,2022-09-08,2023-04-26,1466000.0,230.0,False,False,True,False,True,False,8377.0,89.6
+409,Aspen Farm 409,Routt,CO,315.0,1830000.0,5810.0,Under Contract,2023-08-24,,,,True,False,True,False,False,True,,
+410,Canyon Ranch 410,Garfield,CO,217.0,579000.0,2668.0,On Market,2021-10-15,,,,False,False,True,False,False,False,,
+411,Red Mesa Ranch 411,Las Animas,CO,48.0,599000.0,12479.0,Sold,2024-12-04,2025-02-22,566000.0,80.0,True,False,True,True,True,False,11792.0,94.5
+412,Red Mesa Meadows 412,Las Animas,CO,58.0,687000.0,11845.0,Off Market,2022-04-10,,,,False,True,True,False,True,False,,
+413,Canyon Meadows 413,Routt,CO,227.0,1894000.0,8344.0,On Market,2025-06-21,,,,False,False,True,False,True,False,,
+414,Sage Creek Acres 414,Yuma,CO,648.0,1454000.0,2244.0,On Market,2021-09-18,,,,False,False,True,False,True,False,,
+415,High Meadow Farm 415,San Miguel,CO,22.0,367000.0,16682.0,On Market,2025-03-01,,,,True,True,True,False,False,False,,
+416,Elk Run Ranch 416,Jefferson,CO,316.0,1520000.0,4810.0,Sold,2022-11-25,2023-02-12,1485000.0,79.0,False,False,True,False,False,True,4699.0,97.7
+417,High Meadow Ridge 417,Gunnison,CO,767.0,7027000.0,9162.0,Off Market,2023-12-05,,,,True,True,True,True,True,False,,
+418,Blue Spruce Acres 418,Weld,CO,187.0,864000.0,4620.0,Under Contract,2025-03-16,,,,False,True,False,False,True,False,,
+419,Silver Fork Land 419,Larimer,CO,392.0,4944000.0,12612.0,Expired,2021-08-16,,,,True,True,True,False,True,False,,
+420,Silver Fork Acres 420,Yuma,CO,105.0,812000.0,7733.0,Sold,2022-09-03,2022-11-06,738000.0,64.0,False,False,True,False,True,False,7029.0,90.9
+421,Blue Spruce Ridge 421,Las Animas,CO,194.0,963000.0,4964.0,On Market,2025-07-28,,,,False,False,False,False,True,False,,
+422,Elk Run Acres 422,San Miguel,CO,40.0,471000.0,11775.0,On Market,2021-09-19,,,,True,False,False,False,False,True,,
+423,Red Mesa Land 423,Pitkin,CO,20.0,347000.0,17350.0,On Market,2021-07-01,,,,True,False,True,False,False,False,,
+424,Sage Creek Ranch 424,Eagle,CO,592.0,5248000.0,8865.0,Under Contract,2023-07-09,,,,False,False,True,True,False,False,,
+425,Blue Spruce Ranch 425,Saguache,CO,78.0,1713000.0,21962.0,On Market,2021-02-13,,,,True,False,False,False,True,False,,
+426,Red Mesa Ridge 426,Weld,CO,136.0,332000.0,2441.0,On Market,2025-10-12,,,,True,False,True,False,False,False,,
+427,Red Mesa Acres 427,Jefferson,CO,51.0,1178000.0,23098.0,Off Market,2025-05-10,,,,True,True,True,False,True,False,,
+428,Aspen Land 428,Elbert,CO,50.0,3019000.0,60380.0,Sold,2021-11-28,2022-11-05,2874000.0,342.0,True,False,True,False,True,False,57480.0,95.2
+429,Aspen Ranch 429,Eagle,CO,183.0,1422000.0,7770.0,On Market,2021-10-31,,,,False,False,True,True,False,False,,
+430,Silver Fork Ranch 430,Weld,CO,102.0,206000.0,2020.0,Under Contract,2024-10-01,,,,False,False,True,False,False,False,,
+431,Canyon Meadows 431,Kit Carson,CO,327.0,2470000.0,7554.0,Sold,2023-07-06,2023-10-14,2353000.0,100.0,True,True,True,False,True,False,7196.0,95.3
+432,Pinon Acres 432,Rio Blanco,CO,354.0,1144000.0,3232.0,Off Market,2024-12-20,,,,True,False,True,False,True,False,,
+433,High Meadow Land 433,Moffat,CO,308.0,356000.0,1156.0,Under Contract,2025-08-31,,,,True,False,True,False,False,False,,
+434,High Meadow Meadows 434,Elbert,CO,283.0,714000.0,2523.0,On Market,2022-12-08,,,,True,True,True,False,False,False,,
+435,Canyon Meadows 435,San Miguel,CO,1153.0,10253000.0,8892.0,On Market,2022-03-23,,,,False,False,False,False,False,True,,
+436,Sage Creek Acres 436,Larimer,CO,72.0,1528000.0,21222.0,On Market,2023-12-27,,,,True,True,True,False,True,False,,
+437,Blue Spruce Ridge 437,Grand,CO,208.0,2185000.0,10505.0,Under Contract,2024-01-23,,,,False,True,False,True,True,False,,
+438,Pinon Farm 438,La Plata,CO,723.0,9266000.0,12816.0,Sold,2023-01-31,2023-06-24,8435000.0,144.0,False,True,False,False,True,False,11667.0,91.0
+439,Prairie Wind Ridge 439,Rio Blanco,CO,830.0,1671000.0,2013.0,Off Market,2022-06-11,,,,False,False,True,False,True,False,,
+440,Sage Creek Acres 440,Huerfano,CO,49.0,45000.0,918.0,Sold,2022-04-07,2022-09-06,37000.0,152.0,False,False,True,False,False,False,755.0,82.2
+441,Aspen Acres 441,Elbert,CO,158.0,349000.0,2209.0,Sold,2023-07-07,2023-12-25,347000.0,171.0,True,True,True,False,False,False,2196.0,99.4
+442,Elk Run Meadows 442,Gunnison,CO,916.0,4670000.0,5098.0,On Market,2023-01-20,,,,True,False,False,False,True,False,,
+443,Aspen Farm 443,Moffat,CO,375.0,675000.0,1800.0,On Market,2023-03-17,,,,True,True,True,True,False,False,,
+444,Willow Meadows 444,Larimer,CO,270.0,692000.0,2563.0,Sold,2021-06-17,2022-06-23,613000.0,371.0,False,False,True,False,False,True,2270.0,88.6
+445,Cottonwood Meadows 445,Douglas,CO,175.0,1041000.0,5949.0,Sold,2025-03-31,2025-06-25,1018000.0,86.0,False,False,False,False,False,False,5817.0,97.8
+446,Willow Farm 446,Moffat,CO,147.0,1041000.0,7082.0,Expired,2024-05-29,,,,True,False,True,True,True,False,,
+447,Willow Acres 447,Garfield,CO,298.0,2276000.0,7638.0,On Market,2025-06-06,,,,True,False,False,True,True,False,,
+448,Pinon Farm 448,Saguache,CO,169.0,1068000.0,6320.0,Under Contract,2024-12-30,,,,True,False,True,False,True,False,,
+449,Prairie Wind Acres 449,Eagle,CO,210.0,2196000.0,10457.0,On Market,2023-12-26,,,,False,False,True,True,True,True,,
+450,Pinon Land 450,Huerfano,CO,239.0,930000.0,3891.0,Under Contract,2022-06-26,,,,False,True,True,False,True,False,,
+451,Canyon Ranch 451,San Miguel,CO,108.0,1963000.0,18176.0,On Market,2024-02-25,,,,False,True,True,True,True,True,,
+452,Sage Creek Meadows 452,Washington,CO,385.0,1146000.0,2977.0,Under Contract,2023-09-24,,,,False,True,True,False,True,False,,
+453,Blue Spruce Meadows 453,Moffat,CO,4692.0,4153000.0,885.0,On Market,2025-06-14,,,,True,False,False,True,True,False,,
+454,High Meadow Acres 454,Gunnison,CO,34.0,210000.0,6176.0,On Market,2022-02-13,,,,False,False,True,False,False,False,,
+455,Blue Spruce Meadows 455,Routt,CO,309.0,2087000.0,6754.0,Sold,2021-02-15,2021-07-29,2191000.0,164.0,False,False,True,False,False,False,7091.0,105.0
+456,Prairie Wind Ranch 456,Larimer,CO,99.0,1280000.0,12929.0,Sold,2021-08-13,2022-11-09,1249000.0,453.0,True,True,False,False,True,False,12616.0,97.6
+457,Willow Acres 457,Garfield,CO,403.0,782000.0,1940.0,Sold,2021-11-05,2023-03-28,779000.0,508.0,False,True,True,False,False,False,1933.0,99.6
+458,Blue Spruce Meadows 458,Mesa,CO,231.0,2404000.0,10407.0,On Market,2024-03-13,,,,True,False,True,False,True,False,,
+459,High Meadow Farm 459,Weld,CO,490.0,3095000.0,6316.0,Expired,2021-09-16,,,,False,False,False,True,True,False,,
+460,Elk Run Acres 460,Huerfano,CO,756.0,650000.0,860.0,On Market,2021-08-25,,,,False,True,True,False,False,False,,
+461,Pinon Ranch 461,Rio Grande,CO,269.0,1277000.0,4747.0,Sold,2022-11-30,2023-04-02,1149000.0,123.0,False,True,True,False,True,False,4271.0,90.0
+462,Pinon Ranch 462,Gunnison,CO,722.0,4500000.0,6233.0,Off Market,2024-10-08,,,,False,True,True,False,True,False,,
+463,Prairie Wind Meadows 463,Pueblo,CO,20.0,329000.0,16450.0,Under Contract,2023-01-18,,,,True,False,True,False,True,False,,
+464,Red Mesa Meadows 464,Park,CO,1169.0,3913000.0,3347.0,Sold,2022-04-24,2022-07-08,3534000.0,75.0,False,True,True,False,False,False,3023.0,90.3
+465,Elk Run Meadows 465,Saguache,CO,326.0,217000.0,666.0,Sold,2022-05-16,2022-07-28,202000.0,73.0,False,True,True,False,False,False,620.0,93.1
+466,Blue Spruce Acres 466,Moffat,CO,682.0,1847000.0,2708.0,On Market,2024-12-11,,,,False,False,True,True,True,False,,
+467,Canyon Farm 467,Las Animas,CO,61.0,6309000.0,103426.0,Sold,2023-02-02,2024-03-26,5976000.0,418.0,False,True,True,True,True,True,97967.0,94.7
+468,Red Mesa Acres 468,Kit Carson,CO,92.0,1062000.0,11543.0,Sold,2022-10-11,2023-12-24,1006000.0,439.0,True,True,True,True,True,False,10935.0,94.7
+469,Blue Spruce Ranch 469,Gunnison,CO,256.0,1652000.0,6453.0,Off Market,2024-09-23,,,,False,True,True,False,False,False,,
+470,Elk Run Ranch 470,La Plata,CO,216.0,1820000.0,8426.0,Off Market,2022-10-12,,,,False,False,True,False,True,False,,
+471,Aspen Farm 471,Montrose,CO,296.0,1348000.0,4554.0,On Market,2022-09-20,,,,True,True,True,False,False,False,,
+472,Sage Creek Ranch 472,Mesa,CO,687.0,1733000.0,2523.0,On Market,2024-08-14,,,,False,True,True,False,False,False,,
+473,Canyon Land 473,Grand,CO,34.0,3459000.0,101735.0,Sold,2022-07-31,2022-09-21,3227000.0,52.0,False,True,False,True,True,True,94912.0,93.3
+474,Elk Run Acres 474,Grand,CO,612.0,2565000.0,4191.0,Sold,2023-06-18,2023-07-22,2554000.0,34.0,False,False,True,False,False,False,4173.0,99.6
+475,Canyon Ridge 475,Douglas,CO,222.0,2757000.0,12419.0,Sold,2024-03-15,2025-01-13,2357000.0,304.0,False,False,True,True,True,True,10617.0,85.5
+476,Red Mesa Ridge 476,Park,CO,178.0,1020000.0,5730.0,Sold,2021-12-20,2022-04-16,1071000.0,117.0,True,True,True,False,True,True,6017.0,105.0
+477,Prairie Wind Ranch 477,Delta,CO,47.0,755000.0,16064.0,Sold,2021-08-14,2021-12-04,699000.0,112.0,False,True,True,False,True,False,14872.0,92.6
+478,Canyon Acres 478,Saguache,CO,373.0,2803000.0,7515.0,Expired,2025-02-05,,,,True,True,False,False,True,False,,
+479,Canyon Land 479,Huerfano,CO,20.0,30000.0,1500.0,Sold,2022-06-07,2022-09-12,27000.0,97.0,False,False,True,True,False,True,1350.0,90.0
+480,Red Mesa Ridge 480,Montrose,CO,435.0,1660000.0,3816.0,On Market,2022-08-22,,,,False,False,True,True,False,False,,
+481,Blue Spruce Ridge 481,Montrose,CO,46.0,4204000.0,91391.0,On Market,2023-11-04,,,,False,False,True,False,True,True,,
+482,Sage Creek Farm 482,Larimer,CO,233.0,1812000.0,7777.0,Sold,2021-06-30,2021-11-18,1642000.0,141.0,False,True,True,True,True,False,7047.0,90.6
+483,Canyon Meadows 483,Saguache,CO,194.0,163000.0,840.0,On Market,2021-03-22,,,,False,False,True,False,False,False,,
+484,Canyon Acres 484,Park,CO,751.0,2589000.0,3447.0,On Market,2023-01-03,,,,False,False,False,False,True,True,,
+485,Pinon Farm 485,San Miguel,CO,182.0,4111000.0,22588.0,On Market,2025-09-01,,,,True,True,True,True,True,False,,
+486,Canyon Ridge 486,Montrose,CO,106.0,521000.0,4915.0,Off Market,2023-10-08,,,,False,True,True,True,False,False,,
+487,Blue Spruce Acres 487,Mesa,CO,129.0,356000.0,2760.0,Expired,2023-10-16,,,,False,True,True,False,False,False,,
+488,Red Mesa Land 488,Jefferson,CO,837.0,9651000.0,11530.0,Sold,2023-12-10,2025-02-04,8563000.0,422.0,True,False,True,False,False,False,10231.0,88.7
+489,Aspen Land 489,Rio Grande,CO,386.0,1753000.0,4541.0,On Market,2025-02-24,,,,False,False,True,False,True,False,,
+490,Pinon Land 490,Rio Grande,CO,147.0,2291000.0,15585.0,Sold,2025-01-10,2025-04-12,2067000.0,92.0,False,False,True,False,True,False,14061.0,90.2
+491,Cottonwood Ridge 491,Moffat,CO,172.0,600000.0,3488.0,Sold,2021-02-12,2021-10-26,575000.0,256.0,False,False,True,True,True,False,3343.0,95.8
+492,Pinon Land 492,Huerfano,CO,42.0,84000.0,2000.0,Expired,2023-08-11,,,,False,True,True,False,False,True,,
+493,Canyon Land 493,Las Animas,CO,331.0,2128000.0,6429.0,Sold,2023-08-21,2024-04-09,2081000.0,232.0,True,True,False,False,True,True,6287.0,97.8
+494,Canyon Farm 494,Park,CO,35.0,632000.0,18057.0,Under Contract,2022-01-29,,,,False,True,True,False,True,False,,
+495,Canyon Acres 495,Weld,CO,484.0,1621000.0,3349.0,Expired,2025-09-13,,,,True,False,False,False,True,False,,
+496,Silver Fork Acres 496,Archuleta,CO,252.0,650000.0,2579.0,Sold,2022-04-06,2022-12-31,598000.0,269.0,True,False,True,False,False,True,2373.0,92.0
+497,Willow Meadows 497,Delta,CO,2697.0,4707000.0,1745.0,On Market,2025-01-07,,,,False,True,True,False,False,False,,
+498,Silver Fork Acres 498,Huerfano,CO,69.0,122000.0,1768.0,Sold,2021-06-27,2021-10-23,112000.0,118.0,True,True,False,False,False,False,1623.0,91.8
+499,Blue Spruce Ridge 499,Custer,CO,198.0,921000.0,4652.0,Sold,2023-11-26,2024-05-14,836000.0,170.0,True,False,True,False,True,True,4222.0,90.8
+500,Aspen Acres 500,La Plata,CO,1454.0,14261000.0,9808.0,On Market,2024-07-19,,,,False,False,True,False,False,True,,
+501,Silver Fork Ranch 501,Moffat,CO,769.0,1430000.0,1860.0,Expired,2023-06-07,,,,True,False,True,True,True,False,,
+502,Sage Creek Farm 502,Washington,CO,106.0,1766000.0,16660.0,On Market,2021-07-06,,,,True,True,True,False,True,False,,
+503,Sage Creek Acres 503,Kit Carson,CO,278.0,2992000.0,10763.0,Sold,2021-08-07,2021-11-02,2579000.0,87.0,True,False,False,False,True,False,9277.0,86.2
+504,Pinon Land 504,La Plata,CO,220.0,1791000.0,8141.0,On Market,2023-12-03,,,,False,False,True,True,False,False,,
+505,Silver Fork Land 505,La Plata,CO,296.0,3007000.0,10159.0,On Market,2025-02-27,,,,True,False,False,False,True,True,,
+506,Canyon Ridge 506,Weld,CO,106.0,290000.0,2736.0,Sold,2023-11-17,2024-07-17,242000.0,243.0,False,False,True,False,False,False,2283.0,83.4
+507,Sage Creek Meadows 507,Park,CO,200.0,720000.0,3600.0,Off Market,2021-06-27,,,,False,False,True,False,True,False,,
+508,Pinon Land 508,Elbert,CO,41.0,853000.0,20805.0,Under Contract,2024-10-14,,,,True,False,True,False,True,False,,
+509,Canyon Land 509,La Plata,CO,254.0,920000.0,3622.0,Sold,2023-03-20,2023-10-18,814000.0,212.0,False,False,False,True,False,False,3205.0,88.5
+510,Cottonwood Land 510,Grand,CO,353.0,1158000.0,3280.0,On Market,2021-05-12,,,,True,True,True,True,False,False,,
+511,Elk Run Ranch 511,Eagle,CO,173.0,3293000.0,19035.0,Sold,2022-10-10,2023-04-27,2867000.0,199.0,True,True,False,True,True,False,16572.0,87.1
+512,Willow Farm 512,Elbert,CO,40.0,59000.0,1475.0,Sold,2021-12-24,2022-05-13,57000.0,140.0,True,False,True,False,False,False,1425.0,96.6
+513,Cottonwood Meadows 513,Eagle,CO,621.0,4949000.0,7969.0,Off Market,2025-10-03,,,,False,False,True,False,True,False,,
+514,Cottonwood Ridge 514,Park,CO,323.0,2511000.0,7774.0,Under Contract,2025-05-20,,,,True,True,True,False,True,False,,
+515,Aspen Land 515,Fremont,CO,103.0,209000.0,2029.0,Off Market,2021-07-06,,,,False,True,True,True,False,False,,
+516,Aspen Land 516,Gunnison,CO,164.0,987000.0,6018.0,Off Market,2023-10-05,,,,True,False,False,True,False,False,,
+517,Prairie Wind Meadows 517,Park,CO,46.0,518000.0,11261.0,Sold,2021-01-13,2021-05-30,474000.0,137.0,False,False,True,False,True,True,10304.0,91.5
+518,Elk Run Ranch 518,Rio Blanco,CO,75.0,573000.0,7640.0,Under Contract,2023-03-17,,,,True,False,True,True,True,False,,
+519,Sage Creek Land 519,Pitkin,CO,125.0,2413000.0,19304.0,Off Market,2021-10-02,,,,True,False,True,False,False,False,,
+520,Elk Run Farm 520,Elbert,CO,799.0,3454000.0,4323.0,Expired,2024-08-08,,,,True,False,True,False,True,False,,
+521,Prairie Wind Meadows 521,Washington,CO,112.0,89000.0,795.0,Sold,2021-05-07,2022-07-14,88000.0,433.0,False,False,True,False,False,False,786.0,98.9
+522,Sage Creek Ranch 522,Custer,CO,431.0,1248000.0,2896.0,Under Contract,2025-05-08,,,,True,True,False,False,False,False,,
+523,Blue Spruce Land 523,Gunnison,CO,125.0,777000.0,6216.0,Sold,2022-02-11,2022-07-18,816000.0,157.0,False,True,True,True,False,False,6528.0,105.0
+524,Willow Meadows 524,Saguache,CO,285.0,1190000.0,4175.0,Under Contract,2022-04-08,,,,False,False,True,True,True,False,,
+525,Blue Spruce Acres 525,Grand,CO,190.0,838000.0,4411.0,Expired,2025-04-08,,,,False,True,True,True,False,False,,
+526,Elk Run Ridge 526,Custer,CO,550.0,2289000.0,4162.0,Expired,2025-05-06,,,,True,False,True,False,True,False,,
+527,High Meadow Acres 527,Pueblo,CO,125.0,734000.0,5872.0,On Market,2021-06-18,,,,False,False,True,False,True,False,,
+528,High Meadow Ridge 528,Garfield,CO,42.0,597000.0,14214.0,On Market,2021-07-11,,,,False,False,True,False,True,False,,
+529,Prairie Wind Land 529,Rio Blanco,CO,52.0,854000.0,16423.0,Off Market,2025-02-11,,,,False,True,True,True,True,True,,
+530,Cottonwood Farm 530,Park,CO,126.0,211000.0,1675.0,Under Contract,2025-09-17,,,,False,False,True,False,False,False,,
+531,Red Mesa Ranch 531,Las Animas,CO,59.0,56000.0,949.0,Off Market,2023-05-11,,,,False,True,False,True,False,False,,
+532,Elk Run Farm 532,Moffat,CO,338.0,182000.0,538.0,On Market,2021-10-18,,,,False,False,False,False,False,False,,
+533,Cottonwood Ranch 533,Montrose,CO,135.0,582000.0,4311.0,Off Market,2021-09-26,,,,False,True,False,False,False,False,,
+534,Sage Creek Land 534,Huerfano,CO,2662.0,3251000.0,1221.0,Under Contract,2022-04-14,,,,True,False,True,True,False,False,,
+535,Prairie Wind Ridge 535,Pitkin,CO,35.0,384000.0,10971.0,On Market,2024-04-21,,,,False,False,True,False,False,False,,
+536,Willow Ridge 536,Larimer,CO,272.0,1761000.0,6474.0,On Market,2021-06-20,,,,False,True,True,True,False,True,,
+537,Silver Fork Farm 537,Archuleta,CO,67.0,188000.0,2806.0,Under Contract,2024-02-03,,,,False,True,True,False,False,True,,
+538,Cottonwood Meadows 538,Gunnison,CO,131.0,381000.0,2908.0,On Market,2024-11-15,,,,False,False,True,False,False,True,,
+539,Aspen Farm 539,Gunnison,CO,255.0,2564000.0,10055.0,Off Market,2021-09-10,,,,True,True,True,False,True,False,,
+540,Silver Fork Meadows 540,Elbert,CO,20.0,51000.0,2550.0,On Market,2025-09-29,,,,True,True,False,False,False,False,,
+541,Willow Meadows 541,Garfield,CO,282.0,1067000.0,3784.0,On Market,2025-10-04,,,,True,False,False,False,True,False,,
+542,Elk Run Farm 542,Rio Grande,CO,1622.0,2954000.0,1821.0,On Market,2022-06-07,,,,False,False,True,True,True,False,,
+543,Red Mesa Farm 543,Elbert,CO,137.0,489000.0,3569.0,Expired,2021-07-17,,,,True,False,True,False,False,False,,
+544,Silver Fork Acres 544,Garfield,CO,289.0,1833000.0,6343.0,Under Contract,2022-07-28,,,,False,True,True,False,True,True,,
+545,Aspen Meadows 545,Gunnison,CO,645.0,2613000.0,4051.0,Off Market,2022-03-31,,,,False,False,True,True,True,False,,
+546,Pinon Meadows 546,Delta,CO,185.0,1235000.0,6676.0,Off Market,2022-05-07,,,,False,False,False,False,True,False,,
+547,Red Mesa Ranch 547,Montrose,CO,120.0,1368000.0,11400.0,On Market,2025-06-16,,,,True,False,False,False,True,True,,
+548,Red Mesa Farm 548,Routt,CO,20.0,241000.0,12050.0,Expired,2021-09-30,,,,False,True,True,False,False,False,,
+549,Aspen Land 549,Rio Blanco,CO,431.0,678000.0,1573.0,Sold,2022-07-12,2023-01-16,694000.0,188.0,True,True,True,True,False,True,1610.0,102.4
+550,Willow Acres 550,Delta,CO,195.0,767000.0,3933.0,Sold,2024-10-17,2025-01-06,655000.0,81.0,False,True,True,False,True,False,3359.0,85.4
+551,Blue Spruce Farm 551,Mesa,CO,76.0,270000.0,3553.0,On Market,2021-04-12,,,,True,False,True,False,False,False,,
+552,High Meadow Farm 552,Gunnison,CO,251.0,2627000.0,10466.0,On Market,2021-04-17,,,,True,True,True,True,False,False,,
+553,Red Mesa Acres 553,Larimer,CO,119.0,1147000.0,9639.0,Under Contract,2022-06-16,,,,True,False,True,True,False,False,,
+554,Blue Spruce Land 554,Yuma,CO,126.0,778000.0,6175.0,On Market,2025-08-31,,,,False,True,True,False,True,False,,
+555,Pinon Farm 555,San Miguel,CO,416.0,4260000.0,10240.0,Under Contract,2025-01-17,,,,True,True,True,False,True,False,,
+556,Pinon Meadows 556,Jefferson,CO,54.0,2177000.0,40315.0,Expired,2025-06-21,,,,False,True,True,False,True,False,,
+557,Prairie Wind Land 557,Park,CO,661.0,1565000.0,2368.0,Sold,2025-03-01,2025-08-12,1481000.0,164.0,False,False,True,True,True,False,2241.0,94.6
+558,Red Mesa Acres 558,La Plata,CO,51.0,297000.0,5824.0,On Market,2021-07-28,,,,False,False,True,False,False,False,,
+559,Sage Creek Ranch 559,Saguache,CO,110.0,341000.0,3100.0,Under Contract,2022-12-07,,,,True,True,False,False,True,False,,
+560,Elk Run Ridge 560,La Plata,CO,1657.0,8366000.0,5049.0,On Market,2023-07-21,,,,True,True,True,True,False,False,,
+561,Sage Creek Farm 561,Routt,CO,719.0,4056000.0,5641.0,Off Market,2021-10-21,,,,True,True,True,False,False,False,,
+562,Sage Creek Ridge 562,Jefferson,CO,244.0,3298000.0,13516.0,On Market,2025-10-14,,,,True,False,True,True,True,False,,
+563,Prairie Wind Acres 563,Elbert,CO,82.0,3777000.0,46061.0,Sold,2023-11-28,2024-05-21,3289000.0,175.0,False,True,True,True,True,True,40110.0,87.1
+564,Red Mesa Acres 564,Huerfano,CO,126.0,189000.0,1500.0,Sold,2025-02-09,2025-04-17,190000.0,67.0,True,False,True,False,False,False,1508.0,100.5
+565,Sage Creek Acres 565,Las Animas,CO,238.0,198000.0,832.0,Sold,2022-04-01,2023-02-16,208000.0,321.0,True,True,True,False,False,True,874.0,105.1
+566,Prairie Wind Ridge 566,Las Animas,CO,229.0,7320000.0,31965.0,Sold,2024-06-12,2025-01-18,7661000.0,220.0,True,True,True,True,True,False,33454.0,104.7
+567,Prairie Wind Ranch 567,Rio Blanco,CO,200.0,190000.0,950.0,On Market,2021-07-06,,,,False,False,False,False,False,False,,
+568,Blue Spruce Ranch 568,Eagle,CO,213.0,3111000.0,14606.0,Sold,2021-02-09,2021-06-24,2844000.0,135.0,True,False,True,True,False,False,13352.0,91.4
+569,Blue Spruce Land 569,Custer,CO,176.0,616000.0,3500.0,Off Market,2024-02-02,,,,False,True,True,False,False,False,,
+570,Prairie Wind Land 570,Archuleta,CO,48.0,852000.0,17750.0,On Market,2021-05-01,,,,True,False,False,False,True,True,,
+571,Silver Fork Farm 571,Fremont,CO,128.0,234000.0,1828.0,Sold,2022-05-02,2023-09-06,212000.0,492.0,False,True,True,False,False,True,1656.0,90.6
+572,Aspen Ridge 572,Elbert,CO,575.0,585000.0,1017.0,On Market,2024-10-29,,,,False,True,True,False,False,False,,
+573,Red Mesa Ridge 573,Mesa,CO,52.0,887000.0,17058.0,Sold,2023-05-26,2023-11-07,717000.0,165.0,True,True,False,False,True,False,13788.0,80.8
+574,Pinon Acres 574,Rio Blanco,CO,180.0,410000.0,2278.0,On Market,2022-10-25,,,,True,False,True,False,False,False,,
+575,High Meadow Land 575,Elbert,CO,93.0,231000.0,2484.0,Off Market,2022-05-27,,,,True,False,True,True,False,False,,
+576,Willow Ridge 576,La Plata,CO,247.0,1873000.0,7583.0,On Market,2024-03-22,,,,True,True,True,True,True,False,,
+577,Cottonwood Ridge 577,Yuma,CO,146.0,279000.0,1911.0,Under Contract,2025-08-07,,,,True,False,True,False,False,False,,
+578,Pinon Acres 578,Saguache,CO,1038.0,1286000.0,1239.0,On Market,2024-07-24,,,,False,False,False,True,False,False,,
+579,Blue Spruce Ridge 579,Elbert,CO,374.0,763000.0,2040.0,Sold,2022-09-24,2023-01-25,779000.0,123.0,False,False,True,False,False,False,2083.0,102.1
+580,High Meadow Farm 580,Fremont,CO,55.0,137000.0,2491.0,On Market,2023-01-14,,,,True,False,True,True,False,True,,
+581,Silver Fork Ranch 581,La Plata,CO,445.0,2709000.0,6088.0,Under Contract,2021-07-01,,,,False,False,True,False,True,True,,
+582,Elk Run Acres 582,Archuleta,CO,98.0,1570000.0,16020.0,Expired,2021-09-10,,,,True,False,True,True,True,False,,
+583,Prairie Wind Ridge 583,Routt,CO,120.0,3236000.0,26967.0,On Market,2022-04-18,,,,False,True,True,False,True,False,,
+584,Pinon Ridge 584,Montrose,CO,306.0,1248000.0,4078.0,Expired,2022-11-12,,,,True,False,True,False,False,False,,
+585,Aspen Ridge 585,Yuma,CO,131.0,760000.0,5802.0,On Market,2025-10-09,,,,False,False,False,True,True,False,,
+586,Red Mesa Ridge 586,Huerfano,CO,562.0,821000.0,1461.0,On Market,2025-03-14,,,,False,False,True,False,False,False,,
+587,High Meadow Ridge 587,Gunnison,CO,98.0,1343000.0,13704.0,Under Contract,2021-07-18,,,,True,False,True,False,True,False,,
+588,Blue Spruce Acres 588,Fremont,CO,115.0,1033000.0,8983.0,On Market,2022-08-06,,,,True,True,True,True,True,False,,
+589,Silver Fork Acres 589,Larimer,CO,110.0,631000.0,5736.0,Sold,2021-04-10,2022-04-27,551000.0,382.0,True,False,True,True,False,False,5009.0,87.3
+590,Cottonwood Land 590,San Miguel,CO,121.0,673000.0,5562.0,On Market,2021-04-21,,,,False,True,True,False,False,False,,
+591,Pinon Ranch 591,Kit Carson,CO,698.0,1378000.0,1974.0,Under Contract,2022-10-22,,,,False,False,True,False,True,False,,
+592,Aspen Ranch 592,Delta,CO,426.0,1507000.0,3538.0,On Market,2025-08-16,,,,False,True,True,True,True,False,,
+593,Silver Fork Land 593,Park,CO,1325.0,3414000.0,2577.0,Off Market,2021-11-22,,,,False,True,True,False,True,False,,
+594,Silver Fork Acres 594,Saguache,CO,2380.0,2900000.0,1218.0,On Market,2024-04-12,,,,False,False,False,True,True,True,,
+595,Aspen Acres 595,Pitkin,CO,75.0,1205000.0,16067.0,Expired,2022-11-23,,,,False,False,True,True,True,False,,
+596,Red Mesa Land 596,Douglas,CO,237.0,2389000.0,10080.0,On Market,2023-08-10,,,,False,False,True,False,False,False,,
+597,Prairie Wind Farm 597,Moffat,CO,64.0,378000.0,5906.0,Sold,2025-03-10,2025-05-07,360000.0,58.0,False,False,True,True,True,False,5625.0,95.2
+598,Prairie Wind Meadows 598,Huerfano,CO,97.0,1896000.0,19546.0,On Market,2024-12-30,,,,True,True,True,True,True,False,,
+599,Aspen Ridge 599,Garfield,CO,114.0,888000.0,7789.0,On Market,2024-12-28,,,,False,False,True,False,True,True,,
+600,Aspen Meadows 600,Huerfano,CO,73.0,604000.0,8274.0,On Market,2022-12-25,,,,True,True,True,True,True,False,,
+601,Pinon Ranch 601,Mesa,CO,73.0,221000.0,3027.0,Under Contract,2021-03-27,,,,True,False,False,True,False,True,,
+602,Elk Run Land 602,Rio Blanco,CO,189.0,647000.0,3423.0,On Market,2025-09-30,,,,False,False,True,False,True,False,,
+603,Cottonwood Meadows 603,Yuma,CO,61.0,691000.0,11328.0,On Market,2025-10-16,,,,True,True,True,False,True,False,,
+604,Aspen Meadows 604,Moffat,CO,533.0,394000.0,739.0,Expired,2025-02-18,,,,True,False,False,False,False,False,,
+605,Red Mesa Ridge 605,Pueblo,CO,84.0,237000.0,2821.0,On Market,2023-04-20,,,,True,False,True,False,False,False,,
+606,Prairie Wind Acres 606,Weld,CO,4204.0,8498000.0,2021.0,On Market,2022-05-09,,,,False,True,True,False,False,False,,
+607,Prairie Wind Ranch 607,Washington,CO,137.0,152000.0,1109.0,On Market,2021-11-04,,,,False,False,True,True,False,False,,
+608,Elk Run Farm 608,Grand,CO,237.0,1172000.0,4945.0,On Market,2022-10-16,,,,True,False,True,False,False,False,,
+609,Cottonwood Land 609,Moffat,CO,56.0,69000.0,1232.0,Sold,2022-08-12,2022-11-24,63000.0,104.0,True,True,True,True,False,False,1125.0,91.3
+610,Pinon Farm 610,Delta,CO,1320.0,3308000.0,2506.0,Off Market,2022-05-01,,,,True,False,False,True,False,False,,
+611,Cottonwood Land 611,Rio Grande,CO,713.0,1445000.0,2027.0,On Market,2025-07-31,,,,False,True,True,False,True,False,,
+612,Cottonwood Ranch 612,Las Animas,CO,300.0,413000.0,1377.0,On Market,2024-03-06,,,,True,True,True,False,False,False,,
+613,Pinon Ranch 613,Pueblo,CO,53.0,58000.0,1094.0,Under Contract,2022-01-28,,,,False,False,True,False,False,False,,
+614,Prairie Wind Acres 614,Garfield,CO,274.0,796000.0,2905.0,On Market,2024-01-31,,,,False,True,False,True,False,False,,
+615,Prairie Wind Ranch 615,Park,CO,68.0,1082000.0,15912.0,Sold,2024-05-25,2025-03-19,1136000.0,298.0,True,True,True,True,True,True,16706.0,105.0
+616,Pinon Ridge 616,Moffat,CO,1022.0,1369000.0,1340.0,Expired,2023-07-09,,,,False,False,False,False,False,False,,
+617,Elk Run Farm 617,Rio Blanco,CO,515.0,4127000.0,8014.0,On Market,2025-07-25,,,,False,True,True,False,True,False,,
+618,Silver Fork Farm 618,Fremont,CO,243.0,780000.0,3210.0,On Market,2025-08-27,,,,False,False,True,False,False,False,,
+619,Prairie Wind Ranch 619,Grand,CO,20.0,469000.0,23450.0,Off Market,2023-01-31,,,,True,False,False,True,True,False,,
+620,Willow Ranch 620,San Miguel,CO,78.0,1016000.0,13026.0,Under Contract,2023-04-12,,,,False,True,True,True,False,False,,
+621,Canyon Land 621,Weld,CO,453.0,668000.0,1475.0,Off Market,2022-01-18,,,,False,False,True,False,False,False,,
+622,Aspen Acres 622,La Plata,CO,786.0,5924000.0,7537.0,Off Market,2024-10-11,,,,False,True,False,False,True,False,,
+623,Prairie Wind Acres 623,Garfield,CO,705.0,2442000.0,3464.0,On Market,2025-06-27,,,,False,False,True,True,True,False,,
+624,Pinon Ranch 624,Mesa,CO,41.0,657000.0,16024.0,Sold,2024-03-04,2024-06-08,677000.0,96.0,False,True,True,True,True,False,16512.0,103.0
+625,Red Mesa Ranch 625,Garfield,CO,302.0,929000.0,3076.0,Under Contract,2021-12-20,,,,False,False,True,True,False,False,,
+626,Aspen Ranch 626,Montrose,CO,639.0,3156000.0,4939.0,Under Contract,2023-07-02,,,,False,True,True,True,False,False,,
+627,Elk Run Ridge 627,Weld,CO,39.0,139000.0,3564.0,Under Contract,2024-10-30,,,,True,False,True,False,False,False,,
+628,Blue Spruce Farm 628,Routt,CO,218.0,2697000.0,12372.0,Sold,2021-03-16,2021-10-23,2671000.0,221.0,True,True,True,True,True,True,12252.0,99.0
+629,Blue Spruce Farm 629,Rio Grande,CO,293.0,572000.0,1952.0,Off Market,2023-11-05,,,,True,True,True,False,False,False,,
+630,Pinon Acres 630,Weld,CO,160.0,659000.0,4119.0,On Market,2024-03-03,,,,False,False,False,False,False,False,,
+631,Cottonwood Acres 631,Kit Carson,CO,31.0,1057000.0,34097.0,On Market,2023-08-03,,,,True,False,True,False,True,True,,
+632,Sage Creek Ridge 632,Elbert,CO,156.0,919000.0,5891.0,Sold,2024-02-05,2024-05-10,824000.0,95.0,False,False,True,False,True,False,5282.0,89.7
+633,Sage Creek Ranch 633,San Miguel,CO,156.0,2559000.0,16404.0,On Market,2025-04-26,,,,True,True,True,True,True,False,,
+634,Pinon Land 634,Custer,CO,188.0,1315000.0,6995.0,Under Contract,2021-08-08,,,,True,True,False,True,True,False,,
+635,Elk Run Farm 635,Eagle,CO,122.0,2098000.0,17197.0,On Market,2023-10-02,,,,False,True,True,True,True,False,,
+636,Prairie Wind Ridge 636,Grand,CO,138.0,1478000.0,10710.0,Under Contract,2024-11-01,,,,True,True,False,False,True,False,,
+637,Canyon Ridge 637,Las Animas,CO,211.0,463000.0,2194.0,Sold,2024-12-17,2025-02-04,399000.0,49.0,False,False,True,True,True,False,1891.0,86.2
+638,Willow Ranch 638,Moffat,CO,350.0,1023000.0,2923.0,On Market,2023-04-02,,,,True,False,True,False,True,False,,
+639,Blue Spruce Acres 639,Rio Blanco,CO,160.0,930000.0,5812.0,On Market,2025-10-22,,,,False,False,False,True,True,False,,
+640,Cottonwood Land 640,Washington,CO,143.0,95000.0,664.0,Sold,2022-07-25,2022-11-06,88000.0,104.0,True,True,False,True,False,False,615.0,92.6
+641,Red Mesa Ridge 641,Rio Blanco,CO,242.0,312000.0,1289.0,Under Contract,2023-02-15,,,,False,True,True,False,False,False,,
+642,Prairie Wind Ranch 642,Weld,CO,29.0,434000.0,14966.0,Sold,2024-12-21,2025-05-12,449000.0,142.0,False,False,True,False,True,True,15483.0,103.5
+643,Silver Fork Land 643,Eagle,CO,363.0,2417000.0,6658.0,On Market,2023-02-13,,,,True,True,True,False,False,False,,
+644,Prairie Wind Ranch 644,Jefferson,CO,220.0,2487000.0,11305.0,On Market,2022-08-28,,,,True,False,True,False,False,False,,
+645,Red Mesa Ridge 645,Huerfano,CO,229.0,915000.0,3996.0,On Market,2023-09-06,,,,True,True,False,True,True,False,,
+646,Silver Fork Ranch 646,Washington,CO,603.0,870000.0,1443.0,On Market,2023-12-31,,,,False,True,False,True,True,False,,
+647,Cottonwood Land 647,Pitkin,CO,28.0,1500000.0,53571.0,Expired,2025-09-04,,,,False,False,True,False,True,True,,
+648,Aspen Ridge 648,La Plata,CO,28.0,188000.0,6714.0,On Market,2023-12-24,,,,True,True,True,False,False,False,,
+649,Willow Ridge 649,Las Animas,CO,293.0,844000.0,2881.0,On Market,2021-11-23,,,,True,False,True,False,True,False,,
+650,Pinon Meadows 650,San Miguel,CO,218.0,2737000.0,12555.0,Off Market,2021-04-03,,,,False,True,True,True,True,False,,
+651,Elk Run Ridge 651,Montrose,CO,263.0,1170000.0,4449.0,Under Contract,2025-08-30,,,,False,True,True,False,False,False,,
+652,Pinon Meadows 652,Yuma,CO,135.0,135000.0,1000.0,Sold,2023-01-15,2023-10-13,135000.0,271.0,False,True,True,True,False,False,1000.0,100.0
+653,Blue Spruce Meadows 653,Las Animas,CO,442.0,1169000.0,2645.0,Under Contract,2021-12-21,,,,False,True,True,False,True,False,,
+654,Canyon Land 654,Jefferson,CO,586.0,5174000.0,8829.0,Expired,2022-01-28,,,,False,False,True,False,False,False,,
+655,Canyon Ranch 655,Elbert,CO,366.0,1428000.0,3902.0,On Market,2021-07-06,,,,False,True,False,False,True,False,,
+656,Pinon Land 656,Fremont,CO,167.0,241000.0,1443.0,On Market,2021-12-18,,,,True,False,True,False,False,False,,
+657,Canyon Ranch 657,Elbert,CO,24.0,49000.0,2042.0,Off Market,2024-10-05,,,,True,False,True,False,False,False,,
+658,Red Mesa Land 658,Park,CO,493.0,1912000.0,3878.0,Off Market,2024-02-27,,,,True,True,True,True,False,False,,
+659,Silver Fork Land 659,Saguache,CO,793.0,1834000.0,2313.0,Expired,2023-11-22,,,,False,True,True,False,True,False,,
+660,Blue Spruce Farm 660,Montrose,CO,433.0,2278000.0,5261.0,On Market,2021-01-21,,,,True,True,True,False,True,True,,
+661,Prairie Wind Ridge 661,Douglas,CO,87.0,514000.0,5908.0,Expired,2024-03-29,,,,False,False,True,False,False,False,,
+662,Aspen Ridge 662,Washington,CO,446.0,909000.0,2038.0,Sold,2025-09-02,2025-09-26,821000.0,24.0,False,False,True,False,True,True,1841.0,90.3
+663,Cottonwood Meadows 663,Larimer,CO,543.0,3133000.0,5770.0,Under Contract,2025-06-13,,,,False,True,True,False,False,True,,
+664,Willow Acres 664,Routt,CO,1130.0,5582000.0,4940.0,Off Market,2022-11-27,,,,False,False,False,True,True,False,,
+665,Aspen Farm 665,Fremont,CO,88.0,711000.0,8080.0,On Market,2023-11-23,,,,True,False,True,False,True,False,,
+666,Willow Farm 666,Moffat,CO,173.0,1079000.0,6237.0,On Market,2022-06-10,,,,False,True,True,False,True,False,,
+667,Willow Farm 667,Weld,CO,482.0,2189000.0,4541.0,Sold,2025-04-13,2025-09-12,2241000.0,152.0,True,True,True,False,True,False,4649.0,102.4
+668,Cottonwood Meadows 668,Garfield,CO,234.0,707000.0,3021.0,Off Market,2025-06-08,,,,False,False,False,False,False,False,,
+669,Willow Farm 669,Park,CO,68.0,795000.0,11691.0,On Market,2022-01-28,,,,False,True,True,False,True,False,,
+670,Canyon Acres 670,Montrose,CO,340.0,1228000.0,3612.0,Off Market,2023-05-07,,,,False,True,False,True,False,False,,
+671,Aspen Farm 671,Gunnison,CO,404.0,2622000.0,6490.0,Sold,2022-02-20,2022-05-03,2211000.0,72.0,False,True,True,False,False,False,5473.0,84.3
+672,Elk Run Land 672,Rio Grande,CO,241.0,508000.0,2108.0,On Market,2023-12-18,,,,True,False,True,False,False,False,,
+673,Sage Creek Meadows 673,Garfield,CO,277.0,793000.0,2863.0,Sold,2022-05-31,2022-09-19,688000.0,111.0,False,False,True,False,False,False,2484.0,86.8
+674,Prairie Wind Farm 674,Moffat,CO,168.0,155000.0,923.0,Expired,2024-05-09,,,,False,True,True,False,False,False,,
+675,Red Mesa Ridge 675,Saguache,CO,1039.0,728000.0,701.0,On Market,2025-09-24,,,,False,False,True,False,False,False,,
+676,Elk Run Ridge 676,Montrose,CO,85.0,1731000.0,20365.0,Sold,2025-03-14,2025-05-20,1404000.0,67.0,True,False,True,False,True,False,16518.0,81.1
+677,Blue Spruce Ridge 677,Yuma,CO,119.0,226000.0,1899.0,On Market,2021-11-17,,,,True,True,True,False,False,False,,
+678,Willow Meadows 678,La Plata,CO,223.0,1073000.0,4812.0,Expired,2021-08-17,,,,False,False,True,True,False,True,,
+679,Pinon Land 679,Grand,CO,554.0,3029000.0,5468.0,Off Market,2024-12-04,,,,True,True,True,True,True,False,,
+680,Sage Creek Land 680,Custer,CO,46.0,109000.0,2370.0,On Market,2021-05-24,,,,False,True,True,False,False,False,,
+681,Blue Spruce Ridge 681,Eagle,CO,56.0,3069000.0,54804.0,On Market,2022-12-06,,,,False,False,True,True,True,False,,
+682,Silver Fork Land 682,Larimer,CO,26.0,125000.0,4808.0,On Market,2025-10-15,,,,False,False,True,False,False,False,,
+683,Willow Land 683,Pitkin,CO,228.0,5191000.0,22768.0,Sold,2023-02-28,2023-09-16,4376000.0,200.0,True,True,False,True,True,False,19193.0,84.3
+684,High Meadow Ranch 684,Mesa,CO,68.0,212000.0,3118.0,Off Market,2021-01-16,,,,False,False,True,False,False,False,,
+685,Sage Creek Ridge 685,Huerfano,CO,147.0,883000.0,6007.0,On Market,2025-09-13,,,,True,False,False,True,True,False,,
+686,Red Mesa Ranch 686,Fremont,CO,441.0,1452000.0,3293.0,Sold,2024-05-31,2025-08-23,1323000.0,449.0,False,True,True,True,False,True,3000.0,91.1
+687,Sage Creek Acres 687,Montrose,CO,112.0,1158000.0,10339.0,Under Contract,2022-08-05,,,,False,False,True,False,True,False,,
+688,Cottonwood Ranch 688,Pueblo,CO,280.0,316000.0,1129.0,Sold,2023-12-12,2025-05-06,302000.0,511.0,True,False,False,True,False,False,1079.0,95.6
+689,High Meadow Land 689,Rio Blanco,CO,161.0,883000.0,5484.0,On Market,2023-12-14,,,,True,True,True,True,True,False,,
+690,Prairie Wind Farm 690,Archuleta,CO,446.0,1543000.0,3460.0,On Market,2023-08-31,,,,True,False,True,True,False,False,,
+691,Pinon Farm 691,Park,CO,362.0,2243000.0,6196.0,On Market,2025-08-19,,,,False,True,True,True,True,False,,
+692,Red Mesa Farm 692,Yuma,CO,106.0,1184000.0,11170.0,Sold,2024-10-15,2025-01-09,1191000.0,86.0,False,True,True,False,True,False,11236.0,100.6
+693,Sage Creek Ridge 693,Jefferson,CO,184.0,3485000.0,18940.0,On Market,2022-04-01,,,,True,False,True,True,True,False,,
+694,Silver Fork Farm 694,Fremont,CO,658.0,1356000.0,2061.0,On Market,2025-10-13,,,,True,False,True,False,False,False,,
+695,Pinon Farm 695,Yuma,CO,333.0,3085000.0,9264.0,On Market,2025-08-22,,,,False,False,True,False,True,True,,
+696,Canyon Ranch 696,Archuleta,CO,51.0,179000.0,3510.0,Under Contract,2021-03-24,,,,True,False,True,False,False,False,,
+697,High Meadow Farm 697,Rio Blanco,CO,438.0,1058000.0,2416.0,On Market,2022-06-08,,,,False,False,True,False,True,False,,
+698,High Meadow Acres 698,Saguache,CO,70.0,90000.0,1286.0,Sold,2023-12-18,2024-02-11,85000.0,55.0,False,True,True,True,False,False,1214.0,94.4
+699,Elk Run Land 699,Las Animas,CO,969.0,3596000.0,3711.0,On Market,2025-03-26,,,,False,False,True,False,True,False,,
+700,Silver Fork Ridge 700,Park,CO,645.0,2114000.0,3278.0,Sold,2024-06-15,2024-09-21,1813000.0,98.0,False,False,True,False,True,False,2811.0,85.8
+701,Cottonwood Land 701,Jefferson,CO,298.0,2619000.0,8789.0,On Market,2023-10-08,,,,False,False,True,True,True,False,,
+702,High Meadow Land 702,Park,CO,259.0,933000.0,3602.0,Sold,2022-06-23,2022-10-04,849000.0,103.0,False,False,True,False,True,False,3278.0,91.0
+703,High Meadow Ridge 703,Gunnison,CO,177.0,1418000.0,8011.0,Off Market,2021-06-20,,,,True,True,True,False,True,False,,
+704,Prairie Wind Ranch 704,Washington,CO,449.0,2147000.0,4782.0,On Market,2025-04-21,,,,True,True,True,False,True,False,,
+705,Canyon Acres 705,Park,CO,149.0,592000.0,3973.0,Under Contract,2023-07-27,,,,False,True,True,False,False,False,,
+706,High Meadow Land 706,Rio Grande,CO,282.0,436000.0,1546.0,Sold,2023-03-16,2023-08-13,381000.0,150.0,True,True,False,True,False,False,1351.0,87.4
+707,Cottonwood Land 707,Weld,CO,550.0,2466000.0,4484.0,On Market,2025-09-21,,,,False,False,True,False,True,False,,
+708,Red Mesa Acres 708,Weld,CO,122.0,299000.0,2451.0,Sold,2021-10-17,2021-12-05,308000.0,49.0,False,False,True,False,False,False,2525.0,103.0
+709,Cottonwood Land 709,Delta,CO,115.0,553000.0,4809.0,Sold,2022-03-23,2022-06-14,531000.0,83.0,False,True,True,False,True,False,4617.0,96.0
+710,Pinon Acres 710,Mesa,CO,63.0,1312000.0,20825.0,Under Contract,2025-02-12,,,,True,True,False,True,True,False,,
+711,Silver Fork Acres 711,Garfield,CO,72.0,902000.0,12528.0,Off Market,2022-05-16,,,,False,False,True,True,True,False,,
+712,Sage Creek Farm 712,Las Animas,CO,32.0,538000.0,16812.0,Off Market,2025-07-18,,,,False,True,True,False,True,False,,
+713,Elk Run Land 713,Elbert,CO,473.0,1533000.0,3241.0,On Market,2025-02-18,,,,True,False,True,True,True,False,,
+714,Aspen Ridge 714,Yuma,CO,1470.0,915000.0,622.0,Under Contract,2021-06-25,,,,False,True,True,True,False,False,,
+715,Cottonwood Farm 715,Weld,CO,983.0,1456000.0,1481.0,On Market,2023-03-17,,,,False,True,False,False,False,False,,
+716,Prairie Wind Ridge 716,Larimer,CO,40.0,312000.0,7800.0,Sold,2024-08-15,2025-03-08,283000.0,205.0,False,True,True,False,False,False,7075.0,90.7
+717,Blue Spruce Ranch 717,Rio Grande,CO,471.0,1081000.0,2295.0,On Market,2023-05-12,,,,False,False,True,True,True,True,,
+718,Sage Creek Farm 718,Routt,CO,979.0,5644000.0,5765.0,On Market,2022-01-14,,,,True,True,True,False,True,False,,
+719,Blue Spruce Meadows 719,Las Animas,CO,136.0,135000.0,993.0,Under Contract,2021-03-21,,,,False,False,False,False,False,False,,
+720,High Meadow Ridge 720,Pueblo,CO,245.0,979000.0,3996.0,Off Market,2021-01-12,,,,False,True,True,False,True,False,,
+721,Silver Fork Ridge 721,La Plata,CO,27.0,302000.0,11185.0,On Market,2021-11-10,,,,True,True,False,True,True,False,,
+722,Cottonwood Meadows 722,Delta,CO,291.0,1487000.0,5110.0,Sold,2022-04-04,2022-12-27,1383000.0,267.0,True,False,True,True,True,False,4753.0,93.0
+723,Red Mesa Farm 723,San Miguel,CO,72.0,1312000.0,18222.0,Under Contract,2022-06-16,,,,True,True,True,False,True,False,,
+724,Prairie Wind Land 724,Pueblo,CO,271.0,341000.0,1258.0,Expired,2025-02-13,,,,True,True,True,True,False,True,,
+725,Silver Fork Farm 725,Routt,CO,43.0,471000.0,10953.0,Under Contract,2023-06-15,,,,False,False,True,False,True,True,,
+726,Prairie Wind Farm 726,San Miguel,CO,389.0,6021000.0,15478.0,On Market,2021-09-06,,,,True,False,False,True,True,False,,
+727,Red Mesa Farm 727,Jefferson,CO,645.0,6616000.0,10257.0,On Market,2021-05-27,,,,False,True,True,False,False,False,,
+728,Red Mesa Meadows 728,Eagle,CO,97.0,1008000.0,10392.0,Under Contract,2021-08-18,,,,True,True,True,False,False,False,,
+729,Cottonwood Farm 729,Mesa,CO,67.0,1099000.0,16403.0,On Market,2022-07-06,,,,False,False,True,False,True,False,,
+730,Willow Ranch 730,La Plata,CO,23.0,1353000.0,58826.0,Expired,2024-07-24,,,,True,False,True,False,True,False,,
+731,Pinon Ridge 731,Park,CO,166.0,550000.0,3313.0,Expired,2021-03-29,,,,False,False,True,False,False,False,,
+732,Pinon Ranch 732,Eagle,CO,119.0,1453000.0,12210.0,Expired,2022-12-17,,,,True,False,True,False,True,True,,
+733,Cottonwood Acres 733,Grand,CO,43.0,1081000.0,25140.0,On Market,2023-02-27,,,,False,False,True,False,True,False,,
+734,Silver Fork Land 734,Custer,CO,354.0,1313000.0,3709.0,Under Contract,2021-09-19,,,,True,True,True,False,True,False,,
+735,Canyon Ranch 735,Eagle,CO,137.0,4054000.0,29591.0,Under Contract,2021-04-14,,,,True,True,True,False,True,True,,
+736,Aspen Acres 736,Moffat,CO,71.0,75000.0,1056.0,On Market,2022-02-09,,,,False,False,True,False,False,False,,
+737,Willow Meadows 737,Larimer,CO,123.0,455000.0,3699.0,On Market,2021-09-25,,,,False,False,True,False,False,False,,
+738,High Meadow Ridge 738,Park,CO,678.0,1126000.0,1661.0,On Market,2024-10-30,,,,False,False,True,True,False,False,,
+739,Blue Spruce Land 739,Montrose,CO,414.0,1832000.0,4425.0,On Market,2025-06-02,,,,True,False,True,False,False,False,,
+740,High Meadow Land 740,Montrose,CO,192.0,1050000.0,5469.0,Expired,2024-01-02,,,,True,True,True,False,False,False,,
+741,Elk Run Meadows 741,Pitkin,CO,421.0,4983000.0,11836.0,Off Market,2024-08-28,,,,False,False,True,False,False,False,,
+742,Silver Fork Land 742,Grand,CO,65.0,274000.0,4215.0,On Market,2024-09-01,,,,False,False,False,False,False,False,,
+743,Sage Creek Meadows 743,Washington,CO,228.0,908000.0,3982.0,Sold,2025-03-25,2025-06-30,729000.0,97.0,True,False,True,False,True,False,3197.0,80.3
+744,Blue Spruce Farm 744,Pitkin,CO,257.0,4230000.0,16459.0,On Market,2021-06-22,,,,False,False,True,False,True,False,,
+745,Aspen Farm 745,La Plata,CO,134.0,510000.0,3806.0,On Market,2025-10-21,,,,False,False,True,True,False,False,,
+746,Aspen Ranch 746,La Plata,CO,348.0,2240000.0,6437.0,On Market,2023-03-18,,,,False,True,True,False,True,False,,
+747,Prairie Wind Ridge 747,Fremont,CO,97.0,574000.0,5918.0,Under Contract,2023-08-14,,,,True,False,True,True,True,False,,
+748,Aspen Land 748,Delta,CO,376.0,2602000.0,6920.0,Under Contract,2024-11-03,,,,True,False,True,True,True,False,,
+749,Sage Creek Acres 749,Weld,CO,393.0,1591000.0,4048.0,Off Market,2023-05-20,,,,True,False,True,True,False,True,,
+750,Pinon Farm 750,Elbert,CO,20.0,1005000.0,50250.0,Off Market,2022-04-13,,,,False,True,True,False,True,False,,
+751,Blue Spruce Land 751,Douglas,CO,768.0,6080000.0,7917.0,On Market,2021-02-03,,,,True,False,True,True,True,False,,
+752,Red Mesa Farm 752,Park,CO,20.0,645000.0,32250.0,Off Market,2021-10-25,,,,False,False,True,False,True,False,,
+753,Cottonwood Ridge 753,Jefferson,CO,115.0,1784000.0,15513.0,On Market,2021-05-29,,,,False,False,True,False,True,False,,
+754,Prairie Wind Ridge 754,Mesa,CO,646.0,1616000.0,2502.0,Sold,2022-11-03,2023-07-10,1573000.0,249.0,False,True,True,False,False,False,2435.0,97.3
+755,High Meadow Land 755,Las Animas,CO,158.0,770000.0,4873.0,Sold,2024-10-02,2025-06-10,728000.0,251.0,True,False,True,True,True,False,4608.0,94.5
+756,Aspen Land 756,Jefferson,CO,47.0,3161000.0,67255.0,On Market,2022-08-10,,,,True,False,True,True,True,False,,
+757,Aspen Ridge 757,Fremont,CO,70.0,579000.0,8271.0,On Market,2023-11-18,,,,True,False,False,False,True,False,,
+758,Canyon Farm 758,Kit Carson,CO,647.0,489000.0,756.0,On Market,2021-11-23,,,,False,False,True,False,False,False,,
+759,Willow Meadows 759,Eagle,CO,29.0,398000.0,13724.0,On Market,2023-11-05,,,,False,True,True,False,False,False,,
+760,Pinon Ridge 760,Mesa,CO,720.0,3397000.0,4718.0,Expired,2025-08-06,,,,True,False,False,False,True,False,,
+761,Willow Farm 761,Moffat,CO,208.0,1418000.0,6817.0,On Market,2022-07-10,,,,False,False,True,False,True,False,,
+762,Silver Fork Meadows 762,Gunnison,CO,63.0,426000.0,6762.0,Sold,2023-05-01,2023-06-17,413000.0,47.0,True,False,True,False,False,False,6556.0,96.9
+763,Sage Creek Ridge 763,Eagle,CO,119.0,1455000.0,12227.0,Expired,2025-08-22,,,,True,True,True,False,False,False,,
+764,Blue Spruce Ranch 764,Gunnison,CO,76.0,651000.0,8566.0,Sold,2023-12-07,2024-06-12,634000.0,188.0,True,False,True,False,True,True,8342.0,97.4
+765,Cottonwood Farm 765,Yuma,CO,546.0,919000.0,1683.0,Sold,2022-12-04,2023-02-16,860000.0,74.0,False,True,True,False,True,True,1575.0,93.6
+766,Aspen Land 766,Pitkin,CO,475.0,8681000.0,18276.0,Expired,2021-08-02,,,,True,False,True,False,True,False,,
+767,Pinon Ridge 767,Larimer,CO,36.0,641000.0,17806.0,On Market,2025-07-08,,,,True,False,True,True,True,False,,
+768,Red Mesa Meadows 768,San Miguel,CO,144.0,1396000.0,9694.0,On Market,2023-12-10,,,,False,True,True,True,False,False,,
+769,Blue Spruce Land 769,Grand,CO,89.0,399000.0,4483.0,Sold,2021-04-11,2022-01-24,339000.0,288.0,False,False,True,False,False,False,3809.0,85.0
+770,Canyon Farm 770,Huerfano,CO,856.0,839000.0,980.0,Sold,2023-09-05,2024-05-02,855000.0,240.0,True,False,True,False,False,True,999.0,101.9
+771,High Meadow Ranch 771,Jefferson,CO,53.0,414000.0,7811.0,Off Market,2025-09-01,,,,True,False,True,True,False,True,,
+772,High Meadow Ranch 772,Rio Grande,CO,1186.0,1948000.0,1642.0,On Market,2025-06-29,,,,False,True,False,False,True,False,,
+773,Prairie Wind Farm 773,Saguache,CO,212.0,373000.0,1759.0,Sold,2021-12-11,2022-03-11,353000.0,90.0,True,False,True,True,False,False,1665.0,94.6
+774,Silver Fork Ranch 774,Elbert,CO,65.0,581000.0,8938.0,Under Contract,2022-12-27,,,,True,True,False,True,True,False,,
+775,Sage Creek Ranch 775,Pitkin,CO,108.0,2118000.0,19611.0,Expired,2025-10-03,,,,False,False,True,False,True,False,,
+776,High Meadow Meadows 776,Elbert,CO,95.0,437000.0,4600.0,On Market,2024-10-08,,,,True,False,True,False,False,False,,
+777,Pinon Meadows 777,Huerfano,CO,58.0,376000.0,6483.0,On Market,2023-09-13,,,,False,True,True,True,True,False,,
+778,Silver Fork Ranch 778,Gunnison,CO,243.0,3035000.0,12490.0,Expired,2022-06-20,,,,True,False,True,False,False,False,,
+779,Pinon Meadows 779,Rio Blanco,CO,61.0,88000.0,1443.0,Under Contract,2024-09-04,,,,True,False,True,False,False,True,,
+780,Elk Run Ranch 780,Elbert,CO,22.0,64000.0,2909.0,On Market,2023-10-16,,,,True,False,False,False,False,False,,
+781,Red Mesa Land 781,Douglas,CO,148.0,1045000.0,7061.0,On Market,2023-07-12,,,,True,True,True,False,False,False,,
+782,Blue Spruce Acres 782,Yuma,CO,33.0,1475000.0,44697.0,Off Market,2025-06-20,,,,True,True,True,False,True,False,,
+783,High Meadow Meadows 783,Mesa,CO,100.0,819000.0,8190.0,Sold,2022-10-27,2023-05-15,847000.0,200.0,True,False,True,False,True,True,8470.0,103.4
+784,Sage Creek Ranch 784,Saguache,CO,85.0,95000.0,1118.0,Sold,2024-01-06,2024-09-20,95000.0,258.0,False,True,True,False,False,False,1118.0,100.0
+785,High Meadow Land 785,Garfield,CO,88.0,426000.0,4841.0,Off Market,2021-03-18,,,,False,False,True,False,False,False,,
+786,Cottonwood Ridge 786,Custer,CO,1798.0,4861000.0,2704.0,On Market,2024-06-05,,,,True,True,False,True,False,False,,
+787,Sage Creek Farm 787,Elbert,CO,233.0,2162000.0,9279.0,On Market,2023-08-22,,,,False,True,True,True,True,False,,
+788,High Meadow Acres 788,Park,CO,285.0,1453000.0,5098.0,On Market,2025-03-22,,,,False,False,True,False,True,False,,
+789,Blue Spruce Land 789,Weld,CO,34.0,393000.0,11559.0,Off Market,2022-08-09,,,,False,True,True,False,True,False,,
+790,Silver Fork Ranch 790,Saguache,CO,111.0,131000.0,1180.0,On Market,2025-06-17,,,,True,False,True,False,False,False,,
+791,High Meadow Meadows 791,Larimer,CO,276.0,1413000.0,5120.0,Under Contract,2023-10-11,,,,True,True,False,True,False,False,,
+792,Pinon Ridge 792,Montrose,CO,75.0,223000.0,2973.0,On Market,2022-01-02,,,,True,False,False,False,False,False,,
+793,Willow Land 793,Park,CO,571.0,4530000.0,7933.0,On Market,2021-10-10,,,,True,True,True,True,True,False,,
+794,Prairie Wind Acres 794,Routt,CO,62.0,946000.0,15258.0,Off Market,2021-12-11,,,,True,False,False,False,True,False,,
+795,Pinon Acres 795,San Miguel,CO,163.0,1906000.0,11693.0,On Market,2022-06-16,,,,False,False,True,False,True,False,,
+796,Blue Spruce Ranch 796,Fremont,CO,119.0,520000.0,4370.0,On Market,2023-08-27,,,,False,True,True,False,True,False,,
+797,Cottonwood Ranch 797,San Miguel,CO,261.0,3485000.0,13352.0,Off Market,2025-03-09,,,,True,False,True,False,True,False,,
+798,Red Mesa Farm 798,Gunnison,CO,112.0,792000.0,7071.0,On Market,2025-10-19,,,,True,True,True,True,False,True,,
+799,Aspen Meadows 799,Moffat,CO,166.0,1077000.0,6488.0,Sold,2024-04-08,2024-09-01,1071000.0,146.0,True,False,True,False,True,False,6452.0,99.4
+800,High Meadow Meadows 800,Moffat,CO,172.0,986000.0,5733.0,Off Market,2023-05-13,,,,False,True,True,False,True,True,,
+801,Elk Run Farm 801,Moffat,CO,102.0,70000.0,686.0,On Market,2023-12-16,,,,False,False,True,False,False,True,,
+802,Blue Spruce Acres 802,Park,CO,366.0,946000.0,2585.0,Under Contract,2022-08-06,,,,True,True,False,False,False,False,,
+803,Sage Creek Farm 803,Washington,CO,283.0,546000.0,1929.0,On Market,2022-03-07,,,,False,False,False,False,True,False,,
+804,Elk Run Ridge 804,Saguache,CO,200.0,1017000.0,5085.0,On Market,2023-08-04,,,,False,False,True,False,True,False,,
+805,Elk Run Ridge 805,Grand,CO,140.0,466000.0,3329.0,Under Contract,2024-12-27,,,,False,False,True,False,False,False,,
+806,Aspen Ranch 806,Gunnison,CO,508.0,1716000.0,3378.0,On Market,2021-04-24,,,,False,True,True,False,False,False,,
+807,High Meadow Farm 807,Las Animas,CO,172.0,255000.0,1483.0,Off Market,2021-07-15,,,,False,True,True,False,False,False,,
+808,Aspen Farm 808,Gunnison,CO,159.0,1752000.0,11019.0,Expired,2021-11-08,,,,True,True,True,False,True,False,,
+809,Sage Creek Acres 809,La Plata,CO,246.0,1943000.0,7898.0,Off Market,2022-01-05,,,,True,False,True,False,False,False,,
+810,Silver Fork Land 810,Garfield,CO,1306.0,3473000.0,2659.0,Sold,2021-09-20,2022-05-29,2892000.0,251.0,False,False,True,True,False,False,2214.0,83.3
+811,Prairie Wind Acres 811,Pitkin,CO,54.0,1438000.0,26630.0,On Market,2021-08-18,,,,True,True,True,False,True,False,,
+812,Sage Creek Land 812,Pitkin,CO,494.0,3962000.0,8020.0,Off Market,2021-02-19,,,,False,False,True,False,True,False,,
+813,Prairie Wind Land 813,Garfield,CO,30.0,157000.0,5233.0,Sold,2022-09-06,2023-06-09,149000.0,276.0,True,True,True,False,False,False,4967.0,94.9
+814,High Meadow Acres 814,Saguache,CO,276.0,1157000.0,4192.0,Under Contract,2024-06-25,,,,True,True,False,True,True,False,,
+815,Blue Spruce Land 815,Grand,CO,1150.0,5885000.0,5117.0,Off Market,2021-10-04,,,,True,False,True,False,False,True,,
+816,Canyon Ridge 816,Yuma,CO,368.0,431000.0,1171.0,On Market,2022-07-27,,,,False,True,True,False,False,False,,
+817,High Meadow Land 817,Washington,CO,263.0,706000.0,2684.0,On Market,2025-09-09,,,,True,True,True,False,True,False,,
+818,Aspen Ranch 818,Archuleta,CO,122.0,307000.0,2516.0,Sold,2021-10-24,2022-10-26,289000.0,367.0,True,False,True,True,False,False,2369.0,94.1
+819,Prairie Wind Ranch 819,Huerfano,CO,227.0,621000.0,2736.0,On Market,2025-10-04,,,,True,True,True,True,True,False,,
+820,Canyon Farm 820,Douglas,CO,169.0,1179000.0,6976.0,On Market,2023-06-21,,,,False,False,True,False,False,False,,
+821,Elk Run Ridge 821,Eagle,CO,96.0,1171000.0,12198.0,Sold,2024-06-28,2024-12-05,1114000.0,160.0,False,False,True,True,False,False,11604.0,95.1
+822,Prairie Wind Land 822,Saguache,CO,162.0,132000.0,815.0,Off Market,2022-07-24,,,,True,False,True,False,False,False,,
+823,Prairie Wind Land 823,Park,CO,271.0,1213000.0,4476.0,Sold,2022-07-26,2023-01-09,1134000.0,167.0,False,False,True,False,True,False,4185.0,93.5
+824,Canyon Ranch 824,Las Animas,CO,98.0,99000.0,1010.0,On Market,2022-11-23,,,,True,False,True,False,False,False,,
+825,Sage Creek Meadows 825,Elbert,CO,94.0,218000.0,2319.0,Under Contract,2021-08-14,,,,False,True,True,True,False,False,,
+826,Willow Ridge 826,San Miguel,CO,53.0,462000.0,8717.0,Off Market,2022-07-10,,,,True,False,True,False,False,False,,
+827,High Meadow Meadows 827,Saguache,CO,332.0,212000.0,639.0,Expired,2025-04-24,,,,False,False,True,False,False,False,,
+828,Blue Spruce Acres 828,Jefferson,CO,390.0,2243000.0,5751.0,On Market,2021-01-08,,,,False,False,True,False,True,True,,
+829,Cottonwood Ranch 829,Washington,CO,281.0,254000.0,904.0,Off Market,2023-10-04,,,,False,True,True,True,False,False,,
+830,Elk Run Ranch 830,Douglas,CO,606.0,4073000.0,6721.0,Off Market,2024-04-26,,,,True,False,True,True,True,False,,
+831,Red Mesa Meadows 831,Saguache,CO,241.0,632000.0,2622.0,Under Contract,2021-09-06,,,,False,False,True,False,True,False,,
+832,Sage Creek Farm 832,Rio Grande,CO,332.0,743000.0,2238.0,On Market,2021-07-14,,,,False,True,True,False,False,False,,
+833,High Meadow Ridge 833,Montrose,CO,303.0,798000.0,2634.0,On Market,2023-08-31,,,,True,False,True,True,False,False,,
+834,High Meadow Ridge 834,Las Animas,CO,200.0,194000.0,970.0,Sold,2022-01-21,2022-05-04,179000.0,103.0,False,True,True,False,False,True,895.0,92.3
+835,Cottonwood Ranch 835,Moffat,CO,126.0,377000.0,2992.0,On Market,2025-09-18,,,,False,True,True,True,True,False,,
+836,Cottonwood Acres 836,Rio Grande,CO,2250.0,3932000.0,1748.0,On Market,2021-12-01,,,,True,False,False,False,True,False,,
+837,Sage Creek Ranch 837,Rio Blanco,CO,137.0,710000.0,5182.0,Expired,2021-08-19,,,,False,False,False,True,True,False,,
+838,Sage Creek Ridge 838,Garfield,CO,109.0,2222000.0,20385.0,On Market,2022-08-07,,,,True,True,False,False,True,False,,
+839,High Meadow Land 839,Montrose,CO,347.0,995000.0,2867.0,Expired,2022-08-08,,,,False,True,True,False,False,True,,
+840,Cottonwood Ridge 840,La Plata,CO,287.0,2524000.0,8794.0,Sold,2021-10-09,2021-11-20,2309000.0,42.0,True,True,True,True,False,True,8045.0,91.5
+841,Red Mesa Ranch 841,Pitkin,CO,50.0,1999000.0,39980.0,Off Market,2024-03-16,,,,True,False,True,False,True,False,,
+842,Willow Acres 842,Weld,CO,715.0,2108000.0,2948.0,On Market,2022-09-03,,,,False,False,True,True,True,False,,
+843,Blue Spruce Acres 843,La Plata,CO,199.0,2517000.0,12648.0,Under Contract,2023-07-17,,,,False,False,True,True,True,False,,
+844,High Meadow Meadows 844,Montrose,CO,69.0,289000.0,4188.0,Sold,2022-03-05,2022-05-02,271000.0,58.0,False,True,True,True,False,False,3928.0,93.8
+845,High Meadow Meadows 845,Routt,CO,767.0,5563000.0,7253.0,Expired,2021-06-19,,,,False,False,True,True,False,False,,
+846,Canyon Meadows 846,Washington,CO,424.0,474000.0,1118.0,On Market,2021-04-18,,,,True,False,True,False,True,False,,
+847,Aspen Meadows 847,Montrose,CO,58.0,622000.0,10724.0,On Market,2021-04-03,,,,True,False,True,True,True,False,,
+848,High Meadow Meadows 848,Las Animas,CO,1422.0,3570000.0,2511.0,Expired,2025-03-13,,,,True,True,True,False,True,False,,
+849,Elk Run Meadows 849,Gunnison,CO,439.0,2812000.0,6405.0,On Market,2022-04-11,,,,False,True,False,True,True,False,,
+850,Canyon Acres 850,Pueblo,CO,218.0,206000.0,945.0,Under Contract,2022-06-22,,,,False,False,True,False,False,False,,
+851,Prairie Wind Meadows 851,Gunnison,CO,1168.0,6238000.0,5341.0,On Market,2023-10-17,,,,False,False,True,False,False,False,,
+852,Sage Creek Farm 852,Larimer,CO,260.0,1895000.0,7288.0,On Market,2021-06-17,,,,False,True,False,False,True,False,,
+853,Canyon Acres 853,Washington,CO,214.0,143000.0,668.0,Sold,2023-11-24,2024-05-05,130000.0,163.0,True,False,True,True,False,False,607.0,90.9
+854,Aspen Farm 854,Yuma,CO,110.0,709000.0,6445.0,Sold,2023-07-07,2024-03-24,703000.0,261.0,True,True,True,True,True,True,6391.0,99.2
+855,Willow Ranch 855,Larimer,CO,405.0,7057000.0,17425.0,Sold,2024-10-24,2025-01-18,6484000.0,86.0,False,True,True,False,True,False,16010.0,91.9
+856,Aspen Acres 856,Mesa,CO,363.0,1410000.0,3884.0,Sold,2021-08-05,2021-11-27,1112000.0,114.0,True,False,True,False,False,False,3063.0,78.9
+857,Cottonwood Farm 857,Moffat,CO,223.0,765000.0,3430.0,Off Market,2021-01-31,,,,True,False,True,False,True,False,,
+858,Prairie Wind Ranch 858,Washington,CO,96.0,476000.0,4958.0,Expired,2024-09-22,,,,True,True,False,True,True,False,,
+859,Silver Fork Meadows 859,Custer,CO,252.0,441000.0,1750.0,On Market,2022-10-14,,,,True,False,True,True,False,False,,
+860,Elk Run Ridge 860,La Plata,CO,204.0,654000.0,3206.0,Sold,2021-04-19,2022-05-09,574000.0,385.0,True,False,False,False,False,True,2814.0,87.8
+861,Aspen Ranch 861,Rio Blanco,CO,54.0,561000.0,10389.0,Sold,2023-09-07,2023-11-03,513000.0,57.0,False,True,False,False,True,True,9500.0,91.4
+862,Red Mesa Land 862,Moffat,CO,47.0,44000.0,936.0,Off Market,2023-03-29,,,,True,False,True,False,False,False,,
+863,Prairie Wind Ranch 863,Weld,CO,398.0,1825000.0,4585.0,On Market,2025-08-01,,,,False,False,True,True,True,False,,
+864,Pinon Land 864,Rio Grande,CO,20.0,36000.0,1800.0,Under Contract,2025-07-20,,,,False,False,True,True,False,False,,
+865,Red Mesa Land 865,Routt,CO,273.0,2106000.0,7714.0,Sold,2023-08-07,2023-11-09,2115000.0,94.0,False,False,True,False,True,False,7747.0,100.4
+866,Red Mesa Ranch 866,Yuma,CO,133.0,107000.0,805.0,Sold,2021-10-07,2022-02-07,98000.0,123.0,True,False,True,False,False,False,737.0,91.6
+867,Elk Run Acres 867,Washington,CO,869.0,1498000.0,1724.0,Off Market,2024-08-09,,,,True,True,True,True,True,False,,
+868,High Meadow Meadows 868,Weld,CO,131.0,571000.0,4359.0,Sold,2021-12-21,2022-11-27,483000.0,341.0,True,True,False,False,False,False,3687.0,84.6
+869,Willow Acres 869,Routt,CO,440.0,1984000.0,4509.0,Sold,2025-01-14,2025-02-12,1831000.0,29.0,True,False,True,False,False,True,4161.0,92.3
+870,Silver Fork Acres 870,Larimer,CO,145.0,1476000.0,10179.0,On Market,2023-11-23,,,,True,False,True,True,True,False,,
+871,Silver Fork Acres 871,Rio Blanco,CO,248.0,300000.0,1210.0,Sold,2022-09-16,2023-02-09,277000.0,146.0,False,True,True,False,False,False,1117.0,92.3
+872,Prairie Wind Ridge 872,San Miguel,CO,477.0,6986000.0,14646.0,On Market,2025-09-21,,,,True,True,True,False,True,False,,
+873,Pinon Farm 873,Garfield,CO,135.0,635000.0,4704.0,Off Market,2023-06-25,,,,True,False,True,False,False,False,,
+874,Elk Run Ridge 874,Custer,CO,626.0,2514000.0,4016.0,Sold,2022-11-11,2022-11-26,2568000.0,15.0,True,True,True,False,True,False,4102.0,102.1
+875,Silver Fork Meadows 875,Moffat,CO,77.0,636000.0,8260.0,On Market,2021-11-29,,,,False,True,True,False,True,True,,
+876,Aspen Farm 876,Washington,CO,300.0,173000.0,577.0,On Market,2024-02-16,,,,False,False,True,True,False,False,,
+877,Elk Run Land 877,Montrose,CO,580.0,2913000.0,5022.0,Sold,2022-04-21,2022-09-25,2871000.0,157.0,False,False,True,False,True,False,4950.0,98.6
+878,Pinon Farm 878,Park,CO,440.0,649000.0,1475.0,Expired,2021-09-26,,,,False,False,True,False,False,False,,
+879,Aspen Land 879,Saguache,CO,1646.0,1520000.0,923.0,On Market,2021-07-28,,,,False,False,True,False,False,False,,
+880,Pinon Ridge 880,Saguache,CO,99.0,748000.0,7556.0,On Market,2024-02-03,,,,False,True,False,False,True,False,,
+881,Cottonwood Land 881,Montrose,CO,52.0,1218000.0,23423.0,Sold,2025-06-10,2025-09-07,1237000.0,89.0,True,False,True,False,True,True,23788.0,101.6
+882,Canyon Farm 882,Saguache,CO,77.0,91000.0,1182.0,Expired,2022-03-21,,,,False,True,False,False,False,False,,
+883,Sage Creek Ranch 883,Kit Carson,CO,440.0,284000.0,645.0,Off Market,2022-01-18,,,,False,True,True,False,False,False,,
+884,Elk Run Acres 884,Mesa,CO,371.0,5906000.0,15919.0,On Market,2023-12-16,,,,True,False,True,False,True,True,,
+885,Pinon Land 885,Larimer,CO,245.0,2894000.0,11812.0,Sold,2021-09-09,2022-01-06,2412000.0,119.0,False,False,True,False,True,False,9845.0,83.3
+886,Willow Land 886,Custer,CO,68.0,171000.0,2515.0,Off Market,2021-06-06,,,,False,False,True,False,False,False,,
+887,High Meadow Ridge 887,Montrose,CO,492.0,2314000.0,4703.0,Off Market,2024-01-28,,,,False,True,True,True,False,False,,
+888,Sage Creek Acres 888,Grand,CO,61.0,327000.0,5361.0,Sold,2023-07-13,2024-06-10,343000.0,333.0,True,False,True,False,False,False,5623.0,104.9
+889,Sage Creek Meadows 889,Gunnison,CO,743.0,2946000.0,3965.0,Under Contract,2021-02-20,,,,False,False,False,False,True,False,,
+890,Sage Creek Meadows 890,Las Animas,CO,4420.0,4893000.0,1107.0,Sold,2022-02-22,2023-02-04,5017000.0,347.0,False,False,True,True,False,False,1135.0,102.5
+891,Pinon Farm 891,Fremont,CO,323.0,717000.0,2220.0,On Market,2021-12-16,,,,True,False,True,False,False,False,,
+892,Willow Acres 892,Pueblo,CO,406.0,1695000.0,4175.0,On Market,2024-04-14,,,,True,True,True,True,True,False,,
+893,Aspen Meadows 893,Jefferson,CO,131.0,2499000.0,19076.0,Sold,2024-03-17,2024-04-07,2075000.0,21.0,True,False,True,True,True,False,15840.0,83.0
+894,Willow Ridge 894,Routt,CO,33.0,1476000.0,44727.0,On Market,2024-08-08,,,,True,False,True,True,True,False,,
+895,Red Mesa Ranch 895,Rio Blanco,CO,117.0,126000.0,1077.0,Sold,2021-06-24,2023-05-04,106000.0,679.0,False,False,True,True,False,False,906.0,84.1
+896,Elk Run Meadows 896,Washington,CO,70.0,1029000.0,14700.0,Off Market,2025-02-01,,,,False,False,True,True,True,False,,
+897,Sage Creek Land 897,Douglas,CO,48.0,381000.0,7938.0,Off Market,2022-01-04,,,,True,False,True,False,False,False,,
+898,Elk Run Land 898,Larimer,CO,1342.0,5495000.0,4095.0,On Market,2025-10-13,,,,True,True,True,False,False,False,,
+899,Pinon Ridge 899,Larimer,CO,293.0,3074000.0,10491.0,On Market,2025-03-15,,,,False,True,True,True,True,False,,
+900,Prairie Wind Ridge 900,La Plata,CO,328.0,3181000.0,9698.0,Under Contract,2023-03-20,,,,True,False,True,True,False,False,,
+901,Aspen Land 901,Mesa,CO,159.0,355000.0,2233.0,Sold,2024-10-14,2025-01-07,326000.0,85.0,False,False,True,False,False,False,2050.0,91.8
+902,Aspen Acres 902,Douglas,CO,183.0,2127000.0,11623.0,On Market,2024-03-26,,,,True,False,False,True,True,False,,
+903,Blue Spruce Farm 903,Eagle,CO,606.0,3143000.0,5186.0,Off Market,2024-09-23,,,,True,True,True,False,False,False,,
+904,Canyon Meadows 904,Mesa,CO,213.0,550000.0,2582.0,On Market,2021-02-02,,,,False,True,False,False,False,False,,
+905,Aspen Ranch 905,Pueblo,CO,384.0,1305000.0,3398.0,On Market,2021-05-28,,,,True,False,True,False,True,False,,
+906,Silver Fork Farm 906,Las Animas,CO,179.0,132000.0,737.0,Off Market,2025-05-12,,,,False,False,True,False,False,True,,
+907,Elk Run Acres 907,La Plata,CO,154.0,1407000.0,9136.0,Sold,2024-10-07,2025-01-08,1138000.0,93.0,True,True,True,False,False,False,7390.0,80.9
+908,Sage Creek Ranch 908,Grand,CO,50.0,630000.0,12600.0,Sold,2023-12-20,2024-04-15,603000.0,117.0,False,False,True,False,True,False,12060.0,95.7
+909,Cottonwood Acres 909,Douglas,CO,28.0,195000.0,6964.0,Under Contract,2022-07-04,,,,False,True,True,False,False,False,,
+910,Blue Spruce Farm 910,Park,CO,167.0,296000.0,1772.0,Expired,2023-01-12,,,,False,False,True,True,False,True,,
+911,Aspen Ridge 911,Rio Blanco,CO,233.0,234000.0,1004.0,On Market,2022-11-23,,,,True,True,True,True,False,False,,
+912,Aspen Ranch 912,Washington,CO,57.0,1340000.0,23509.0,Sold,2023-02-04,2023-09-29,1244000.0,237.0,False,True,False,True,True,False,21825.0,92.8
+913,Blue Spruce Meadows 913,Yuma,CO,212.0,796000.0,3755.0,On Market,2024-01-11,,,,False,True,True,False,True,False,,
+914,Elk Run Acres 914,Garfield,CO,233.0,1681000.0,7215.0,Sold,2024-08-27,2025-02-15,1660000.0,172.0,True,False,True,False,True,False,7124.0,98.8
+915,Sage Creek Meadows 915,Garfield,CO,23.0,74000.0,3217.0,Sold,2022-11-07,2023-04-28,64000.0,172.0,True,False,True,True,False,False,2783.0,86.5
+916,Sage Creek Land 916,Pueblo,CO,84.0,105000.0,1250.0,Sold,2025-01-06,2025-06-07,103000.0,152.0,False,False,True,True,False,False,1226.0,98.1
+917,Cottonwood Ridge 917,Eagle,CO,337.0,5843000.0,17338.0,On Market,2021-06-09,,,,True,False,True,False,False,False,,
+918,Willow Ridge 918,Gunnison,CO,330.0,2838000.0,8600.0,Off Market,2024-11-22,,,,False,True,True,False,True,False,,
+919,Cottonwood Ranch 919,Park,CO,66.0,132000.0,2000.0,Sold,2024-04-05,2024-12-14,123000.0,253.0,False,True,True,False,False,False,1864.0,93.2
+920,Silver Fork Meadows 920,Rio Grande,CO,260.0,685000.0,2635.0,Off Market,2023-06-18,,,,True,False,True,False,False,False,,
+921,Aspen Meadows 921,Routt,CO,644.0,3189000.0,4952.0,Sold,2022-10-23,2023-06-23,3040000.0,243.0,False,True,True,True,False,False,4720.0,95.3
+922,Prairie Wind Ridge 922,Elbert,CO,497.0,1313000.0,2642.0,Off Market,2022-10-16,,,,False,False,True,False,False,False,,
+923,Sage Creek Farm 923,Huerfano,CO,199.0,184000.0,925.0,Sold,2022-09-27,2023-02-09,183000.0,135.0,True,False,True,False,False,False,920.0,99.5
+924,Silver Fork Land 924,Archuleta,CO,135.0,2394000.0,17733.0,Sold,2025-07-23,2025-08-13,2307000.0,21.0,False,False,True,False,True,False,17089.0,96.4
+925,Willow Acres 925,Gunnison,CO,114.0,621000.0,5447.0,Under Contract,2021-02-17,,,,True,True,True,False,False,False,,
+926,High Meadow Meadows 926,Douglas,CO,360.0,1735000.0,4819.0,Off Market,2024-01-22,,,,True,False,False,False,False,False,,
+927,Pinon Meadows 927,Gunnison,CO,270.0,1308000.0,4844.0,On Market,2025-10-07,,,,False,True,True,True,False,False,,
+928,Aspen Acres 928,Elbert,CO,426.0,1647000.0,3866.0,Sold,2023-08-15,2024-02-13,1502000.0,182.0,True,True,True,False,True,False,3526.0,91.2
+929,Elk Run Farm 929,Saguache,CO,253.0,198000.0,783.0,Sold,2024-01-30,2024-05-09,187000.0,100.0,False,False,False,False,False,False,739.0,94.4
+930,Elk Run Land 930,Moffat,CO,520.0,2180000.0,4192.0,Sold,2023-11-20,2024-08-16,2005000.0,270.0,True,False,True,False,True,False,3856.0,92.0
+931,Silver Fork Ridge 931,Park,CO,243.0,2209000.0,9091.0,Sold,2023-06-10,2023-08-18,2202000.0,69.0,False,False,True,False,True,False,9062.0,99.7
+932,High Meadow Ridge 932,Custer,CO,501.0,2557000.0,5104.0,Off Market,2024-01-14,,,,True,True,True,False,True,True,,
+933,Aspen Acres 933,Montrose,CO,549.0,2304000.0,4197.0,Sold,2025-05-10,2025-07-12,2195000.0,63.0,False,False,False,True,True,False,3998.0,95.3
+934,Elk Run Meadows 934,Rio Blanco,CO,95.0,924000.0,9726.0,Sold,2024-06-09,2025-05-13,782000.0,338.0,False,False,False,False,True,False,8232.0,84.6
+935,Blue Spruce Farm 935,Rio Blanco,CO,33.0,1020000.0,30909.0,Sold,2025-02-04,2025-04-14,1006000.0,69.0,False,False,True,False,True,False,30485.0,98.6
+936,Willow Land 936,Larimer,CO,1112.0,5244000.0,4716.0,Expired,2023-09-01,,,,False,False,True,True,False,False,,
+937,Willow Ranch 937,Kit Carson,CO,288.0,2189000.0,7601.0,On Market,2024-09-23,,,,False,True,True,False,True,False,,
+938,Cottonwood Acres 938,Grand,CO,36.0,298000.0,8278.0,On Market,2025-03-21,,,,False,False,True,False,False,False,,
+939,Willow Ranch 939,Yuma,CO,104.0,138000.0,1327.0,On Market,2022-01-09,,,,False,False,True,False,False,False,,
+940,Red Mesa Meadows 940,Routt,CO,495.0,3455000.0,6980.0,Under Contract,2025-02-22,,,,False,False,True,False,False,False,,
+941,Aspen Land 941,Douglas,CO,164.0,2976000.0,18146.0,Sold,2024-04-23,2024-11-08,2849000.0,199.0,False,False,True,False,True,True,17372.0,95.7
+942,Sage Creek Ranch 942,Elbert,CO,129.0,671000.0,5202.0,Sold,2023-02-18,2023-11-02,620000.0,257.0,False,False,True,False,True,False,4806.0,92.4
+943,Sage Creek Farm 943,Gunnison,CO,958.0,5087000.0,5310.0,On Market,2024-09-24,,,,True,False,True,False,False,True,,
+944,Aspen Meadows 944,Montrose,CO,73.0,291000.0,3986.0,Off Market,2021-10-24,,,,False,False,True,False,False,False,,
+945,Sage Creek Ranch 945,Delta,CO,95.0,230000.0,2421.0,Sold,2024-05-14,2024-07-20,230000.0,67.0,False,True,False,True,False,False,2421.0,100.0
+946,Aspen Acres 946,Jefferson,CO,275.0,3719000.0,13524.0,Sold,2023-10-12,2024-03-12,3443000.0,152.0,True,True,True,False,True,False,12520.0,92.6
+947,Cottonwood Acres 947,Moffat,CO,331.0,282000.0,852.0,On Market,2025-04-13,,,,True,False,True,False,False,False,,
+948,Cottonwood Ranch 948,Elbert,CO,370.0,833000.0,2251.0,On Market,2023-12-29,,,,False,False,False,False,False,False,,
+949,Elk Run Acres 949,Washington,CO,573.0,475000.0,829.0,On Market,2023-07-15,,,,True,False,True,False,False,False,,
+950,Aspen Farm 950,Fremont,CO,271.0,733000.0,2705.0,Sold,2023-07-11,2024-09-29,606000.0,446.0,True,False,True,True,False,False,2236.0,82.7
+951,Silver Fork Ranch 951,Archuleta,CO,368.0,1509000.0,4101.0,Sold,2023-09-04,2024-02-05,1251000.0,154.0,True,False,False,False,False,True,3399.0,82.9
+952,Red Mesa Farm 952,Jefferson,CO,168.0,2080000.0,12381.0,On Market,2025-04-17,,,,True,True,True,True,False,False,,
+953,Silver Fork Ridge 953,Jefferson,CO,235.0,1822000.0,7753.0,Sold,2024-10-13,2025-01-21,1669000.0,100.0,False,True,True,True,False,False,7102.0,91.6
+954,Willow Meadows 954,Gunnison,CO,246.0,838000.0,3407.0,On Market,2021-06-13,,,,False,False,False,False,False,False,,
+955,Aspen Farm 955,Kit Carson,CO,276.0,303000.0,1098.0,Sold,2023-07-27,2024-08-19,281000.0,389.0,False,False,True,True,False,False,1018.0,92.7
+956,Prairie Wind Ridge 956,Washington,CO,495.0,1098000.0,2218.0,On Market,2022-05-21,,,,False,False,True,False,True,False,,
+957,Red Mesa Ridge 957,Weld,CO,394.0,531000.0,1348.0,On Market,2021-10-17,,,,False,False,False,True,False,False,,
+958,Willow Ridge 958,La Plata,CO,230.0,1203000.0,5230.0,On Market,2025-03-04,,,,True,False,True,False,False,True,,
+959,Prairie Wind Meadows 959,La Plata,CO,94.0,958000.0,10191.0,Under Contract,2025-02-17,,,,False,False,False,False,True,False,,
+960,Aspen Ridge 960,Archuleta,CO,236.0,1377000.0,5835.0,Expired,2025-07-12,,,,True,False,True,True,True,False,,
+961,Aspen Meadows 961,Archuleta,CO,214.0,1066000.0,4981.0,Sold,2022-11-25,2023-01-31,893000.0,67.0,True,True,True,False,False,False,4173.0,83.8
+962,Silver Fork Ranch 962,Delta,CO,269.0,803000.0,2985.0,On Market,2023-01-20,,,,False,False,True,False,False,False,,
+963,Silver Fork Ridge 963,Grand,CO,2232.0,10232000.0,4584.0,Expired,2024-10-01,,,,False,False,True,False,True,False,,
+964,Blue Spruce Farm 964,Grand,CO,127.0,1183000.0,9315.0,Expired,2021-12-06,,,,True,True,False,False,True,False,,
+965,Red Mesa Ridge 965,Pueblo,CO,343.0,2180000.0,6356.0,Sold,2021-04-06,2022-05-08,2025000.0,397.0,False,False,True,False,True,False,5904.0,92.9
+966,Cottonwood Ridge 966,Mesa,CO,676.0,1772000.0,2621.0,On Market,2023-01-10,,,,True,False,True,False,False,False,,
+967,Red Mesa Land 967,Pueblo,CO,244.0,386000.0,1582.0,Under Contract,2024-01-13,,,,True,False,True,True,False,False,,
+968,Elk Run Ranch 968,Gunnison,CO,2562.0,11443000.0,4466.0,Expired,2023-03-14,,,,True,False,False,True,False,False,,
+969,Silver Fork Ridge 969,Rio Grande,CO,148.0,768000.0,5189.0,Off Market,2022-01-07,,,,True,True,True,False,True,False,,
+970,Aspen Acres 970,Larimer,CO,309.0,1428000.0,4621.0,Sold,2023-07-04,2023-11-01,1497000.0,120.0,False,True,True,False,False,False,4845.0,104.8
+971,Willow Acres 971,Douglas,CO,95.0,782000.0,8232.0,Sold,2025-07-18,2025-09-17,740000.0,61.0,True,True,True,False,False,False,7789.0,94.6
+972,Blue Spruce Meadows 972,San Miguel,CO,152.0,1559000.0,10257.0,Expired,2022-04-28,,,,False,True,True,False,False,False,,
+973,High Meadow Farm 973,Grand,CO,286.0,2174000.0,7601.0,On Market,2022-12-06,,,,True,False,False,True,True,False,,
+974,Red Mesa Farm 974,Yuma,CO,535.0,1801000.0,3366.0,On Market,2022-07-05,,,,False,False,False,False,True,False,,
+975,Sage Creek Ridge 975,Park,CO,308.0,460000.0,1494.0,Off Market,2022-06-01,,,,False,False,True,True,False,False,,
+976,Elk Run Land 976,Saguache,CO,825.0,1551000.0,1880.0,On Market,2024-02-28,,,,False,True,True,False,True,False,,
+977,Willow Ridge 977,Mesa,CO,199.0,625000.0,3141.0,Sold,2022-10-22,2024-10-07,582000.0,716.0,True,True,True,True,False,False,2925.0,93.1
+978,Prairie Wind Farm 978,Montrose,CO,155.0,702000.0,4529.0,On Market,2023-12-31,,,,False,True,True,True,False,False,,
+979,Red Mesa Ranch 979,Archuleta,CO,3762.0,15274000.0,4060.0,On Market,2021-02-04,,,,False,False,True,False,True,False,,
+980,Cottonwood Meadows 980,Larimer,CO,333.0,3369000.0,10117.0,On Market,2024-03-11,,,,True,True,True,True,True,True,,
+981,Silver Fork Meadows 981,Garfield,CO,103.0,240000.0,2330.0,Sold,2021-07-05,2022-06-11,225000.0,341.0,True,False,True,False,False,False,2184.0,93.8
+982,Prairie Wind Meadows 982,Elbert,CO,106.0,245000.0,2311.0,Sold,2022-10-27,2022-11-30,251000.0,34.0,True,False,False,False,False,False,2368.0,102.4
+983,Canyon Farm 983,Rio Blanco,CO,82.0,902000.0,11000.0,Sold,2025-03-16,2025-06-03,862000.0,79.0,True,False,True,True,True,False,10512.0,95.6
+984,Sage Creek Ridge 984,Mesa,CO,588.0,2750000.0,4677.0,On Market,2022-08-16,,,,True,True,True,True,True,False,,
+985,Blue Spruce Land 985,Gunnison,CO,150.0,1048000.0,6987.0,Expired,2024-05-13,,,,True,True,True,False,False,False,,
+986,Prairie Wind Ridge 986,Kit Carson,CO,251.0,1198000.0,4773.0,Sold,2022-09-11,2022-12-23,1183000.0,103.0,True,False,True,False,True,False,4713.0,98.7
+987,Sage Creek Meadows 987,Fremont,CO,206.0,441000.0,2141.0,Expired,2025-05-08,,,,False,False,True,False,False,False,,
+988,High Meadow Land 988,Eagle,CO,474.0,6024000.0,12709.0,On Market,2025-08-02,,,,True,True,True,True,False,True,,
+989,Silver Fork Ridge 989,Fremont,CO,90.0,1608000.0,17867.0,On Market,2025-05-19,,,,True,False,True,False,True,False,,
+990,Aspen Meadows 990,Weld,CO,71.0,135000.0,1901.0,Off Market,2022-11-27,,,,False,False,True,False,False,False,,
+991,Blue Spruce Meadows 991,Huerfano,CO,278.0,314000.0,1129.0,Off Market,2022-07-13,,,,True,False,False,False,False,False,,
+992,Sage Creek Meadows 992,Rio Blanco,CO,413.0,721000.0,1746.0,On Market,2023-12-03,,,,True,True,False,False,True,False,,
+993,Prairie Wind Ranch 993,Weld,CO,312.0,786000.0,2519.0,Sold,2024-12-08,2025-02-18,720000.0,72.0,True,True,True,True,False,False,2308.0,91.6
+994,Blue Spruce Acres 994,Larimer,CO,94.0,532000.0,5660.0,Under Contract,2023-07-10,,,,True,True,True,False,False,False,,
+995,High Meadow Land 995,Kit Carson,CO,448.0,275000.0,614.0,On Market,2024-07-23,,,,False,True,True,False,False,False,,
+996,Red Mesa Farm 996,Delta,CO,101.0,1922000.0,19030.0,On Market,2025-03-23,,,,True,False,True,False,True,False,,
+997,High Meadow Ridge 997,Huerfano,CO,127.0,163000.0,1283.0,On Market,2024-08-16,,,,True,False,False,False,False,False,,
+998,Red Mesa Farm 998,Pitkin,CO,82.0,983000.0,11988.0,On Market,2022-10-12,,,,False,False,False,True,True,False,,
+999,Prairie Wind Acres 999,Garfield,CO,863.0,2479000.0,2873.0,Off Market,2022-03-16,,,,False,False,True,True,False,False,,
+1000,Red Mesa Land 1000,Park,CO,428.0,848000.0,1981.0,Sold,2023-02-04,2023-07-09,743000.0,155.0,True,True,True,True,False,False,1736.0,87.6
+1001,High Meadow Farm 1001,Eagle,CO,415.0,5776000.0,13918.0,Off Market,2023-10-10,,,,True,True,True,False,True,False,,
+1002,Cottonwood Ranch 1002,Mesa,CO,815.0,1967000.0,2413.0,Under Contract,2025-01-23,,,,True,False,True,True,True,False,,
+1003,Blue Spruce Ranch 1003,Grand,CO,4217.0,13551000.0,3213.0,Expired,2022-06-14,,,,False,False,False,False,False,False,,
+1004,Blue Spruce Ranch 1004,Gunnison,CO,37.0,899000.0,24297.0,Sold,2021-10-11,2021-11-30,936000.0,50.0,False,False,True,True,True,False,25297.0,104.1
+1005,Cottonwood Ranch 1005,Huerfano,CO,101.0,169000.0,1673.0,Sold,2022-07-10,2022-08-26,149000.0,47.0,True,True,True,False,False,False,1475.0,88.2
+1006,High Meadow Farm 1006,Montrose,CO,115.0,500000.0,4348.0,On Market,2023-11-12,,,,True,True,True,False,False,False,,
+1007,Sage Creek Farm 1007,Kit Carson,CO,90.0,89000.0,989.0,Sold,2022-02-13,2022-07-30,89000.0,167.0,True,True,True,False,False,False,989.0,100.0
+1008,Prairie Wind Land 1008,Park,CO,71.0,571000.0,8042.0,Sold,2022-12-05,2023-02-07,509000.0,64.0,False,False,True,True,True,False,7169.0,89.1
+1009,Silver Fork Farm 1009,Moffat,CO,161.0,570000.0,3540.0,Under Contract,2022-03-28,,,,False,False,False,False,True,False,,
+1010,Pinon Ranch 1010,Mesa,CO,61.0,457000.0,7492.0,On Market,2025-10-01,,,,True,False,True,True,True,False,,
+1011,Sage Creek Ranch 1011,Las Animas,CO,313.0,299000.0,955.0,On Market,2023-06-22,,,,False,False,True,False,False,False,,
+1012,Aspen Farm 1012,Saguache,CO,232.0,251000.0,1082.0,Off Market,2024-06-23,,,,True,True,True,False,False,False,,
+1013,Cottonwood Farm 1013,Mesa,CO,365.0,991000.0,2715.0,Off Market,2023-07-05,,,,False,False,True,False,False,True,,
+1014,Willow Ranch 1014,Pueblo,CO,375.0,1683000.0,4488.0,Sold,2021-01-19,2021-10-11,1423000.0,265.0,False,True,True,True,True,False,3795.0,84.6
+1015,Blue Spruce Land 1015,Fremont,CO,414.0,1069000.0,2582.0,Under Contract,2022-04-10,,,,True,False,True,False,True,False,,
+1016,High Meadow Acres 1016,Gunnison,CO,149.0,1368000.0,9181.0,Sold,2025-01-17,2025-04-17,1314000.0,90.0,True,False,True,False,True,False,8819.0,96.1
+1017,Pinon Farm 1017,Las Animas,CO,2040.0,1838000.0,901.0,Off Market,2023-06-19,,,,False,False,True,False,False,False,,
+1018,Red Mesa Farm 1018,Elbert,CO,281.0,1165000.0,4146.0,Sold,2024-05-22,2025-04-12,1130000.0,325.0,True,True,False,False,True,False,4021.0,97.0
+1019,Silver Fork Meadows 1019,San Miguel,CO,31.0,1584000.0,51097.0,Sold,2024-09-02,2025-02-04,1444000.0,155.0,False,False,True,False,True,False,46581.0,91.2
+1020,Sage Creek Land 1020,Delta,CO,77.0,212000.0,2753.0,On Market,2023-09-15,,,,True,False,False,True,False,True,,
+1021,Elk Run Ranch 1021,Yuma,CO,35.0,41000.0,1171.0,On Market,2023-10-14,,,,False,True,True,False,False,False,,
+1022,Canyon Ridge 1022,Rio Blanco,CO,224.0,1336000.0,5964.0,Off Market,2022-02-20,,,,True,True,True,True,True,True,,
+1023,Elk Run Ridge 1023,Garfield,CO,194.0,653000.0,3366.0,Sold,2022-03-15,2022-10-26,654000.0,225.0,True,False,True,False,False,False,3371.0,100.2
+1024,Cottonwood Acres 1024,Archuleta,CO,135.0,1271000.0,9415.0,On Market,2021-09-20,,,,True,True,True,True,True,False,,
+1025,Blue Spruce Acres 1025,Las Animas,CO,1817.0,2114000.0,1163.0,On Market,2022-06-08,,,,True,True,True,False,True,False,,
+1026,Canyon Meadows 1026,Park,CO,392.0,1546000.0,3944.0,Sold,2024-01-11,2024-12-25,1556000.0,349.0,True,True,True,False,True,False,3969.0,100.6
+1027,Sage Creek Ridge 1027,Pueblo,CO,472.0,787000.0,1667.0,Under Contract,2025-06-23,,,,False,True,True,True,True,False,,
+1028,Elk Run Land 1028,Custer,CO,83.0,146000.0,1759.0,Sold,2023-02-14,2023-03-28,152000.0,42.0,True,False,True,False,False,False,1831.0,104.1
+1029,Willow Acres 1029,Moffat,CO,77.0,66000.0,857.0,Off Market,2023-11-26,,,,True,False,True,False,False,False,,
+1030,Red Mesa Meadows 1030,Montrose,CO,229.0,649000.0,2834.0,Off Market,2025-02-25,,,,True,True,False,False,False,False,,
+1031,Silver Fork Farm 1031,Rio Grande,CO,264.0,1146000.0,4341.0,Sold,2024-04-07,2024-07-06,978000.0,90.0,True,False,True,False,True,True,3705.0,85.3
+1032,High Meadow Ranch 1032,Moffat,CO,31.0,38000.0,1226.0,Off Market,2022-04-07,,,,False,True,False,True,False,False,,
+1033,Sage Creek Meadows 1033,La Plata,CO,182.0,745000.0,4093.0,On Market,2022-05-10,,,,False,True,False,False,False,False,,
+1034,Prairie Wind Meadows 1034,Yuma,CO,223.0,454000.0,2036.0,Sold,2024-01-28,2024-04-28,383000.0,91.0,True,True,False,False,True,False,1717.0,84.4
+1035,Sage Creek Ridge 1035,Montrose,CO,176.0,326000.0,1852.0,On Market,2022-05-22,,,,False,False,True,False,False,False,,
+1036,Red Mesa Farm 1036,Huerfano,CO,94.0,96000.0,1021.0,On Market,2022-03-14,,,,False,False,True,False,False,False,,
+1037,Elk Run Ridge 1037,Fremont,CO,125.0,319000.0,2552.0,On Market,2023-11-08,,,,False,False,True,True,False,False,,
+1038,Red Mesa Ranch 1038,Montrose,CO,183.0,1830000.0,10000.0,On Market,2024-01-25,,,,True,True,True,True,True,False,,
+1039,Willow Meadows 1039,Delta,CO,242.0,723000.0,2988.0,Off Market,2022-03-22,,,,True,True,True,False,False,False,,
+1040,Willow Land 1040,Grand,CO,415.0,2950000.0,7108.0,Sold,2021-03-27,2022-01-04,2723000.0,283.0,True,True,True,False,False,False,6561.0,92.3
+1041,Cottonwood Farm 1041,Routt,CO,684.0,2457000.0,3592.0,Expired,2024-09-13,,,,False,False,True,True,False,False,,
+1042,Pinon Land 1042,Las Animas,CO,162.0,133000.0,821.0,Sold,2022-11-21,2024-03-28,137000.0,493.0,False,True,True,True,False,False,846.0,103.0
+1043,Canyon Farm 1043,Las Animas,CO,136.0,1405000.0,10331.0,Sold,2024-01-20,2024-05-09,1286000.0,110.0,False,False,True,False,True,False,9456.0,91.5
+1044,Sage Creek Farm 1044,Las Animas,CO,348.0,635000.0,1825.0,On Market,2021-10-31,,,,True,False,True,False,False,False,,
+1045,Elk Run Ridge 1045,San Miguel,CO,418.0,3882000.0,9287.0,Sold,2022-07-08,2022-10-22,3720000.0,106.0,False,False,False,False,False,True,8900.0,95.8
+1046,Canyon Farm 1046,Fremont,CO,139.0,312000.0,2245.0,Sold,2023-12-03,2024-01-21,304000.0,49.0,False,False,True,True,False,False,2187.0,97.4
+1047,Pinon Ridge 1047,Larimer,CO,504.0,2037000.0,4042.0,Expired,2021-08-07,,,,True,True,True,False,True,False,,
+1048,Aspen Ridge 1048,Weld,CO,615.0,784000.0,1275.0,Expired,2022-07-12,,,,False,False,True,False,True,True,,
+1049,Cottonwood Ranch 1049,Washington,CO,854.0,1180000.0,1382.0,On Market,2024-06-19,,,,True,True,True,False,True,False,,
+1050,Cottonwood Acres 1050,Jefferson,CO,1423.0,9470000.0,6655.0,Sold,2024-09-19,2024-12-05,8880000.0,77.0,False,False,True,True,True,False,6240.0,93.8
+1051,Willow Ridge 1051,Las Animas,CO,89.0,71000.0,798.0,Under Contract,2022-09-14,,,,False,False,True,True,False,False,,
+1052,Willow Ridge 1052,Grand,CO,223.0,1429000.0,6408.0,Sold,2021-07-21,2022-05-13,1354000.0,296.0,False,True,True,True,True,False,6072.0,94.8
+1053,Pinon Ridge 1053,Douglas,CO,223.0,1349000.0,6049.0,On Market,2021-02-15,,,,False,False,True,False,False,False,,
+1054,Aspen Meadows 1054,Gunnison,CO,198.0,1525000.0,7702.0,Under Contract,2023-09-06,,,,True,True,True,False,False,False,,
+1055,Silver Fork Acres 1055,Park,CO,111.0,322000.0,2901.0,Off Market,2024-05-05,,,,True,True,True,True,False,False,,
+1056,High Meadow Farm 1056,Las Animas,CO,46.0,1164000.0,25304.0,Sold,2023-11-11,2024-07-09,1119000.0,241.0,True,False,True,False,True,False,24326.0,96.1
+1057,Willow Ranch 1057,Yuma,CO,242.0,284000.0,1174.0,Sold,2022-12-15,2023-06-25,281000.0,192.0,True,False,True,False,False,False,1161.0,98.9
+1058,Silver Fork Ridge 1058,Larimer,CO,98.0,595000.0,6071.0,On Market,2021-02-08,,,,True,False,True,True,False,False,,
+1059,Willow Farm 1059,Archuleta,CO,241.0,1139000.0,4726.0,Expired,2022-02-03,,,,True,False,True,False,False,False,,
+1060,Cottonwood Meadows 1060,Moffat,CO,96.0,979000.0,10198.0,On Market,2021-03-05,,,,True,False,True,False,True,False,,
+1061,High Meadow Land 1061,Pueblo,CO,69.0,268000.0,3884.0,On Market,2023-03-25,,,,True,True,True,False,False,False,,
+1062,Red Mesa Land 1062,Saguache,CO,281.0,1259000.0,4480.0,On Market,2022-06-27,,,,True,True,True,False,True,False,,
+1063,Silver Fork Acres 1063,Douglas,CO,258.0,1543000.0,5981.0,Off Market,2021-05-05,,,,False,False,False,False,False,False,,
+1064,High Meadow Ranch 1064,Huerfano,CO,404.0,1403000.0,3473.0,Under Contract,2023-12-08,,,,True,True,True,True,True,False,,
+1065,Aspen Farm 1065,Park,CO,2184.0,6929000.0,3173.0,On Market,2022-10-14,,,,False,False,True,True,True,False,,
+1066,Aspen Ridge 1066,Garfield,CO,294.0,1175000.0,3997.0,On Market,2025-08-22,,,,False,True,True,True,False,False,,
+1067,Blue Spruce Ridge 1067,Montrose,CO,366.0,1328000.0,3628.0,Off Market,2023-01-05,,,,False,True,False,True,True,False,,
+1068,Sage Creek Ridge 1068,Las Animas,CO,71.0,124000.0,1746.0,Sold,2021-06-09,2021-10-19,122000.0,132.0,True,False,False,False,False,False,1718.0,98.4
+1069,Red Mesa Farm 1069,San Miguel,CO,57.0,659000.0,11561.0,On Market,2024-05-25,,,,True,False,True,False,False,False,,
+1070,Canyon Acres 1070,Montrose,CO,1159.0,3859000.0,3330.0,Expired,2024-05-22,,,,False,False,True,False,True,False,,
+1071,Blue Spruce Meadows 1071,Washington,CO,83.0,850000.0,10241.0,On Market,2025-06-24,,,,False,False,True,True,True,True,,
+1072,Willow Ridge 1072,Saguache,CO,74.0,724000.0,9784.0,Sold,2024-05-04,2024-10-24,701000.0,173.0,True,True,True,False,True,False,9473.0,96.8
+1073,Red Mesa Ranch 1073,Delta,CO,211.0,620000.0,2938.0,On Market,2022-09-29,,,,True,False,True,True,False,False,,
+1074,Red Mesa Land 1074,Kit Carson,CO,200.0,176000.0,880.0,Under Contract,2024-03-24,,,,False,True,True,False,False,False,,
+1075,Red Mesa Meadows 1075,Elbert,CO,85.0,831000.0,9776.0,Off Market,2024-11-05,,,,True,False,False,True,True,True,,
+1076,Cottonwood Meadows 1076,Park,CO,160.0,567000.0,3544.0,Sold,2023-06-28,2023-10-28,522000.0,122.0,False,True,False,False,False,False,3262.0,92.1
+1077,Willow Ranch 1077,Archuleta,CO,800.0,7198000.0,8998.0,Under Contract,2024-10-30,,,,True,False,True,False,True,False,,
+1078,Sage Creek Meadows 1078,La Plata,CO,94.0,652000.0,6936.0,Off Market,2025-08-29,,,,True,True,False,True,False,False,,
+1079,Aspen Meadows 1079,Huerfano,CO,51.0,63000.0,1235.0,Off Market,2024-08-21,,,,False,False,True,False,False,False,,
+1080,Silver Fork Land 1080,Fremont,CO,592.0,1988000.0,3358.0,Sold,2023-06-03,2023-09-03,1732000.0,92.0,True,False,True,False,True,False,2926.0,87.1
+1081,Aspen Meadows 1081,Jefferson,CO,369.0,3149000.0,8534.0,Sold,2023-05-18,2024-09-09,3260000.0,480.0,False,False,False,False,False,False,8835.0,103.5
+1082,Canyon Farm 1082,Yuma,CO,115.0,971000.0,8443.0,Off Market,2025-01-15,,,,True,True,True,False,True,False,,
+1083,Canyon Acres 1083,Kit Carson,CO,42.0,40000.0,952.0,On Market,2025-03-17,,,,True,False,True,True,False,False,,
+1084,Sage Creek Meadows 1084,Elbert,CO,101.0,305000.0,3020.0,On Market,2022-04-08,,,,False,True,True,False,False,True,,
+1085,Aspen Meadows 1085,Garfield,CO,208.0,687000.0,3303.0,On Market,2021-01-18,,,,True,True,True,True,False,False,,
+1086,Canyon Acres 1086,Rio Blanco,CO,748.0,1859000.0,2485.0,Off Market,2024-11-20,,,,True,True,True,False,True,False,,
+1087,Red Mesa Meadows 1087,Rio Blanco,CO,74.0,74000.0,1000.0,On Market,2022-02-20,,,,False,True,True,True,False,False,,
+1088,Aspen Farm 1088,Rio Blanco,CO,201.0,1092000.0,5433.0,On Market,2025-10-20,,,,False,False,True,False,True,False,,
+1089,Canyon Meadows 1089,Mesa,CO,447.0,2057000.0,4602.0,Sold,2021-03-05,2021-07-12,1913000.0,129.0,False,True,True,False,False,False,4280.0,93.0
+1090,High Meadow Acres 1090,Mesa,CO,20.0,595000.0,29750.0,On Market,2025-05-21,,,,True,True,True,True,True,False,,
+1091,Silver Fork Ranch 1091,Jefferson,CO,651.0,7697000.0,11823.0,On Market,2024-04-08,,,,True,False,True,False,False,False,,
+1092,Aspen Meadows 1092,Huerfano,CO,64.0,978000.0,15281.0,Sold,2022-06-20,2023-03-30,1024000.0,283.0,False,False,True,False,True,False,16000.0,104.7
+1093,Canyon Ranch 1093,Park,CO,312.0,803000.0,2574.0,On Market,2021-03-03,,,,True,False,True,True,False,False,,
+1094,Elk Run Ridge 1094,Douglas,CO,285.0,1520000.0,5333.0,Expired,2025-01-29,,,,True,False,True,False,False,False,,
+1095,Canyon Meadows 1095,Saguache,CO,687.0,2681000.0,3902.0,On Market,2021-07-30,,,,False,True,True,False,True,True,,
+1096,Prairie Wind Acres 1096,Montrose,CO,392.0,1736000.0,4429.0,Off Market,2021-06-17,,,,True,False,True,False,False,False,,
+1097,Canyon Ridge 1097,Larimer,CO,20.0,139000.0,6950.0,On Market,2024-10-22,,,,True,True,False,False,False,False,,
+1098,Prairie Wind Ranch 1098,Elbert,CO,97.0,2941000.0,30320.0,On Market,2024-04-07,,,,True,True,True,False,True,False,,
+1099,Cottonwood Meadows 1099,Washington,CO,254.0,176000.0,693.0,On Market,2021-08-13,,,,True,True,True,False,False,False,,
+1100,Willow Acres 1100,Gunnison,CO,179.0,580000.0,3240.0,Sold,2022-08-26,2023-05-28,552000.0,275.0,False,False,True,True,False,False,3084.0,95.2
+1101,Willow Farm 1101,Pitkin,CO,363.0,5921000.0,16311.0,Sold,2024-03-19,2024-04-29,5212000.0,41.0,False,True,True,True,False,False,14358.0,88.0
+1102,Canyon Ranch 1102,Fremont,CO,504.0,2998000.0,5948.0,On Market,2024-03-05,,,,True,False,True,True,True,False,,
+1103,Cottonwood Ridge 1103,Weld,CO,417.0,1724000.0,4134.0,Expired,2022-09-30,,,,True,True,True,False,False,False,,
+1104,Prairie Wind Meadows 1104,Elbert,CO,176.0,850000.0,4830.0,Sold,2022-12-27,2023-12-17,892000.0,355.0,False,False,True,False,True,False,5068.0,104.9
+1105,Cottonwood Ranch 1105,Gunnison,CO,32.0,268000.0,8375.0,Expired,2021-05-21,,,,True,False,False,False,False,False,,
+1106,Prairie Wind Farm 1106,Rio Blanco,CO,136.0,2599000.0,19110.0,On Market,2021-01-16,,,,False,True,True,True,True,False,,
+1107,Blue Spruce Farm 1107,Grand,CO,341.0,1182000.0,3466.0,On Market,2025-08-30,,,,False,False,False,False,True,False,,
+1108,Red Mesa Ridge 1108,Montrose,CO,70.0,1424000.0,20343.0,Sold,2022-02-12,2022-07-03,1123000.0,141.0,False,False,True,False,True,False,16043.0,78.9
+1109,Willow Land 1109,Garfield,CO,427.0,2840000.0,6651.0,On Market,2025-06-20,,,,True,False,False,False,True,False,,
+1110,Elk Run Land 1110,Larimer,CO,571.0,3256000.0,5702.0,On Market,2021-03-16,,,,False,True,False,True,False,False,,
+1111,Blue Spruce Ridge 1111,Gunnison,CO,251.0,928000.0,3697.0,On Market,2025-10-09,,,,True,False,True,False,False,False,,
+1112,Willow Farm 1112,Montrose,CO,20.0,97000.0,4850.0,On Market,2023-01-22,,,,False,True,True,True,False,False,,
+1113,Red Mesa Ridge 1113,Huerfano,CO,57.0,44000.0,772.0,Off Market,2024-11-19,,,,False,True,True,True,False,False,,
+1114,Blue Spruce Land 1114,Kit Carson,CO,1594.0,1705000.0,1070.0,On Market,2025-01-18,,,,False,True,True,False,True,False,,
+1115,Canyon Land 1115,Garfield,CO,124.0,1199000.0,9669.0,Expired,2022-09-12,,,,False,False,True,False,True,False,,
+1116,High Meadow Meadows 1116,Eagle,CO,27.0,308000.0,11407.0,On Market,2024-07-22,,,,False,True,True,False,False,False,,
+1117,Red Mesa Ridge 1117,Gunnison,CO,805.0,3256000.0,4045.0,Sold,2022-08-12,2022-10-18,3066000.0,67.0,True,False,False,False,False,False,3809.0,94.2
+1118,Canyon Acres 1118,Weld,CO,223.0,839000.0,3762.0,Sold,2024-10-20,2025-08-20,762000.0,304.0,True,True,True,False,False,False,3417.0,90.8
+1119,Pinon Farm 1119,Douglas,CO,702.0,6372000.0,9077.0,On Market,2025-08-15,,,,False,False,True,True,True,False,,
+1120,Pinon Ranch 1120,Washington,CO,294.0,356000.0,1211.0,Off Market,2024-11-21,,,,False,True,True,False,False,False,,
+1121,Willow Land 1121,Las Animas,CO,356.0,1018000.0,2860.0,Off Market,2024-07-05,,,,True,False,True,True,True,False,,
+1122,Cottonwood Meadows 1122,Grand,CO,322.0,1882000.0,5845.0,On Market,2022-10-17,,,,False,False,True,True,False,False,,
+1123,Willow Farm 1123,Elbert,CO,458.0,1373000.0,2998.0,Sold,2021-07-11,2021-09-22,1361000.0,73.0,False,True,True,False,True,True,2972.0,99.1
+1124,High Meadow Acres 1124,Gunnison,CO,2404.0,13015000.0,5414.0,Off Market,2023-06-10,,,,True,True,True,False,False,False,,
+1125,Willow Ridge 1125,Delta,CO,610.0,2385000.0,3910.0,On Market,2021-08-17,,,,True,False,True,True,True,False,,
+1126,Pinon Land 1126,Rio Grande,CO,42.0,80000.0,1905.0,Sold,2023-06-14,2023-12-25,80000.0,194.0,True,False,True,False,False,False,1905.0,100.0
+1127,Pinon Land 1127,La Plata,CO,352.0,1953000.0,5548.0,On Market,2025-03-10,,,,True,False,True,False,True,False,,
+1128,Cottonwood Ranch 1128,Las Animas,CO,729.0,665000.0,912.0,Sold,2021-07-19,2021-12-17,624000.0,151.0,True,True,True,False,False,False,856.0,93.8
+1129,Silver Fork Meadows 1129,Las Animas,CO,778.0,1550000.0,1992.0,Sold,2025-05-05,2025-07-19,1407000.0,75.0,True,False,True,False,True,False,1808.0,90.8
+1130,Elk Run Meadows 1130,Garfield,CO,141.0,537000.0,3809.0,Sold,2023-11-19,2024-03-22,452000.0,124.0,True,True,False,False,False,False,3206.0,84.2
+1131,High Meadow Acres 1131,Garfield,CO,748.0,4193000.0,5606.0,Off Market,2021-03-24,,,,True,True,False,False,True,False,,
+1132,Pinon Meadows 1132,La Plata,CO,583.0,3429000.0,5882.0,Sold,2024-06-21,2024-10-07,3433000.0,108.0,False,False,True,False,True,False,5889.0,100.1
+1133,Elk Run Ranch 1133,Routt,CO,3277.0,24417000.0,7451.0,Off Market,2021-01-01,,,,True,False,True,False,False,False,,
+1134,Red Mesa Farm 1134,Moffat,CO,100.0,2282000.0,22820.0,Under Contract,2023-12-12,,,,False,False,True,False,True,False,,
+1135,Sage Creek Ranch 1135,Garfield,CO,129.0,863000.0,6690.0,Sold,2023-06-13,2023-11-20,867000.0,160.0,False,False,True,True,True,False,6721.0,100.5
+1136,Red Mesa Acres 1136,Park,CO,160.0,439000.0,2744.0,Sold,2024-08-05,2025-01-12,391000.0,160.0,False,True,True,True,False,False,2444.0,89.1
+1137,High Meadow Ridge 1137,Mesa,CO,131.0,335000.0,2557.0,Sold,2022-10-25,2023-05-31,347000.0,218.0,False,False,True,True,False,False,2649.0,103.6
+1138,High Meadow Ridge 1138,Delta,CO,86.0,408000.0,4744.0,Off Market,2021-07-29,,,,False,True,True,False,False,False,,
+1139,Silver Fork Acres 1139,Eagle,CO,20.0,2200000.0,110000.0,On Market,2022-11-13,,,,True,True,True,False,True,False,,
+1140,Sage Creek Ranch 1140,Las Animas,CO,139.0,105000.0,755.0,Expired,2024-09-02,,,,False,True,True,False,False,True,,
+1141,Sage Creek Ridge 1141,Fremont,CO,324.0,790000.0,2438.0,Sold,2025-08-06,2025-09-24,716000.0,49.0,True,False,True,False,False,True,2210.0,90.6
+1142,Blue Spruce Ridge 1142,Weld,CO,131.0,2085000.0,15916.0,Sold,2022-01-02,2022-09-14,2080000.0,255.0,False,False,True,False,True,False,15878.0,99.8
+1143,Prairie Wind Farm 1143,Elbert,CO,1679.0,3258000.0,1940.0,Sold,2022-09-11,2023-02-27,3203000.0,169.0,False,True,True,False,False,False,1908.0,98.3
+1144,Pinon Land 1144,Elbert,CO,223.0,1530000.0,6861.0,On Market,2025-03-24,,,,True,False,True,False,True,False,,
+1145,Cottonwood Meadows 1145,Montrose,CO,853.0,3374000.0,3955.0,Under Contract,2022-07-05,,,,True,False,True,False,False,False,,
+1146,Aspen Acres 1146,Park,CO,289.0,416000.0,1439.0,Under Contract,2022-03-08,,,,False,False,True,False,False,False,,
+1147,Cottonwood Ranch 1147,Rio Blanco,CO,524.0,1736000.0,3313.0,On Market,2025-01-03,,,,True,False,True,True,True,False,,
+1148,Red Mesa Acres 1148,Weld,CO,295.0,1502000.0,5092.0,Sold,2023-05-16,2023-07-06,1358000.0,51.0,True,True,False,False,True,False,4603.0,90.4
+1149,Canyon Acres 1149,La Plata,CO,926.0,4504000.0,4864.0,Sold,2023-10-24,2024-08-09,4585000.0,290.0,True,False,True,False,True,False,4951.0,101.8
+1150,Silver Fork Acres 1150,Yuma,CO,233.0,1204000.0,5167.0,Under Contract,2023-05-08,,,,False,False,False,False,True,False,,
+1151,Pinon Ranch 1151,Gunnison,CO,370.0,1769000.0,4781.0,Sold,2023-11-27,2024-04-23,1635000.0,148.0,False,False,True,False,False,False,4419.0,92.4
+1152,Pinon Farm 1152,Washington,CO,323.0,222000.0,687.0,On Market,2022-04-19,,,,False,False,True,False,False,False,,
+1153,Red Mesa Ridge 1153,Routt,CO,163.0,1196000.0,7337.0,Under Contract,2024-07-12,,,,True,False,True,False,False,True,,
+1154,Red Mesa Farm 1154,Gunnison,CO,337.0,2320000.0,6884.0,Sold,2022-09-29,2023-09-03,2177000.0,339.0,True,True,True,True,True,False,6460.0,93.8
+1155,High Meadow Ranch 1155,Archuleta,CO,2298.0,6985000.0,3040.0,Sold,2023-07-11,2023-09-05,6441000.0,56.0,True,False,True,False,False,False,2803.0,92.2
+1156,Willow Ridge 1156,Eagle,CO,166.0,2991000.0,18018.0,Under Contract,2021-11-23,,,,True,True,False,False,True,True,,
+1157,Elk Run Ranch 1157,Eagle,CO,342.0,3591000.0,10500.0,Under Contract,2021-01-20,,,,False,True,True,False,True,False,,
+1158,Silver Fork Land 1158,Pitkin,CO,824.0,9636000.0,11694.0,Off Market,2023-10-01,,,,False,False,True,False,False,False,,
+1159,Sage Creek Acres 1159,Delta,CO,728.0,2176000.0,2989.0,On Market,2021-09-02,,,,True,False,True,True,False,False,,
+1160,Canyon Land 1160,Rio Blanco,CO,223.0,180000.0,807.0,On Market,2025-05-26,,,,False,False,True,False,False,False,,
+1161,Pinon Acres 1161,San Miguel,CO,20.0,208000.0,10400.0,Under Contract,2025-08-16,,,,True,False,True,False,False,False,,
+1162,Red Mesa Land 1162,Las Animas,CO,378.0,879000.0,2325.0,On Market,2022-07-12,,,,False,False,True,False,True,False,,
+1163,Elk Run Land 1163,Elbert,CO,21.0,56000.0,2667.0,On Market,2022-05-24,,,,False,False,True,False,False,False,,
+1164,Sage Creek Ranch 1164,Gunnison,CO,1030.0,2880000.0,2796.0,On Market,2023-06-14,,,,False,False,True,False,False,False,,
+1165,Sage Creek Land 1165,Gunnison,CO,263.0,839000.0,3190.0,On Market,2021-12-26,,,,False,True,True,False,False,False,,
+1166,Canyon Land 1166,Washington,CO,628.0,891000.0,1419.0,Expired,2025-02-25,,,,False,False,True,True,True,False,,
+1167,Cottonwood Acres 1167,Elbert,CO,85.0,871000.0,10247.0,On Market,2021-06-29,,,,True,True,False,True,True,True,,
+1168,High Meadow Acres 1168,Archuleta,CO,43.0,539000.0,12535.0,On Market,2023-03-08,,,,True,True,True,False,True,True,,
+1169,Cottonwood Ranch 1169,Elbert,CO,289.0,1602000.0,5543.0,Expired,2021-11-29,,,,True,True,True,False,True,False,,
+1170,Prairie Wind Ranch 1170,Routt,CO,212.0,1591000.0,7505.0,Expired,2025-01-03,,,,False,False,True,False,True,False,,
+1171,Aspen Meadows 1171,Montrose,CO,131.0,500000.0,3817.0,On Market,2021-09-11,,,,False,False,True,True,False,False,,
+1172,Sage Creek Land 1172,Moffat,CO,240.0,145000.0,604.0,Off Market,2023-02-25,,,,False,False,True,True,False,False,,
+1173,High Meadow Farm 1173,Douglas,CO,4022.0,27121000.0,6743.0,On Market,2025-01-07,,,,False,False,True,True,True,False,,
+1174,Pinon Farm 1174,Rio Blanco,CO,528.0,652000.0,1235.0,Off Market,2023-02-14,,,,True,False,True,False,False,True,,
+1175,Red Mesa Farm 1175,La Plata,CO,662.0,4394000.0,6637.0,On Market,2021-11-21,,,,False,True,True,False,False,False,,
+1176,Cottonwood Meadows 1176,Rio Blanco,CO,534.0,506000.0,948.0,Sold,2021-10-04,2022-06-06,471000.0,245.0,False,False,True,False,False,False,882.0,93.1
+1177,Elk Run Ranch 1177,Mesa,CO,1040.0,3134000.0,3013.0,On Market,2023-12-01,,,,True,False,True,True,False,False,,
+1178,Pinon Ridge 1178,Custer,CO,180.0,541000.0,3006.0,Under Contract,2021-08-08,,,,True,False,True,False,False,False,,
+1179,Aspen Farm 1179,Larimer,CO,25.0,584000.0,23360.0,On Market,2022-09-18,,,,True,True,True,False,True,False,,
+1180,Prairie Wind Land 1180,Larimer,CO,180.0,1665000.0,9250.0,Sold,2023-12-13,2024-08-22,1550000.0,253.0,True,True,True,True,True,False,8611.0,93.1
+1181,Aspen Meadows 1181,Rio Blanco,CO,516.0,571000.0,1107.0,Under Contract,2022-10-30,,,,False,False,True,False,False,False,,
+1182,High Meadow Farm 1182,Grand,CO,79.0,304000.0,3848.0,On Market,2024-12-27,,,,False,True,False,False,False,False,,
+1183,Aspen Acres 1183,Routt,CO,183.0,1890000.0,10328.0,Off Market,2024-04-25,,,,False,True,True,True,False,False,,
+1184,Silver Fork Ridge 1184,Gunnison,CO,106.0,792000.0,7472.0,Sold,2021-08-27,2021-10-12,745000.0,46.0,True,False,True,True,False,True,7028.0,94.1
+1185,Aspen Acres 1185,Gunnison,CO,1065.0,5771000.0,5419.0,On Market,2024-12-09,,,,False,True,True,False,True,False,,
+1186,Pinon Land 1186,Elbert,CO,483.0,1492000.0,3089.0,On Market,2025-05-21,,,,False,True,True,False,True,False,,
+1187,Canyon Land 1187,Montrose,CO,436.0,1255000.0,2878.0,Sold,2021-12-23,2022-04-16,1067000.0,114.0,True,False,True,False,False,False,2447.0,85.0
+1188,Red Mesa Farm 1188,Garfield,CO,423.0,1639000.0,3875.0,On Market,2022-09-24,,,,False,False,True,False,True,True,,
+1189,Prairie Wind Meadows 1189,Gunnison,CO,212.0,1526000.0,7198.0,Sold,2022-11-27,2023-01-29,1380000.0,63.0,True,False,True,False,False,False,6509.0,90.4
+1190,Elk Run Meadows 1190,Las Animas,CO,271.0,213000.0,786.0,Under Contract,2023-01-19,,,,True,True,True,False,False,False,,
+1191,Red Mesa Land 1191,Delta,CO,63.0,307000.0,4873.0,Sold,2023-03-28,2024-03-25,282000.0,363.0,True,True,True,False,False,True,4476.0,91.9
+1192,Prairie Wind Ranch 1192,Montrose,CO,22.0,2173000.0,98773.0,On Market,2025-04-24,,,,True,False,False,True,True,False,,
+1193,Prairie Wind Farm 1193,Washington,CO,258.0,185000.0,717.0,Off Market,2024-02-21,,,,False,False,True,False,False,False,,
+1194,Sage Creek Ranch 1194,Garfield,CO,309.0,1708000.0,5528.0,On Market,2025-04-27,,,,True,True,True,True,True,False,,
+1195,Blue Spruce Farm 1195,Washington,CO,783.0,823000.0,1051.0,Sold,2022-09-09,2023-01-16,740000.0,129.0,True,False,True,True,False,False,945.0,89.9
+1196,Pinon Meadows 1196,Larimer,CO,1145.0,4614000.0,4030.0,Off Market,2023-07-13,,,,True,False,False,False,True,False,,
+1197,Blue Spruce Acres 1197,Larimer,CO,1144.0,7196000.0,6290.0,On Market,2021-07-07,,,,True,False,True,False,False,False,,
+1198,Elk Run Farm 1198,Las Animas,CO,77.0,642000.0,8338.0,Sold,2022-05-03,2022-09-28,613000.0,148.0,True,True,False,True,True,False,7961.0,95.5
+1199,Willow Ranch 1199,Park,CO,152.0,562000.0,3697.0,Expired,2023-10-25,,,,True,True,False,False,True,False,,
+1200,Canyon Farm 1200,Moffat,CO,364.0,295000.0,810.0,Sold,2021-10-30,2022-02-17,263000.0,110.0,False,True,True,False,False,True,723.0,89.2

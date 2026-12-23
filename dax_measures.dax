@@ -1,0 +1,76 @@
+-- Colorado Land Listings: DAX measures
+
+-- Number of listings.
+Listings Count =
+    COUNTROWS ( Listings )
+
+-- Listings with status On Market.
+On the Market =
+    CALCULATE ( [Listings Count], KEEPFILTERS ( Listings[Status] = "On Market" ) ) + 0
+
+-- Total list price of listings on the market, in millions.
+On-Market Value =
+    DIVIDE ( CALCULATE ( SUM ( Listings[List Price] ), KEEPFILTERS ( Listings[Status] = "On Market" ) ), 1000000 )
+
+-- Middle list price per acre. A median keeps a few very expensive listings from pulling it up.
+Median Price per Acre =
+    MEDIAN ( Listings[Price per Acre] )
+
+-- Middle list price.
+Median List Price =
+    MEDIAN ( Listings[List Price] )
+
+-- Middle listing size.
+Median Acres =
+    MEDIAN ( Listings[Acres] )
+
+-- Median price per acre of listings that have the feature.
+With Feature =
+    CALCULATE ( MEDIAN ( Features[Price per Acre] ), KEEPFILTERS ( Features[Has Feature] = "Yes" ) )
+
+-- Median price per acre of listings that do not have the feature.
+Without Feature =
+    CALCULATE ( MEDIAN ( Features[Price per Acre] ), KEEPFILTERS ( Features[Has Feature] = "No" ) )
+
+-- How much higher the median is with the feature.
+Difference =
+    DIVIDE ( [With Feature], [Without Feature] ) - 1
+
+-- The same comparison after dividing each price by its county median, so expensive counties do not distort it.
+Difference in Same County =
+    DIVIDE ( CALCULATE ( MEDIAN ( Features[Price vs County] ), KEEPFILTERS ( Features[Has Feature] = "Yes" ) ), CALCULATE ( MEDIAN ( Features[Price vs County] ), KEEPFILTERS ( Features[Has Feature] = "No" ) ) ) - 1
+
+-- Listings that have the feature.
+Listings With Feature =
+    CALCULATE ( COUNTROWS ( Features ), KEEPFILTERS ( Features[Has Feature] = "Yes" ) )
+
+-- Listings that sold.
+Sold =
+    CALCULATE ( [Listings Count], KEEPFILTERS ( Listings[Status] = "Sold" ) )
+
+-- Total sold price, in millions.
+Sales Volume =
+    DIVIDE ( SUM ( Listings[Sold Price] ), 1000000 )
+
+-- Total sold price by the date of sale.
+Sales Volume by Year Sold =
+    CALCULATE ( [Sales Volume], USERELATIONSHIP ( Listings[Date Sold], 'Calendar'[Date] ) )
+
+-- Middle number of days from listing to sale, sold listings only.
+Median Days to Sell =
+    MEDIAN ( Listings[Days to Sell] )
+
+-- Sold price as a share of list price, averaged over sold listings.
+Average % of List Price =
+    AVERAGE ( Listings[Pct of List] )
+
+-- Share of sold listings that closed at list price or higher.
+Sold at or Above List =
+    DIVIDE ( CALCULATE ( [Sold], KEEPFILTERS ( Listings[Pct of List] >= 1 ) ), [Sold] )
+
+-- Of the listings that have ended, the share that sold.
+Sell-Through =
+    DIVIDE (
+        [Sold],
+        CALCULATE ( [Listings Count], KEEPFILTERS ( Listings[Status] IN { "Sold", "Expired", "Off Market" } ) )
+    )
